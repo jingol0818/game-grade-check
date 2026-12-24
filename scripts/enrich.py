@@ -43,6 +43,20 @@ SKIP = re.compile(r"^(?:플랫폼|장르|기종|출시|개발|가격|인원|플�
 LABEL = re.compile(r"^(?:특징|추천 ?이유|무과금 추천 이유|혁신 포인트|매력|한 줄 평|이런 분께|소개|이유|설명|포인트)\s*[:：]\s*")
 
 
+def level(ln):
+    """(들여쓰기, 목록 종류). 목록이 아니면 종류는 빈 문자열."""
+    m = re.match(r"^(\s*)([-*•▪](?=\s)|\d+[.)](?=\s))?", ln)
+    return len(m.group(1).expandtabs(4)), ("" if not m.group(2) else "n" if m.group(2)[0].isdigit() else "b")
+
+
+def leaves(ln, nx):
+    """nx가 ln의 설명이 아니라 다음 항목이나 다음 문단인지."""
+    (a, ka), (b, kb) = level(ln), level(nx)
+    if ka and kb == ka and b <= a:
+        return True                                                         # 같은 단계의 다음 항목
+    return bool(re.match(r"^\s*(?:#{1,6}\s.*|\*\*[^*]+\*\*:?\s*|-{3,}\s*)$", nx))  # 소제목, 구분선
+
+
 def quote(text, names, others):
     """답변에서 이 게임을 설명한 문장. 못 찾으면 빈 문자열."""
     lines = [ln for ln in text.split("\n") if ln.strip() and not re.match(r"^\s*(?:[-|: ]+|https?://.*)$", ln)]
@@ -64,6 +78,8 @@ def quote(text, names, others):
                 got = []
                 for nx in lines[i + 1:i + 6]:
                     cn = clean(nx)
+                    if leaves(ln, nx) and not SKIP.match(clean(ln)):   # 플랫폼 줄에 이름이 있으면 옆 줄이 설명이다
+                        break
                     if any(o in norm(nx)[:40] for o in others) and HEAD.match(nx):
                         break
                     if SKIP.match(cn) or len(cn) < 12:
