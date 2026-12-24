@@ -1,0 +1,468 @@
+{
+ "about": "게임물관리위원회 공개 목록에 없는 게임의 등급. Google Play 표시는 scripts/fetch_play_ratings.py가 적고, 나머지는 사람이 scripts/check_ratings.py로 적는다.",
+ "games": {
+  "Roblox": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.roblox.client&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "로열 매치": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.dreamgames.royalmatch&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Block Blast!": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.block.juggle&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "브롤스타즈": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.supercell.brawlstars&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "명일방주": {
+   "rating": "15세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.YoStarKR.Arknights&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "왕자영요": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.levelinfinite.sgameGlobal&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "화이트아웃 서바이벌": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.gof.global&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "AFK 새로운 여정": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.farlightgames.igame.gp&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Albion Online": {
+   "rating": "청소년이용불가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.albiononline&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Free Fire": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Monopoly Go": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.scopely.monopolygo&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "클래시 로얄": {
+   "rating": "7세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.supercell.clashroyale&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Black Desert Mobile": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.pearlabyss.blackdesertm&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "가십하버: 합성 & 스토리 게임": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.mergegames.gossipharbor&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "블루 아카이브": {
+   "rating": "청소년이용불가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.nexon.bluearchive&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "승리의 여신: 니케": {
+   "rating": "15세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.proximabeta.nikke&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Data Wing": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.DanVogt.DATAWING&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Last War: Survival Game": {
+   "rating": "15세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.fun.lastwar.gp&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Two Dots": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.weplaydots.twodotsandroid&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "쿠키런: 킹덤": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.devsisters.ck&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Flow Free": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.bigduckgames.flow&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "EVE Echoes": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.netease.eve.en&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "I Love Hue": {
+   "rating": "3세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.zutgames.ilovehue&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Mobile Legends: Bang Bang": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.mobile.legends&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Old School RuneScape": {
+   "rating": "17세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.jagex.oldscape.android&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Pokémon TCG Pocket": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=jp.pokemon.pokemontcgp&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Trickcal Revive": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.epidgames.trickcalrevive&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Unciv": {
+   "rating": "3세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.unciv.app&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "구스구스덕": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.Gaggle.fun.GooseGooseDuck&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "스카이: 빛의 아이들": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.tgc.sky.android&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "서머너즈 워: 천공의 아레나": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.com2us.smon.normal.freefull.google.kr.android.common&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "모뉴먼트 밸리": {
+   "rating": "3세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.ustwo.monumentvalley&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "몬스터 스트라이크": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=jp.co.mixi.monsterstrike&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "세븐나이츠 리버스": {
+   "rating": "15세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.netmarble.tskgb&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "킹갓캐슬": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.awesomepiece.castle&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "운빨존많겜": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.percent.aos.luckydefense&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "클래시 오브 클랜": {
+   "rating": "7세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.supercell.clashofclans&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "타워 오브 판타지": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.levelinfinite.hotta.gp&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "좋은 피자, 위대한 피자": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.tapblaze.pizzabusiness&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "톨람 온라인": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.asobimo.toramonline&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "브라운더스트2": {
+   "rating": "청소년이용불가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.neowizgames.game.browndust2&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "프린세스 커넥트!": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.kakaogames.pcr&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "포켓몬 GO": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "하스스톤": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.blizzard.wtcg.hearthstone&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "헤이데이": {
+   "rating": "3세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.supercell.hayday&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "에보니": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.topgamesinc.evony&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "레전드 오브 슬라임": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.loadcomplete.slimeidle&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Dofus Touch": {
+   "rating": "15세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.ankama.dofustouch&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "어나더 에덴": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=games.wfs.anothereden&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "몬길: 스타다이브": {
+   "rating": "15세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.netmarble.monster2&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "미르의전설2: 레볼루션": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.lycq.kr.and&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "죠죠의 기묘한 모험: 골든 스피릿": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.wanda.jojo.gp.global&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "창세기전 모바일": {
+   "rating": "15세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.linegames.gm&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "크리스탈 오브 아틀란": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.crystal.usad&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "타일 서바이벌": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.funplus.ts.global&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "파이널 판타지 택틱스: 더 워 오브 더 라이온즈": {
+   "rating": "7세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.square_enix.android_googleplay.FFT_en2&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "픽셀 용병단": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.zc.collection&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "화산파 키우기": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.dragonheart.muhyeop&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "VRChat": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.vrchat.mobile.playstore&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "도깨비의 세계": {
+   "rating": "15세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.kakaogames.dokkaebi&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "제우스: 오만의 신": {
+   "rating": "청소년이용불가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.com2us.es.android.google.kr.normal&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "메이플 키우기": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.nexon.ma&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "마비노기 모바일": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.nexon.devcat.mm&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "실버 팰리스": {
+   "rating": "15세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Monument Valley 3": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.ustwogames.mv3&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "스텔라 나이츠: 픽셀 수집형 RPG": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=io.burgermonster.outpick.stk&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "연운": {
+   "rating": "15세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.netease.yysls&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "컴투스프로야구V26": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.com2us.futurecpb.android.google.global.normal&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "퍼즐앤드래곤": {
+   "rating": "7세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=jp.gungho.padKO&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "99강화 나무몽둥이 키우기": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.studiolico.woodenstick&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Blue Protocol: Star Resonance": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.bpsr.apj&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Ragnarok M: Classic": {
+   "rating": "15세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.gravity.romkrzeny.aos&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "달토끼 키우기": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.AbleGames.DalToKi&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "스카이 (게임)": {
+   "rating": "전체이용가",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.tgc.sky.android&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "Gossip Harbor": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.mergegames.gossipharbor&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "가레나 프리 파이어": {
+   "rating": "12세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  },
+  "올드 스쿨 RuneScape": {
+   "rating": "17세 이상",
+   "source": "Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.jagex.oldscape.android&hl=ko&gl=KR",
+   "date": "2026-12-24"
+  }
+ },
+ "not_found": {}
+}

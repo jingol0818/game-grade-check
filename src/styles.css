@@ -363,7 +363,6 @@ code{font:500 .88em/1.5 Consolas,Menlo,monospace;background:var(--soft);border-r
   .ledger tr{display:grid;grid-template-columns:auto 1fr auto;gap:4px 12px;padding:12px 0;border-bottom:1px solid var(--line)}
   .ledger td{border:0;padding:0;font-size:14px}
   .ledger td:first-child{grid-column:1/-1;font-size:16px}
-  .ledger td:nth-child(4)::before{content:"iOS "}
   .ledger td:last-child{display:none}
 }
 @media(max-width:370px){

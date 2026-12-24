@@ -87,7 +87,7 @@ GUARDS = {
     "투 더 문": lambda x: x["verdict"] == "none",
     "스위치": lambda x: x["verdict"] == "none",
     "2048": lambda x: x["verdict"] == "none",
-    "바이오하자드": lambda x: x["verdict"] == "none",
+    "바이오하자드": lambda x: x["verdict"] == "exact" and x["rec"]["givenrate"] == "청소년이용불가",
     "Diablo II": lambda x: x["mixed"] and x["rec"]["givenrate"] == "청소년이용불가",
     "카발온라인": lambda x: x["mixed"] and x["rec"]["givenrate"] == "청소년이용불가",
     "오버워치": lambda x: x["mixed"] and x["rec"]["givenrate"] == "15세이용가",

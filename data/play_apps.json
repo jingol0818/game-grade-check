@@ -1,0 +1,387 @@
+{
+ "Roblox": {
+  "id": "com.roblox.client",
+  "title": "로블록스 (Roblox)",
+  "company": "Roblox Corporation"
+ },
+ "로열 매치": {
+  "id": "com.dreamgames.royalmatch",
+  "title": "로얄 매치 Royal Match",
+  "company": "Dream Games, Ltd."
+ },
+ "Block Blast!": {
+  "id": "com.block.juggle",
+  "title": "블록 블라스트 (Block Blast)",
+  "company": "HungryStudio"
+ },
+ "브롤스타즈": {
+  "id": "com.supercell.brawlstars",
+  "title": "브롤스타즈",
+  "company": "Supercell"
+ },
+ "명일방주": {
+  "id": "com.YoStarKR.Arknights",
+  "title": "명일방주",
+  "company": "Yostar Limited."
+ },
+ "왕자영요": {
+  "id": "com.levelinfinite.sgameGlobal",
+  "title": "아너 오브 킹즈",
+  "company": "Level Infinite"
+ },
+ "화이트아웃 서바이벌": {
+  "id": "com.gof.global",
+  "title": "WOS: 화이트아웃 서바이벌",
+  "company": "Century Games PTE. LTD."
+ },
+ "AFK 새로운 여정": {
+  "id": "com.farlightgames.igame.gp",
+  "title": "AFK: 새로운 여정",
+  "company": "FARLIGHT"
+ },
+ "Albion Online": {
+  "id": "com.albiononline",
+  "title": "알비온 온라인 - 방대한 오픈 월드 MMORPG",
+  "company": "Sandbox Interactive GmbH"
+ },
+ "Free Fire": {
+  "id": "com.dts.freefireth",
+  "title": "Free Fire: Winterlands",
+  "company": "GARENA INTERNATIONAL I"
+ },
+ "Monopoly Go": {
+  "id": "com.scopely.monopolygo",
+  "title": "MONOPOLY GO! (모노폴리 GO!)",
+  "company": "Scopely"
+ },
+ "클래시 로얄": {
+  "id": "com.supercell.clashroyale",
+  "title": "클래시 로얄 (Clash Royale)",
+  "company": "Supercell"
+ },
+ "Black Desert Mobile": {
+  "id": "com.pearlabyss.blackdesertm",
+  "title": "검은사막 모바일",
+  "company": "PEARL ABYSS"
+ },
+ "가십하버: 합성 & 스토리 게임": {
+  "id": "com.mergegames.gossipharbor",
+  "title": "가십하버: 합성 & 스토리 게임",
+  "company": "Microfun Limited"
+ },
+ "블루 아카이브": {
+  "id": "com.nexon.bluearchive",
+  "title": "블루 아카이브",
+  "company": "NEXON Company"
+ },
+ "승리의 여신: 니케": {
+  "id": "com.proximabeta.nikke",
+  "title": "승리의 여신: 니케",
+  "company": "Level Infinite"
+ },
+ "Data Wing": {
+  "id": "com.DanVogt.DATAWING",
+  "title": "DATA WING",
+  "company": "Dan Vogt"
+ },
+ "Last War: Survival Game": {
+  "id": "com.fun.lastwar.gp",
+  "title": "라스트 워: 서바이벌",
+  "company": "FUNFLY PTE. LTD."
+ },
+ "Two Dots": {
+  "id": "com.weplaydots.twodotsandroid",
+  "title": "Two Dots",
+  "company": "PlayDots"
+ },
+ "쿠키런: 킹덤": {
+  "id": "com.devsisters.ck",
+  "title": "쿠키런: 킹덤",
+  "company": "Devsisters Corporation"
+ },
+ "Flow Free": {
+  "id": "com.bigduckgames.flow",
+  "title": "Flow Free",
+  "company": "Big Duck Games LLC"
+ },
+ "EVE Echoes": {
+  "id": "com.netease.eve.en",
+  "title": "EVE Echoes",
+  "company": "NetEase Games"
+ },
+ "I Love Hue": {
+  "id": "com.zutgames.ilovehue",
+  "title": "I Love Hue",
+  "company": "Zut!"
+ },
+ "Mobile Legends: Bang Bang": {
+  "id": "com.mobile.legends",
+  "title": "모바일 레전드: Bang Bang",
+  "company": "MOONTON"
+ },
+ "Old School RuneScape": {
+  "id": "com.jagex.oldscape.android",
+  "title": "Old School RuneScape",
+  "company": "Jagex Games Studio"
+ },
+ "Pokémon TCG Pocket": {
+  "id": "jp.pokemon.pokemontcgp",
+  "title": "포켓몬 카드 게임 Pocket",
+  "company": "The Pokémon Company"
+ },
+ "Trickcal Revive": {
+  "id": "com.epidgames.trickcalrevive",
+  "title": "트릭컬 리바이브",
+  "company": "EPIDGames"
+ },
+ "Unciv": {
+  "id": "com.unciv.app",
+  "title": "Unciv",
+  "company": "Yair Morgenstern"
+ },
+ "구스구스덕": {
+  "id": "com.Gaggle.fun.GooseGooseDuck",
+  "title": "Goose Goose Duck",
+  "company": "Gaggle North"
+ },
+ "스카이: 빛의 아이들": {
+  "id": "com.tgc.sky.android",
+  "title": "SKY - 빛의 아이들",
+  "company": "thatgamecompany inc"
+ },
+ "서머너즈 워: 천공의 아레나": {
+  "id": "com.com2us.smon.normal.freefull.google.kr.android.common",
+  "title": "서머너즈 워: 천공의 아레나",
+  "company": "Com2uS"
+ },
+ "모뉴먼트 밸리": {
+  "id": "com.ustwo.monumentvalley",
+  "title": "Monument Valley",
+  "company": "ustwo games"
+ },
+ "몬스터 스트라이크": {
+  "id": "jp.co.mixi.monsterstrike",
+  "title": "モンスターストライク",
+  "company": "XFLAG, Inc."
+ },
+ "세븐나이츠 리버스": {
+  "id": "com.netmarble.tskgb",
+  "title": "세븐나이츠 리버스",
+  "company": "Netmarble"
+ },
+ "킹갓캐슬": {
+  "id": "com.awesomepiece.castle",
+  "title": "킹갓캐슬: 빛의 운명",
+  "company": "AWESOMEPIECE"
+ },
+ "운빨존많겜": {
+  "id": "com.percent.aos.luckydefense",
+  "title": "운빨존많겜",
+  "company": "111%"
+ },
+ "클래시 오브 클랜": {
+  "id": "com.supercell.clashofclans",
+  "title": "클래시 오브 클랜",
+  "company": "Supercell"
+ },
+ "타워 오브 판타지": {
+  "id": "com.levelinfinite.hotta.gp",
+  "title": "타워 오브 판타지 글로벌",
+  "company": "Perfect World Games"
+ },
+ "좋은 피자, 위대한 피자": {
+  "id": "com.tapblaze.pizzabusiness",
+  "title": "좋은 피자, 위대한 피자: 힐링 피자가게 게임",
+  "company": "TapBlaze"
+ },
+ "톨람 온라인": {
+  "id": "com.asobimo.toramonline",
+  "title": "RPG 토람 온라인 Toram Online MMORPG",
+  "company": "Asobimo, Inc."
+ },
+ "브라운더스트2": {
+  "id": "com.neowizgames.game.browndust2",
+  "title": "브라운더스트2 - 가슴 벅찬 RPG",
+  "company": "NEOWIZ"
+ },
+ "프린세스 커넥트!": {
+  "id": "com.kakaogames.pcr",
+  "title": "프린세스 커넥트! Re:Dive",
+  "company": "Kakao Games Corp."
+ },
+ "포켓몬 GO": {
+  "id": "com.nianticlabs.pokemongo",
+  "title": "Pokémon GO",
+  "company": "Scopely Explore, Inc."
+ },
+ "하스스톤": {
+  "id": "com.blizzard.wtcg.hearthstone",
+  "title": "하스스톤",
+  "company": "Blizzard Entertainment, Inc."
+ },
+ "헤이데이": {
+  "id": "com.supercell.hayday",
+  "title": "헤이데이",
+  "company": "Supercell"
+ },
+ "에보니": {
+  "id": "com.topgamesinc.evony",
+  "title": "에보니 - 왕의 귀환",
+  "company": "TG Inc."
+ },
+ "레전드 오브 슬라임": {
+  "id": "com.loadcomplete.slimeidle",
+  "title": "레전드 오브 슬라임: 방치형 RPG",
+  "company": "LoadComplete"
+ },
+ "Dofus Touch": {
+  "id": "com.ankama.dofustouch",
+  "title": "DOFUS Touch – 온라인 MMORPG",
+  "company": "ANKAMA GAMES"
+ },
+ "어나더 에덴": {
+  "id": "games.wfs.anothereden",
+  "title": "ANOTHER EDEN 시공을 넘는 고양이",
+  "company": "WFS, Inc."
+ },
+ "몬길: 스타다이브": {
+  "id": "com.netmarble.monster2",
+  "title": "몬길: STAR DIVE",
+  "company": "Netmarble"
+ },
+ "미르의전설2: 레볼루션": {
+  "id": "com.lycq.kr.and",
+  "title": "미르의 전설2: 레볼루션",
+  "company": "Xsoga Game"
+ },
+ "죠죠의 기묘한 모험: 골든 스피릿": {
+  "id": "com.wanda.jojo.gp.global",
+  "title": "죠죠의 기묘한 모험: 골든 스피릿",
+  "company": "Wanda Cinemas Games"
+ },
+ "창세기전 모바일": {
+  "id": "com.linegames.gm",
+  "title": "창세기전 모바일 - 서풍의 광시곡",
+  "company": "LINE Games"
+ },
+ "크리스탈 오브 아틀란": {
+  "id": "com.crystal.usad",
+  "title": "Crystal of Atlan",
+  "company": "Skystone Games Pte. Ltd."
+ },
+ "타일 서바이벌": {
+  "id": "com.funplus.ts.global",
+  "title": "타일 서바이벌",
+  "company": "FunPlus International AG"
+ },
+ "파이널 판타지 택틱스: 더 워 오브 더 라이온즈": {
+  "id": "com.square_enix.android_googleplay.FFT_en2",
+  "title": "FINAL FANTASY TACTICS : WotL",
+  "company": "SQUARE ENIX Co.,Ltd."
+ },
+ "픽셀 용병단": {
+  "id": "com.zc.collection",
+  "title": "픽셀용병단: 수집형 RPG",
+  "company": "ENSOUL"
+ },
+ "화산파 키우기": {
+  "id": "com.dragonheart.muhyeop",
+  "title": "화산파 키우기 : 방치형 무협 RPG",
+  "company": "DragonHeart"
+ },
+ "VRChat": {
+  "id": "com.vrchat.mobile.playstore",
+  "title": "VRChat",
+  "company": "VRChat Inc."
+ },
+ "도깨비의 세계": {
+  "id": "com.kakaogames.dokkaebi",
+  "title": "도깨비의세계",
+  "company": "Kakao Games Corp."
+ },
+ "제우스: 오만의 신": {
+  "id": "com.com2us.es.android.google.kr.normal",
+  "title": "제우스: 오만의 신",
+  "company": "Com2uS"
+ },
+ "메이플 키우기": {
+  "id": "com.nexon.ma",
+  "title": "메이플 키우기",
+  "company": "NEXON Company"
+ },
+ "마비노기 모바일": {
+  "id": "com.nexon.devcat.mm",
+  "title": "마비노기 모바일",
+  "company": "NEXON Company"
+ },
+ "실버 팰리스": {
+  "id": "com.elementagames.silverpalace.google",
+  "title": "실버 팰리스",
+  "company": "Elementa Games"
+ },
+ "Monument Valley 3": {
+  "id": "com.ustwogames.mv3",
+  "title": "Monument Valley 3",
+  "company": "ustwo games"
+ },
+ "스텔라 나이츠: 픽셀 수집형 RPG": {
+  "id": "io.burgermonster.outpick.stk",
+  "title": "스텔라 나이츠: 픽셀 수집형 RPG",
+  "company": "CookApps"
+ },
+ "연운": {
+  "id": "com.netease.yysls",
+  "title": "연운",
+  "company": "Netease Games Global"
+ },
+ "컴투스프로야구V26": {
+  "id": "com.com2us.futurecpb.android.google.global.normal",
+  "title": "컴투스프로야구V26",
+  "company": "Com2uS"
+ },
+ "퍼즐앤드래곤": {
+  "id": "jp.gungho.padKO",
+  "title": "퍼즐앤드래곤",
+  "company": "GungHo Online Entertainment, Inc."
+ },
+ "99강화 나무몽둥이 키우기": {
+  "id": "com.studiolico.woodenstick",
+  "title": "99강화 나무몽둥이 : 키우기",
+  "company": "STUDIO LICO Corp."
+ },
+ "Blue Protocol: Star Resonance": {
+  "id": "com.bpsr.apj",
+  "title": "Blue Protocol: Star Resonance",
+  "company": "A PLUS JAPAN"
+ },
+ "Ragnarok M: Classic": {
+  "id": "com.gravity.romkrzeny.aos",
+  "title": "라그나로크M: Classic",
+  "company": "GRAVITY Co., Ltd."
+ },
+ "달토끼 키우기": {
+  "id": "com.AbleGames.DalToKi",
+  "title": "달토끼 키우기",
+  "company": "Ablegames"
+ },
+ "스카이 (게임)": {
+  "id": "com.tgc.sky.android",
+  "title": "SKY - 빛의 아이들",
+  "company": "thatgamecompany inc"
+ },
+ "Gossip Harbor": {
+  "id": "com.mergegames.gossipharbor",
+  "title": "가십하버: 합성 & 스토리 게임",
+  "company": "Microfun Limited"
+ },
+ "가레나 프리 파이어": {
+  "id": "com.dts.freefireth",
+  "title": "Free Fire: Winterlands",
+  "company": "GARENA INTERNATIONAL I"
+ },
+ "올드 스쿨 RuneScape": {
+  "id": "com.jagex.oldscape.android",
+  "title": "Old School RuneScape",
+  "company": "Jagex Games Studio"
+ }
+}

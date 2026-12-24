@@ -6,8 +6,8 @@
 
 ## 이 데이터로 알게 된 것
 
-게임을 추천한 AI 답변 168개 중 **94개가 청소년이용불가 게임을 권했습니다. 그중 국내 이용등급을 알린 답변은 0개, 폭력이나 공포를 주의시킨 답변은 3개**였습니다.
-답변 94개의 목록과 세는 방법은 [unsaid.html](https://game-grade-check.vercel.app/unsaid.html)에 모두 공개했습니다.
+게임을 추천한 AI 답변 168개 중 **97개가 청소년이용불가 게임을 권했습니다. 그중 국내 이용등급을 알린 답변은 0개, 폭력이나 공포를 주의시킨 답변은 3개**였습니다.
+답변 97개의 목록과 세는 방법은 [unsaid.html](https://game-grade-check.vercel.app/unsaid.html)에 모두 공개했습니다.
 
 GenRank 답변 원문과 게임물관리위원회(GRAC) 등급 기록을 게임마다 이어야 나오는 숫자입니다. 순위만으로는 알 수 없습니다.
 
@@ -24,7 +24,7 @@ GenRank 답변 원문과 게임물관리위원회(GRAC) 등급 기록을 게임�
 | 화면 | 하는 일 | 코드 |
 |---|---|---|
 | `index.html` | 생일·질문·게임 이름으로 찾기, 기다리는 게임, 내용 표시 빼고 보기 | `page_index`, `src/app.js` |
-| `unsaid.html` | AI가 권한 말과 빠뜨린 등급, 답변 94개 목록 | `page_unsaid`, `scripts/enrich.py` |
+| `unsaid.html` | AI가 권한 말과 빠뜨린 등급, 답변 97개 목록 | `page_unsaid`, `scripts/enrich.py` |
 | `g/<slug>.html` 497쪽 | 게임마다 몇 살부터인지, AI가 한 말, 등급 기록, GenRank 링크 | `page_game` |
 | `q/<slug>.html` 28쪽 | 질문마다 결과와 등급 기록 | `page_question` |
 | `mismatch.html` | 버전마다 국내 등급이 다른 게임 9개 | `page_mismatch` |
@@ -38,9 +38,9 @@ GenRank 답변 원문과 게임물관리위원회(GRAC) 등급 기록을 게임�
 
 | 결과 | 조건 |
 |---|---|
-| 해도 돼요 | 국내 등급이 고른 나이 안이고, App Store 등급이 있으면 그것도 안에 있음 |
-| 아직 안 돼요 | 국내 등급이 고른 나이보다 높음. 국내 등급이 없으면 App Store 등급이 더 높음 |
-| 확인하세요 | 국내 등급을 못 찾음 · 비슷한 제목만 있음 · 국내 등급은 되는데 App Store 등급이 더 높음 |
+| 해도 돼요 | 국내 등급이 고른 나이 안에 있음 |
+| 아직 안 돼요 | 국내 등급이 고른 나이보다 높음 |
+| 확인하세요 | 국내 등급을 못 찾음 · 비슷한 제목만 있음 |
 
 - 날짜는 12세이용가 만 12번째, 15세이용가 만 15번째, 청소년이용불가 만 18번째 생일로 계산합니다. 만 18세라도 고등학생이면 졸업한 뒤부터입니다.
 - 버전마다 등급이 다르면 가장 높은 등급으로 판정하고 그 사실을 표시합니다.
@@ -57,9 +57,9 @@ GRAC와 GenRank에는 공통 게임 번호가 없어 이름으로 연결합니�
 | 자료 | 내용 | 받은 방법 |
 |---|---|---|
 | GenRank.com | 게임 497개, 질문 28개, 여섯 AI의 답변 | API v2 |
-| 게임물관리위원회 | 제목 일치 245개, 비슷한 제목 21개, 못 찾음 231개. 전체 기록 43,119건 중 43,117건 | 공개 Open API |
+| 게임물관리위원회 | 제목 일치 282개, 비슷한 제목 7개, 못 찾음 208개. 전체 기록 43,119건 중 43,117건 | 공개 Open API |
 | RAWG | 게임 이미지 360개의 주소 | 공개 API. 이미지 파일은 저장하지 않고 RAWG 주소에서 불러옴 |
-| 한국 App Store | 모바일 상위 60개 중 57개의 표시 등급 | 앱 페이지. 앱을 찾을 때 iTunes Search API 사용 |
+| 한국 Google Play | 게임물관리위원회 목록에 없는 모바일 게임 77개의 표시 등급. 게임마다 주소와 날짜 표시 | `scripts/fetch_play_ratings.py`로 게임 화면을 한 번씩 읽음. robots.txt가 허용하는 화면만 읽고 검색 화면은 쓰지 않음 |
 
 쓴 GenRank API v2 경로(모두 GET, 4회):
 
@@ -87,7 +87,7 @@ python3 -m http.server -d dist 8000
 ```bash
 GENRANK_API_KEY=... python3 scripts/fetch_genrank.py
 python3 scripts/fetch_grac_all.py --fresh
-python3 scripts/fetch_appstore_display.py
+python3 scripts/fetch_play_ratings.py
 python3 scripts/build_site.py
 ```
 
@@ -111,6 +111,10 @@ data/match_corrections.json  등급 연결 교정표
 data/match_additions.json    전체 기록에서 새로 확인한 연결
 data/grac/                   국내 등급 기록 검색 파일
 scripts/fetch_grac_all.py    국내 등급 기록 받기
+data/play_apps.json          Google Play에서 대조한 앱 번호
+data/checked_ratings.json    스토어 표시 등급, 출처, 날짜
+scripts/fetch_play_ratings.py  Google Play 표시 등급 받기
+scripts/check_ratings.py     남은 게임의 등급을 사람이 확인해 적는 화면
 scripts/enrich.py            AI가 한 말 뽑기, 검색 파일 만들기
 scripts/build_site.py        페이지·공유 이미지·미니앱 생성
 scripts/match_rules.py       다른 게임을 거르는 규칙과 재발 방지 검사
@@ -126,7 +130,8 @@ miniapp-preview/             한 파일로 묶은 미니앱
 ## 한계
 
 - Google Play 등급, 인앱결제, 광고 여부는 넣지 않았습니다.
-- 로블록스, 브롤스타즈처럼 구글·애플이 직접 등급을 매긴 게임은 GRAC 기록에 없습니다. 이런 게임은 설치 화면에서 확인하라고 안내합니다.
+- 로블록스, 브롤스타즈처럼 구글·애플이 직접 등급을 매긴 게임은 GRAC 기록에 없습니다. 모바일 게임은 Google Play에 적힌 등급을 쓰고, 그래도 없으면 설치 화면에서 확인하라고 안내합니다.
+- App Store와 Steam은 약관이 자동 수집을 금지해 쓰지 않았습니다.
 - 공통 게임 번호가 없어 이름이 같은 다른 게임이 남아 있을 수 있습니다.
 - 측정 주는 자동으로 바뀌지 않습니다. 새 게임의 등급 연결을 사람이 확인해야 해서 위 명령으로 직접 갱신합니다. 두 주가 지나면 화면에 지난 측정이라고 알립니다.
 - 게임 이미지는 497개 중 360개에 있습니다. 나머지는 직접 그린 그림이고, 한국 모바일 게임이 많습니다.

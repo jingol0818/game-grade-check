@@ -70,53 +70,6 @@
    "Tetris (구 레코드 cancelstatus=True, 최신은 전체이용가)"
   ]
  },
- "apple": {
-  "sample_size": 60,
-  "sample_pool_mobile_game_entities": 130,
-  "iTunes_calls": 64,
-  "verdict_counts": {
-   "exact": 52,
-   "similar": 8
-  },
-  "matched_pct": 100.0,
-  "contentAdvisoryRating": {
-   "12+": 30,
-   "9+": 7,
-   "17+": 11,
-   "4+": 12
-  },
-  "price": {
-   "무료": 56,
-   "유료": 4
-  },
-  "paid_list": [
-   [
-    "Stardew Valley",
-    "￦7,700"
-   ],
-   [
-    "발라트로",
-    "￦7,800"
-   ],
-   [
-    "모뉴먼트 밸리",
-    "￦6,600"
-   ],
-   [
-    "Mini Metro",
-    "￦6,600"
-   ]
-  ],
-  "grac_vs_apple_discrepancy": {
-   "discrepancy": 11,
-   "compared": 23,
-   "pct": 47.8
-  }
- },
- "combined": {
-  "sample_60_any_rating_matched": 60,
-  "sample_60_grac_only": 25
- },
  "per_question": [
   {
    "slug": "games-considered-must-play-classics-ko",

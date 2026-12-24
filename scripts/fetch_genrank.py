@@ -124,7 +124,7 @@ def main():
     run("/categories/products-baby-boardgames/questions", {"language": "ko", "limit": "200"}, "boardgames_questions.json")
 
     print("완료 — 이제 `python3 scripts/build_site.py` 로 dist/를 다시 만드세요.")
-    print("참고: GRAC·Apple 매칭 캐시(game_match_table.csv · apple_match.json)는 scripts/upstream/ 의 배치 스크립트로 갱신합니다. README 참조.")
+    print("참고: GRAC 매칭 캐시(game_match_table.csv)는 scripts/upstream/ 의 배치 스크립트로 갱신합니다. README 참조.")
     return 0
 
 

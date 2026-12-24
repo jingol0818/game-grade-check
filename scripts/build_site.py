@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """게임등급체크 — 정적 사이트 빌더.
 
-`data/spike/`의 실측 스냅샷(GenRank API v2 응답 + GRAC 매칭 + App Store 표시 등급)과 교정표만 읽어
+`data/spike/`의 실측 스냅샷(GenRank API v2 응답 + GRAC 매칭)과 교정표, 스토어 표시 등급표만 읽어
 `dist/`에 정적 HTML·JSON(JS 데이터)·CSS·JS·OG 이미지·sitemap·robots를 생성한다.
 
 사용:
@@ -51,10 +51,11 @@ AGES = [
 AGE_BY_KEY = {a["key"]: a for a in AGES}
 
 GRAC_AGE = {"전체이용가": 0, "12세이용가": 12, "15세이용가": 15, "청소년이용불가": 18}
-# 한국 App Store 앱 페이지에 표시되는 연령 등급. 19+는 청소년이용불가와 같은 경계(18세+ 기준)로 본다.
-APPLE_AGE = {"전체": 0, "4+": 0, "9+": 9, "12+": 12, "13+": 13, "15+": 15, "16+": 16, "17+": 17, "18+": 18, "19+": 18}
-SAME_BORDER = {("전체이용가", "전체"), ("전체이용가", "4+"), ("12세이용가", "12+"), ("15세이용가", "15+"), ("청소년이용불가", "19+")}
-RATE_SHORT = {"전체이용가": "전체", "12세이용가": "12세", "15세이용가": "15세", "청소년이용불가": "청불"}
+# 스토어 화면에 적힌 그대로 옮긴 표시와 기준 나이
+STORE_AGE = {f"{n}세 이상": n for n in (3, 7, 12, 15, 16, 17, 18)}
+STORE_AGE["19세 이상"] = 18
+RATE_AGE = {**GRAC_AGE, **STORE_AGE}
+RATE_SHORT = {"전체이용가": "전체", "12세이용가": "12세", "15세이용가": "15세", "청소년이용불가": "청불", **{k: k.split()[0] for k in STORE_AGE}}
 
 # 답변이 이용자에게 나이를 되물었는지 / 이용등급을 언급했는지 찾는 식
 ASK_AGE = re.compile(r"[^.\n]*(?:나이|연령|몇 ?살|자녀)[^.\n]*(?:\?|알려|말씀)[^.\n]*")
@@ -162,8 +163,6 @@ def load_spike(spike_dir):
         data["gquestions"] = json.load(f)
     with open(d / "entity_pool.json", encoding="utf-8") as f:
         data["pool"] = json.load(f)
-    with open(d / "apple_match.json", encoding="utf-8") as f:
-        data["apple"] = json.load(f)
     with open(d / "summary_stats.json", encoding="utf-8") as f:
         data["summary"] = json.load(f)
     with open(d / "game_match_table.csv", encoding="utf-8-sig", newline="") as f:
@@ -175,8 +174,7 @@ def load_spike(spike_dir):
         if m["name"] in more:
             m["verdict"], m["records"] = "exact", more[m["name"]]
     data["corrected"] = match_rules.correct(matches, REPO / "data" / "match_corrections.json")
-    with open(d / "apple_kr_display.json", encoding="utf-8") as f:
-        data["ios"] = json.load(f)
+    data["hand"] = json.loads((REPO / "data" / "checked_ratings.json").read_text(encoding="utf-8"))["games"]
     return data
 
 
@@ -184,7 +182,6 @@ def build_dataset(data):
     bulk = data["bulk"]
     pool_entities = data["pool"]["entities"]
     pool_by_slug = {e["slug"]: e for e in pool_entities}
-    apple_by_name = {a["name"]: a for a in data["apple"]}
     corrected = data["corrected"]
     recs_by_gi = {}
     rows = data["rows"]
@@ -199,11 +196,9 @@ def build_dataset(data):
         r = rows.get(e["name"])
         if r is None:
             continue
-        ap = apple_by_name.get(e["name"])
-        app = ap.get("app") if ap else None
         c = corrected[e["name"]]
         rec = c["rec"] or {}
-        ios = data["ios"].get(e["name"]) or {}
+        hand = (data["hand"].get(e["name"]) or {}) if c["verdict"] != "exact" else {}
         descs = [x for x in (rec.get("descriptors") or "").split(",") if x]
         rates = sorted({x["givenrate"] for x in c["recs"]}, key=lambda x: GRAC_AGE[x])
         g = {
@@ -224,8 +219,8 @@ def build_dataset(data):
             "ge": rec.get("genre") or "",
             "en": rec.get("entname") or "",
             "gx": f"{RATE_SHORT[rates[0]]}~{RATE_SHORT[rates[-1]]}" if c["mixed"] else "",
-            "ar": ios.get("display") or "",
-            "au": ((app or {}).get("trackViewUrl") or "") if ios.get("display") else "",
+            # 게임물관리위원회 목록에 없는 게임의 스토어 표시 등급
+            "hr": hand.get("rating") or "", "hs": hand.get("source") or "", "hu": hand.get("url") or "", "hd": hand.get("date") or "",
         }
         gi_by_name[e["name"]] = g["i"]
         recs_by_gi[g["i"]] = c["recs"]
@@ -275,13 +270,8 @@ def build_dataset(data):
         rates = {}
         descs = {}
         ex = sim = none = 0
-        apple_n = 0
-        apple_rates = {}
         for it in items:
             g = games[it["gi"]]
-            if g["ar"]:
-                apple_n += 1
-                apple_rates[g["ar"]] = apple_rates.get(g["ar"], 0) + 1
             if g["gv"] == "exact":
                 ex += 1
                 rates[g["gr"]] = rates.get(g["gr"], 0) + 1
@@ -292,7 +282,7 @@ def build_dataset(data):
             else:
                 none += 1
         q["stats"] = {"exact": ex, "similar": sim, "none": none,
-                      "rates": rates, "descs": descs, "apple_n": apple_n, "apple_rates": apple_rates}
+                      "rates": rates, "descs": descs}
 
     # 질문 slug 빠른 접근
     q_by_slug = {q["slug"]: q for q in questions}
@@ -306,14 +296,11 @@ def build_dataset(data):
 
     # 전체 통계 (교정한 데이터에서 다시 계산)
     exact_games = [g for g in games if g["gv"] == "exact"]
-    rate_cnt, desc_cnt, ios_cnt = {}, {}, {}
+    rate_cnt, desc_cnt = {}, {}
     for g in exact_games:
         rate_cnt[g["gr"]] = rate_cnt.get(g["gr"], 0) + 1
         for x in g["gd"]:
             desc_cnt[x] = desc_cnt.get(x, 0) + 1
-    for g in games:
-        if g["ar"]:
-            ios_cnt[g["ar"]] = ios_cnt.get(g["ar"], 0) + 1
     slugs = {q["slug"] for q in questions}
     answers = [(res["question"], x) for res in bulk["results"] if res["question"]["slug"] in slugs
                for x in res["responses"]]
@@ -323,8 +310,8 @@ def build_dataset(data):
         "exact": len(exact_games),
         "similar": sum(g["gv"] == "similar" for g in games),
         "none": sum(g["gv"] == "none" for g in games),
-        "rates": rate_cnt, "descs": desc_cnt, "ios": ios_cnt, "ios_n": sum(ios_cnt.values()),
-        "ios_sample": len(data["apple"]),
+        "rates": rate_cnt, "descs": desc_cnt,
+        "hand": sum(bool(g["hr"]) for g in games),
         "hard": rate_cnt.get("청소년이용불가", 0),
         "mixed": [g for g in exact_games if g["gx"]],
         "top": {n: pct(sum(g["gv"] != "none" for g in games[:n]), n) for n in (20, 50, 100)},
@@ -354,24 +341,17 @@ def build_dataset(data):
     return ds
 
 
+def known(g):
+    """판정에 쓰는 국내 등급. 게임물관리위원회 목록에 없으면 스토어 표시 등급, 그것도 없으면 빈 값."""
+    return g["gr"] if g["gv"] == "exact" else g["hr"]
+
+
 def classify(g, need):
     """method.html의 규칙과 app.js의 classify()와 동일."""
-    if g["gv"] == "exact":
-        ga = GRAC_AGE.get(g["gr"])
-        if ga is None:
-            return {"lane": "check", "code": "unknown"}
-        if ga > need:
-            return {"lane": "block", "code": "grac"}
-        if g["ar"] and APPLE_AGE.get(g["ar"], 0) > need:
-            return {"lane": "check", "code": "apple"}
-        return {"lane": "pass", "code": "ok"}
-    if g["gv"] == "similar":
-        return {"lane": "check", "code": "similar"}
-    if g["ar"]:
-        if APPLE_AGE.get(g["ar"], 0) > need:
-            return {"lane": "block", "code": "appleonly"}
-        return {"lane": "check", "code": "noneapple"}
-    return {"lane": "check", "code": "none"}
+    k = known(g)
+    if k:
+        return {"lane": "block", "code": "over"} if RATE_AGE[k] > need else {"lane": "pass", "code": "ok"}
+    return {"lane": "check", "code": g["gv"]}
 
 
 def compute_lanes(ds, q_slug, age_key):
@@ -389,48 +369,6 @@ def crit_text(age_key):
     return AGE_BY_KEY[age_key]["crit"]
 
 
-def grac_label(g):
-    if g["gv"] == "exact":
-        return g["gr"]
-    if g["gv"] == "similar":
-        return "유사 레코드 " + g["gr"]
-    return "국내 등급 없음"
-
-
-def apple_label(g):
-    return f"iOS {g['ar']}" if g["ar"] else "iOS 미확인"
-
-
-def desc_line(g):
-    if g["gv"] != "exact":
-        return ""
-    if g["gd"]:
-        return "내용표시 " + "·".join(g["gd"])
-    return "내용표시 없음"
-
-
-def why_text(g, res, age_key):
-    crit = crit_text(age_key)
-    code = res["code"]
-    if code == "grac":
-        if g["gx"]:
-            return ("버전 차이", f"버전마다 국내 등급이 다릅니다({g['gx']}). 높은 등급으로 보면 {crit}을 넘습니다.")
-        extra = f" iOS 표시는 {g['ar']}." if g["ar"] else ""
-        return ("초과", f"국내 {g['gr']} — {crit}을 넘습니다." + extra)
-    if code == "appleonly":
-        return ("초과", f"국내 등급은 없고 iOS가 {g['ar']} — {crit}을 넘습니다.")
-    if code == "apple":
-        return ("iOS 초과", f"국내는 {g['gr']}로 기준 안이지만 iOS는 {g['ar']} — 두 등급이 다릅니다.")
-    if code == "similar":
-        t = g["gt"] if len(g["gt"]) <= 26 else g["gt"][:24].rstrip() + "…"
-        return ("유사", f"같은 제목의 국내 레코드가 없고, 유사 제목 \"{t}\"({g['gr']})만 있습니다 — 같은 게임인지 확인이 필요합니다.")
-    if code == "noneapple":
-        return ("미등재", f"국내 등급 정보가 없고 iOS는 {g['ar']} — 국내 심의 등급은 확인되지 않았습니다.")
-    if code == "none":
-        return ("미등재", "국내 등급도 iOS 등급도 확인하지 못했습니다 — 직접 확인이 필요합니다.")
-    return ("확인", "확인이 필요한 항목입니다.")
-
-
 # --------------------------------------------------------------------------
 # HTML 조각 (SSR) — src/app.js의 템플릿과 같은 구조
 # --------------------------------------------------------------------------
@@ -438,7 +376,7 @@ def why_text(g, res, age_key):
 LANES = ("pass", "block", "check")
 AGE_TITLE = {"all": "누구나 해도 되는 게임", "9": "9세가 해도 되는 게임", "12": "12세가 해도 되는 게임",
              "15": "15세가 해도 되는 게임", "18": "18세 이상이면 해도 되는 게임"}
-LANE_NOTE = {"pass": "", "block": "등급이 고른 나이보다 높아요", "check": "국내 등급을 찾지 못했거나 두 등급이 엇갈려요"}
+LANE_NOTE = {"pass": "", "block": "등급이 고른 나이보다 높아요", "check": "국내 등급을 찾지 못했거나 유사한 제목만 있어요"}
 
 ICONS = {
     "PC": '<rect x="4" y="7" width="30" height="20" rx="3" fill="#33433c"/><path d="M7 10h24v14H7z" fill="#7fd0b0"/><path d="M15 27h8l2 5H13z" fill="#9aa8a1"/>',
@@ -467,23 +405,21 @@ def ent_url(g):
 
 def badge_text(g, need):
     """카드 왼쪽 위 등급표. 판정에 쓴 등급을 적는다."""
-    if g["gv"] == "exact":
-        return RATE_SHORT[g["gr"]]
-    if g["gv"] == "none" and g["ar"] and APPLE_AGE.get(g["ar"], 0) > need:
-        return "iOS " + g["ar"]
+    if known(g):
+        return RATE_SHORT[known(g)]
     return "미확인"
 
 
 def card_note(g, res):
     if g["gx"]:
         return "버전마다 " + g["gx"]
-    if res["code"] == "apple":
-        return "App Store 표시는 " + g["ar"]
     if g["gv"] == "exact":
         return " · ".join(g["gd"]) if g["gd"] else "내용 표시 없음"
+    if g["hr"]:
+        return g["hs"] + " 표시 등급"
     if g["gv"] == "similar":
         return "유사한 제목만 있음"
-    return "국내 등급 못 찾음" + (" · App Store " + g["ar"] if g["ar"] and res["code"] == "noneapple" else "")
+    return "국내 등급 못 찾음"
 
 
 RAWG_CROP = "https://media.rawg.io/media/crop/600/400/"
@@ -578,7 +514,7 @@ def source_note(root, mini=False):
     link = ('<button type="button" class="linklike" data-goto-tab="method">판정 규칙과 한계</button>' if mini
             else f'<a href="{root}method.html">판정 규칙과 한계</a>')
     return ('<p class="source-note"><b>출처: GenRank.com</b> 공개 API v2, 한국어, 측정 주 2026-12-20, 방법론 v7.2. '
-            '국내 등급은 게임물관리위원회(GRAC) 공개 목록, iOS 등급은 한국 App Store 앱 페이지에서 2026-12-24 확인했습니다. '
+            '국내 등급은 게임물관리위원회(GRAC) 공개 목록에서 2026-12-24 확인했습니다. 목록에 없는 게임은 Google Play 같은 공식 화면에 적힌 등급을 출처와 함께 표시합니다. '
             + ('카드 그림은 게임 화면이 아니라 직접 그린 그림입니다. ' if mini else '게임 이미지는 <a href="https://rawg.io/" target="_blank" rel="noopener">RAWG</a>에서 불러옵니다. RAWG에 없는 게임은 직접 그린 그림입니다. ') + link + '</p>')
 
 
@@ -676,7 +612,6 @@ def footer(root):
     extra = (f'<a href="{GENRANK_KO}/c/content-gaming" target="_blank" rel="noopener">GenRank 게임 카테고리 ↗</a>'
              f'<a href="{GENRANK_KO}/data" target="_blank" rel="noopener">GenRank 데이터·API ↗</a>'
              '<a href="https://www.grac.or.kr/" target="_blank" rel="noopener">게임물관리위원회 ↗</a>'
-             '<a href="https://apps.apple.com/kr/" target="_blank" rel="noopener">App Store 한국 ↗</a>'
              '<a href="https://rawg.io/" target="_blank" rel="noopener">게임 이미지: RAWG ↗</a>')
     return ('<footer class="foot"><div class="wrap"><div class="foot-links">'
             f'<nav aria-label="바닥글 링크">{links}</nav><nav aria-label="외부 출처">{extra}</nav></div>'
@@ -722,9 +657,9 @@ def layout(*, title, desc, path, root, body, site_url, og, jsonld=None, app=Fals
 
 H1_HOME = 'AI가 추천한 게임,<br class="mb"> 우리 아이가 해도 되나요?'
 SUB_HOME = '아이 생일을 넣으면 안 되는 게임은 며칠부터 되는지 알려 드려요'
-RULES_HTML = ('<ul class="rules"><li><b class="ok">해도 돼요</b><span>국내 등급이 고른 나이 안에 있고, App Store 등급이 있으면 그것도 나이 안에 있습니다.</span></li>'
-              '<li><b class="no">아직 안 돼요</b><span>국내 등급이 고른 나이보다 높습니다. 버전마다 다르면 가장 높은 등급으로 판정합니다. 국내 등급이 없으면 App Store 등급으로 판정합니다.</span></li>'
-              '<li><b class="ask">확인하세요</b><span>국내 등급을 찾지 못했거나, 유사한 제목만 있거나, 국내 등급과 App Store 등급이 엇갈립니다.</span></li></ul>')
+RULES_HTML = ('<ul class="rules"><li><b class="ok">해도 돼요</b><span>국내 등급이 고른 나이 안에 있습니다.</span></li>'
+              '<li><b class="no">아직 안 돼요</b><span>국내 등급이 고른 나이보다 높습니다. 버전마다 다르면 가장 높은 등급으로 판정합니다.</span></li>'
+              '<li><b class="ask">확인하세요</b><span>국내 등급을 찾지 못했거나, 유사한 제목만 있습니다.</span></li></ul>')
 
 
 def q_groups(ds, root):
@@ -739,13 +674,13 @@ def faq_items(ds):
     st, n = ds["stat"], len(ds["games"])
     return [
         ("AI가 추천한 게임을 아이가 해도 되는지 어떻게 판정하나요?",
-         "국내 심의등급(GRAC)을 고른 나이와 비교합니다. 국내 등급이 기준 안이고 App Store 등급도 기준 안이면 통과, 국내 등급이 없거나 두 등급이 어긋나면 확인 필요, 국내 등급이 기준을 넘으면 불가입니다."),
+         "국내 심의등급(GRAC)을 고른 나이와 비교합니다. 기준 안이면 통과, 기준을 넘으면 불가, 국내 등급을 찾지 못하면 확인 필요입니다."),
         ("AI는 게임을 추천할 때 아이 나이를 묻나요?",
          f"GenRank.com이 측정한 게임 질문 28개의 AI 답변 {st['answers']}개를 확인한 결과, 이용자의 나이를 되물은 답변은 {len(st['asked'])}개였습니다(측정 주 2026-12-20)."),
         ("아이가 몇 월 며칠부터 할 수 있는지는 어떻게 계산하나요?",
          "12세이용가는 만 12번째 생일, 15세이용가는 만 15번째 생일, 청소년이용불가는 만 18번째 생일로 계산합니다. 게임산업법은 고등학교에 다니는 학생을 청소년에 포함하므로 만 18세라도 고등학생이면 졸업한 뒤부터입니다."),
         ("국내 등급을 확인하지 못한 게임은 위험한가요?",
-         f"아닙니다. AI가 추천한 게임 {n}개 중 {st['none']}개는 게임물관리위원회(GRAC) 공개 목록에서 같은 게임을 찾지 못했다는 뜻입니다. App Store 등급을 확인한 게임은 함께 표시합니다."),
+         f"아닙니다. AI가 추천한 게임 {n}개 중 {st['none']}개는 게임물관리위원회(GRAC) 공개 목록에서 같은 게임을 찾지 못했다는 뜻입니다. 이런 게임은 Google Play 같은 공식 화면에 적힌 등급이 있으면 출처와 함께 표시합니다."),
         ("같은 게임인데 버전마다 등급이 다르면 어떻게 하나요?",
          f"가장 높은 등급으로 판정하고 카드에 표시합니다. 이런 게임은 {len(st['mixed'])}개입니다."),
     ]
@@ -789,9 +724,9 @@ def page_index(ds, site_url, root=""):
 
 def grade_cls(gr):
     """등급 자체의 무게 — 대장(ledger)과 같은 색 규칙."""
-    if gr == "청소년이용불가":
+    if RATE_AGE[gr] >= 16:
         return "g-block"
-    if gr == "15세이용가":
+    if RATE_AGE[gr] == 15:
         return "g-warn"
     return "g-pass"
 
@@ -831,18 +766,18 @@ def ledger_html(ds, q):
                 rec += f' · 버전마다 {g["gx"]} 중 높은 등급'
             rate = f'<span class="rate {grade_cls(g["gr"])}">{esc(RATE_SHORT[g["gr"]])}</span>'
             d = ", ".join(g["gd"]) or "없음"
+        elif g["hr"]:
+            rec, d = f'{g["hs"]} 화면에 적힌 등급 · {g["hd"]} 확인', "표시 확인 안 함"
+            rate = f'<span class="rate {grade_cls(g["hr"])}">{esc(RATE_SHORT[g["hr"]])}</span>'
         elif g["gv"] == "similar":
             rec, rate = f'유사한 제목: {g["gt"]} · {g["gratno"]} · {g["gdate"]}', '<span class="rate none">미확인</span>'
         else:
             rem = ds["corrected"][g["n"]]["removed"]
             rec = f'이름이 같거나 유사한 기록 {len(rem)}건은 다른 게임·버전이라 제외' if rem else "공개 목록에서 같은 제목을 찾지 못함"
             rate = '<span class="rate none">미확인</span>'
-        ios = esc(g["ar"]) or "미확인"
-        if g["ar"] and g["au"]:
-            ios = f'<a href="{esc(g["au"])}" target="_blank" rel="noopener">{ios} ↗</a>'
         rows.append(f'<tr><td><a href="{esc(ent_url(g))}" target="_blank" rel="noopener"><b>{esc(g["n"])}</b></a><small>{esc(rec)}</small></td>'
-                    f'<td>{rate}</td><td>{esc(d)}</td><td>{ios}</td><td class="n">{it["m"]}/6</td></tr>')
-    return ('<div class="table-wrap"><table class="tbl ledger"><thead><tr><th>게임 이름과 기록</th><th>국내 등급</th><th>내용 표시</th><th>App Store</th><th>추천한 AI</th></tr></thead>'
+                    f'<td>{rate}</td><td>{esc(d)}</td><td class="n">{it["m"]}/6</td></tr>')
+    return ('<div class="table-wrap"><table class="tbl ledger"><thead><tr><th>게임 이름과 기록</th><th>국내 등급</th><th>내용 표시</th><th>추천한 AI</th></tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div>')
 
 
@@ -864,11 +799,11 @@ def page_question(ds, q, site_url):
     none = st["none"]
 
     title = f'{q["text"]} — 나이별 등급 체크 | 게임등급체크'
-    desc = (f'{q["text"]} 6개 AI 추천 {n}개를 GRAC·iOS 등급과 대조. 국내 등급 확인 {st["exact"]}개 중 '
+    desc = (f'{q["text"]} 6개 AI 추천 {n}개를 국내 등급과 대조. 국내 등급 확인 {st["exact"]}개 중 '
             f'청소년이용불가 {hard}·사행성 {gamb}·폭력성 {viol}, 국내 등급 없음 {none}개. 나이를 고르면 통과·확인 필요·불가가 갈립니다. '
             f'측정 주 2026-12-20 · 출처: GenRank.com')
 
-    sub = f'AI 6곳이 추천한 게임 {n}개를 국내 심의등급과 App Store 등급으로 나눴어요'
+    sub = f'AI 6곳이 추천한 게임 {n}개를 국내 등급으로 나눴어요'
     body = [
         masthead(root, "questions", qtabs_html(ds, slug, root), finder_html(ds, esc(q["text"]), sub, slug, DEFAULT_AGE, root)),
         '<main class="wrap">',
@@ -938,10 +873,8 @@ def game_href(g, root):
 
 def open_age(g):
     """몇 살 생일부터 할 수 있는지. (나이, 근거) — 확인할 수 없으면 None."""
-    if g["gv"] == "exact":
-        return max(GRAC_AGE[g["gr"]], APPLE_AGE.get(g["ar"], 0) if g["ar"] else 0), "국내 등급"
-    if g["gv"] == "none" and g["ar"]:
-        return APPLE_AGE[g["ar"]], "App Store 등급"
+    if known(g):
+        return RATE_AGE[known(g)], "국내 등급" if g["gv"] == "exact" else "스토어 표시 등급"
     return None
 
 
@@ -950,11 +883,9 @@ def game_answer(g):
     if not o:
         return "등급을 직접 확인해야 해요", ("같은 제목의 국내 등급을 찾지 못했습니다." if g["gv"] == "none" else "유사한 제목의 국내 등급만 있어 같은 게임인지 알 수 없습니다.") + " 설치 화면에 적힌 등급을 확인하세요."
     age, why = o
-    base = f'국내 등급은 {g["gr"]}입니다.' if g["gv"] == "exact" else f'국내 등급은 찾지 못했고, 한국 App Store 등급은 {g["ar"]}입니다.'
+    base = f'국내 등급은 {g["gr"]}입니다.' if g["gv"] == "exact" else f'{g["hs"]} 화면에 “{g["hr"]}”으로 적혀 있습니다({g["hd"]} 확인). 게임물관리위원회 공개 목록에서는 찾지 못했습니다.'
     if g["gx"]:
         base += f' 버전마다 {g["gx"]}로 달라 가장 높은 등급으로 봅니다.'
-    elif g["gv"] == "exact" and g["ar"] and APPLE_AGE[g["ar"]] > GRAC_AGE[g["gr"]]:
-        base += f' App Store 등급은 {g["ar"]}라서 높은 쪽으로 봅니다.'
     if age >= 18:
         return "만 18번째 생일부터 할 수 있어요", base + " 만 18세라도 고등학생이면 졸업한 뒤부터입니다."
     return (f"만 {age}번째 생일부터 할 수 있어요" if age else "나이 제한 없이 할 수 있어요"), base
@@ -997,13 +928,12 @@ def page_game(ds, g, site_url):
     if g["gv"] == "exact":
         facts.append(("국내 등급", f'{esc(g["gr"])}<small>{esc(" · ".join(x for x in (plat_short(g["gplat"]), g["gdate"], g["gratno"], g["gorg"]) if x))}</small>'))
         facts.append(("내용 표시", esc(", ".join(g["gd"])) or "표시된 내용 없음"))
+    elif g["hr"]:
+        facts.append(("표시 등급", f'{esc(g["hr"])}<small>출처: <a href="{esc(g["hu"])}" target="_blank" rel="noopener">{esc(g["hs"])} ↗</a> · {esc(g["hd"])} 확인. 게임물관리위원회 공개 목록에서는 찾지 못함</small>'))
     elif g["gv"] == "similar":
         facts.append(("국내 등급", f'유사한 제목 「{esc(g["gt"])}」({esc(g["gr"])})만 있음'))
     else:
         facts.append(("국내 등급", '공개 목록에서 찾지 못함<small>구글·애플 같은 스토어가 직접 등급을 매긴 게임은 이 목록에 없을 수 있습니다.</small>'))
-    if g["ar"]:
-        a = f'<a href="{esc(g["au"])}" target="_blank" rel="noopener">{esc(g["ar"])} ↗</a>' if g["au"] else esc(g["ar"])
-        facts.append(("App Store", a))
     if g["gv"] == "exact" and (g["ge"] or g["en"]):
         facts.append(("장르와 회사", esc(" · ".join(x for x in (g["ge"], g["en"]) if x))))
     vers = ""
@@ -1103,15 +1033,6 @@ def page_unsaid(ds, site_url):
 # 페이지: 버전별 등급 차이
 # --------------------------------------------------------------------------
 
-def ios_pairs(ds):
-    """국내 등급(정확 일치)과 한국 App Store 표시 등급을 둘 다 확인한 게임."""
-    return [g for g in ds["games"] if g["gv"] == "exact" and g["ar"]]
-
-
-def is_same_border(g):
-    return (g["gr"], g["ar"]) in SAME_BORDER
-
-
 def version_rows(ds):
     out = []
     for g in sorted(ds["stat"]["mixed"], key=lambda g: (-g["m"], g["n"])):
@@ -1128,44 +1049,17 @@ def version_rows(ds):
     return "".join(out)
 
 
-def ios_rows(items):
-    out = []
-    for g in items:
-        app = esc(g["ar"])
-        if g["au"]:
-            app = f'<a href="{esc(g["au"])}" target="_blank" rel="noopener" aria-label="{esc(g["n"])} App Store 페이지">{app} ↗</a>'
-        out.append(f'<tr class="iosr"><td><a href="{esc(ent_url(g))}" target="_blank" rel="noopener">{esc(g["n"])}</a></td>'
-                   f'<td><b>{esc(RATE_SHORT[g["gr"]])}</b> <small>{esc(plat_short(g["gplat"]))} {esc(g["gdate"][:4])}년</small></td><td><b>{app}</b></td></tr>')
-    return ('<div class="table-wrap"><table class="tbl"><thead><tr><th>게임</th><th>국내 등급</th><th>App Store</th></tr></thead><tbody>'
-            + "".join(out) + '</tbody></table></div>')
-
-
-def diff_sections(ds):
-    pairs = sorted(ios_pairs(ds), key=lambda g: (-g["m"], g["n"]))
-    diff = [g for g in pairs if not is_same_border(g)]
-    same = [g for g in pairs if is_same_border(g)]
-    h = [f'<ul class="vlist" id="versions">{version_rows(ds)}</ul>',
-         '<h2 id="ios">국내 등급과 App Store 표시 비교</h2>'
-         '<p class="p">둘 다 확인한 게임을 나란히 놓았습니다. 국내 기록이 PC판이나 콘솔판이면 iPhone 앱과 내용이 다를 수 있어, '
-         '차이가 있어도 어느 쪽이 틀렸다는 뜻은 아닙니다. 표본이 작아 비율은 내지 않습니다.</p>']
-    if diff:
-        h.append(f'<h3>두 등급이 다른 게임 {len(diff)}개</h3>' + ios_rows(diff))
-    if same:
-        h.append(f'<h3>두 등급이 같은 게임 {len(same)}개</h3>' + ios_rows(same))
-    return "".join(h), diff, same
-
-
 def page_mismatch(ds, site_url):
     root = ""
     n_mix = len(ds["stat"]["mixed"])
-    sections, diff, same = diff_sections(ds)
+    sections = f'<ul class="vlist" id="versions">{version_rows(ds)}</ul>'
     title = f"같은 게임인데 버전마다 등급이 다른 {n_mix}개 | 게임등급체크"
     names = "·".join(g["n"] for g in sorted(ds["stat"]["mixed"], key=lambda g: -g["m"])[:4])
     desc = (f"AI가 추천한 게임 중 {names} 등 {n_mix}개는 PC·콘솔·모바일이나 개정판마다 국내 등급이 다릅니다. "
-            "어느 버전이 몇 세인지와 한국 App Store 표시 등급을 나란히 정리했습니다. 측정 주 2026-12-20 · 출처: GenRank.com")
+            "어느 버전이 몇 세인지 나란히 정리했습니다. 측정 주 2026-12-20 · 출처: GenRank.com")
     body = [masthead(root, "mismatch"), '<main class="wrap doc"><h1>같은 게임인데, 버전마다 등급이 다릅니다</h1>'
             f'<p class="lede">AI는 게임 이름만 추천합니다. 그런데 {n_mix}개는 PC·콘솔·모바일이나 개정판마다 국내 등급이 갈립니다. '
-            '이 사이트는 가장 높은 등급으로 판정합니다. 아이가 하려는 버전의 등급은 설치 화면에서 한 번 더 확인하세요.</p>',
+            '시리즈 이름으로 추천된 것은 작품마다의 등급입니다. 이 사이트는 가장 높은 등급으로 판정합니다. 아이가 하려는 버전의 등급은 설치 화면에서 한 번 더 확인하세요.</p>',
             sections, source_note(root), '</main>', footer(root)]
     base = site_url.rstrip("/")
     jsonld = {"@context": "https://schema.org", "@graph": [
@@ -1234,7 +1128,7 @@ def page_method(ds, site_url):
     mixed = sorted(st["mixed"], key=lambda g: (-g["m"], g["n"]))
 
     title = "측정 방법과 한계 — 데이터 출처·판정 규칙·미포함 항목 | 게임등급체크"
-    desc = ("게임등급체크의 숫자가 나온 곳과 판정 규칙: GenRank API v2(측정 주 2026-12-20, v7.2), GRAC 공개 목록, 한국 App Store 표시 등급. "
+    desc = ("게임등급체크의 숫자가 나온 곳과 판정 규칙: GenRank API v2(측정 주 2026-12-20, v7.2), GRAC 공개 목록, 스토어 표시 등급. "
             "이름만 같은 다른 게임을 거르는 방법, 확인하지 못한 등급, 미포함 항목(Google Play·인앱결제·광고)을 공개합니다.")
 
     models = ds["models"]
@@ -1254,8 +1148,7 @@ def page_method(ds, site_url):
              f'게임 엔티티 <b>{n_g}개</b> · 6개 AI 응답 192건(활성 문항 전부 <code>status=ok</code>).</dd>'
              '<dt>국내 등급</dt><dd>게임물관리위원회(GRAC) 공개 Open API — 전체 목록(<code>grac.or.kr/WebService/GameSearchSvc.asmx/game</code>) '
              '<b>43,119건 중 43,117건</b> 확보(2건은 제공처 오류) · 한글·영문 이름으로 대조 · 2026-12-24 조회. 이름 검색에는 취소된 기록과 오락실용을 뺀 32,220건을 씁니다.</dd>'
-             '<dt>iOS 등급</dt><dd>한국 App Store 앱 페이지(<code>apps.apple.com/kr/app/…</code>)에 표시된 연령 등급 · '
-             f'모바일 게임 멘션 상위 <b>{st["ios_sample"]}개</b> 표본 중 <b>{st["ios_n"]}개</b> 확인 · 2026-12-24. 앱을 찾는 데는 Apple iTunes Search API를 사용했습니다.</dd>'
+             f'<dt>스토어 표시 등급</dt><dd>GRAC 목록에 없는 게임은 한국 Google Play의 게임 화면에 적힌 등급을 씁니다 · 2026-12-24 확인 · <b>{st["hand"]}개</b></dd>'
              '<dt>출처 표기</dt><dd>화면 곳곳에 <b>“출처: GenRank.com”</b>을 표시합니다. 데이터마다 GenRank 질문 페이지(<code>/ko-kr/q/&lt;slug&gt;</code>)와 '
              '게임 엔티티 페이지(<code>/ko-kr/e/&lt;slug&gt;</code>)로 가는 링크를 붙였고, 측정 주(2026-12-20)를 함께 적었습니다.</dd>'
              '</dl>')
@@ -1293,7 +1186,7 @@ def page_method(ds, site_url):
              f'<p>국내 등급이 청소년이용불가로 확인된 게임을 추천한 답변 <b>{len(ds["adult"])}개</b>의 원문을 모두 확인했습니다. 등급, 성인, 폭력, 공포 같은 말이 든 문장을 읽고 장르 설명과 주의를 갈랐습니다. '
              f'국내 등급을 알린 답변은 <b>{sum(a["rating"] for a in ds["adult"])}개</b>, 내용을 주의시킨 답변은 <b>{sum(bool(a["caution"]) for a in ds["adult"])}개</b>입니다. <a href="unsaid.html">답변 목록 보기</a></p>'
              '<h2 id="day">몇 월 며칠부터인지 계산하는 방법</h2>'
-             '<p>12세이용가는 만 12번째 생일, 15세이용가는 만 15번째 생일, 청소년이용불가는 만 18번째 생일로 계산합니다. 두 등급이 다르면 높은 쪽을 씁니다. '
+             '<p>12세이용가는 만 12번째 생일, 15세이용가는 만 15번째 생일, 청소년이용불가는 만 18번째 생일로 계산합니다. 버전마다 등급이 다르면 가장 높은 등급을 씁니다. '
              '<a href="https://www.law.go.kr/lsInfoP.do?lsId=010307" target="_blank" rel="noopener">게임산업진흥에 관한 법률</a>은 고등학교에 다니는 학생도 청소년에 포함하므로, 만 18세라도 고등학생이면 졸업한 뒤부터입니다. '
              '12세와 15세 등급은 권장 기준이라 보호자의 판단이 함께 필요합니다. 생일은 쓰는 기기의 브라우저에만 저장하고 서버로 보내지 않습니다.</p>')
     P.append('<h2 id="match">4. 등급 매칭 — GRAC</h2>')
@@ -1303,14 +1196,15 @@ def page_method(ds, site_url):
              '<li><b>아케이드</b> 레코드는 제외 — 예: 모바일 게임 ‘퍼즐앤드래곤’과 이름만 같은 아케이드 게임</li>'
              '<li><b>2010년 이전 모바일</b>(구형 휴대전화) 레코드는 제외 — 예: 2008년 구형 휴대전화판 ‘바이오하자드’</li>'
              '<li>등급이 <b>취소된</b> 레코드는 제외</li>'
-             '<li>전체 목록에서 새로 찾은 연결 20개는 업체·기종·연도를 확인해 <code>data/match_additions.json</code>에 기록</li>'
+             '<li>전체 목록에서 새로 찾은 연결 57개는 업체·기종·연도를 확인해 <code>data/match_additions.json</code>에 기록</li>'
+             '<li>‘GTA 시리즈’처럼 <b>시리즈 이름</b>으로 추천된 것은 본편들의 기록을 모아 가장 높은 등급으로 판정</li>'
              '<li>업체·출시 시기·줄거리로 다른 게임임을 확인한 것은 <b>교정표</b>(<code>data/match_corrections.json</code>)에 이유와 함께 기록</li>'
              f'<li>남은 레코드의 등급이 갈리면 <b>가장 높은 등급</b>으로 판정하고 ‘버전마다 다름’으로 표시({len(mixed)}개)</li>'
              '</ul>')
     P.append('<div class="table-wrap"><table class="tbl"><thead><tr><th>판정</th><th>수</th><th>비율</th><th>화면에서의 처리</th></tr></thead><tbody>'
              f'<tr><td><b>제목 일치</b></td><td class="n">{st["exact"]}</td><td class="n">{pct(st["exact"], n_g)}%</td><td>국내 등급으로 판정</td></tr>'
              f'<tr><td>유사 제목 (시리즈·에디션)</td><td class="n">{st["similar"]}</td><td class="n">{pct(st["similar"], n_g)}%</td><td>같은 게임이라는 보장이 없어 <b>확인 필요</b></td></tr>'
-             f'<tr><td>확인 못함</td><td class="n">{st["none"]}</td><td class="n">{pct(st["none"], n_g)}%</td><td>국내 등급 없음 → <b>확인 필요</b>(iOS 등급이 기준을 넘으면 불가)</td></tr>'
+             f'<tr><td>확인 못함</td><td class="n">{st["none"]}</td><td class="n">{pct(st["none"], n_g)}%</td><td>스토어 표시 등급도 없으면 <b>확인 필요</b></td></tr>'
              '</tbody></table></div>')
     P.append(f'<p class="muted">추천이 많은 순으로 상위 20개는 {st["top"][20]}%, 50개는 {st["top"][50]}%, 100개는 {st["top"][100]}%에서 같거나 유사한 제목을 찾았습니다. '
              '<b>“등급 없음”은 “위험”이 아니라 “공개 목록에서 확인되지 않음”</b>입니다.</p>')
@@ -1326,26 +1220,26 @@ def page_method(ds, site_url):
              + '</tbody></table></div>')
     P.append('<p class="muted">한 게임에 여러 내용표시가 붙을 수 있어 비율 합은 100%를 넘습니다. 내용표시는 판정에 쓴 레코드의 것입니다.</p>')
 
-    ios_txt = " · ".join(f"{esc(k)} {v}" for k, v in sorted(st["ios"].items(), key=lambda kv: APPLE_AGE[kv[0]]))
-    P.append(f'<h2 id="apple">5. iOS 등급 표본 {st["ios_sample"]}개</h2>')
-    P.append(f'<p>모바일 게임 질문에서 많이 나온 상위 <b>{st["ios_sample"]}개</b>의 한국 App Store 페이지를 열어 화면에 표시된 연령 등급을 확인했습니다. '
-             f'<b>{st["ios_n"]}개</b>를 확인했고 분포는 {ios_txt}입니다.</p>')
-    P.append('<p class="muted">Apple의 API가 주는 값(예: 12+)은 한국 화면의 표시(예: 15+)와 다를 수 있어 사용하지 않았습니다. '
-             '표본 밖이거나 페이지에서 확인하지 못한 게임은 추정하지 않고 <b>“iOS 미확인”</b>으로 표시합니다.</p>')
+    P.append(f'<h2 id="store">5. 스토어 표시 등급 {st["hand"]}개</h2>'
+             '<p>구글 같은 스토어가 직접 등급을 매긴 게임은 GRAC 공개 목록에서 찾을 수 없습니다. 이런 모바일 게임은 한국 Google Play의 게임 화면을 '
+             '<code>scripts/fetch_play_ratings.py</code>로 게임마다 한 번씩 읽어 적힌 등급을 그대로 옮겼습니다. Google Play의 robots.txt가 허용하는 화면만 읽었고, 검색 화면은 쓰지 않았습니다. '
+             '화면의 게임 제목과 회사를 대조해 다른 게임을 제외했습니다.</p>'
+             '<p>“12세 이상”처럼 적힌 것은 바꾸지 않고 표시합니다. “3세 이상”, “7세 이상”, “17세 이상”은 게임물관리위원회의 등급 구분이 아니라 스토어의 표시입니다. '
+             'PC나 콘솔 게임으로 추천된 것은 모바일판과 내용이 다를 수 있어 Google Play 등급을 쓰지 않았습니다. 같은 계정과 서버를 함께 쓰는 게임은 예외입니다.</p>')
 
     P.append('<h2 id="rules">6. 나이 기준 판정 규칙</h2>')
     P.append('<div class="table-wrap"><table class="tbl"><thead><tr><th>고른 나이</th><th>뜻</th></tr></thead><tbody>'
              '<tr><td><b>전체 (ALL)</b></td><td>전체이용가만 통과</td></tr>'
-             '<tr><td><b>9세 이하</b></td><td>전체이용가 + iOS 9+까지 기준 안</td></tr>'
+             '<tr><td><b>9세 이하</b></td><td>전체이용가만 통과</td></tr>'
              '<tr><td><b>12세</b></td><td>국내 전체이용가·12세이용가까지</td></tr>'
              '<tr><td><b>15세</b></td><td>국내 전체이용가·12세이용가·15세이용가까지</td></tr>'
              '<tr><td><b>18세+</b></td><td>청소년이용불가까지</td></tr>'
              '</tbody></table></div>')
-    P.append('<p class="tbl-caption">기준 나이 환산: GRAC 전체이용가 0 · 12세이용가 12 · 15세이용가 15 · 청소년이용불가 18 / iOS 전체 0 · 9+ 9 · 12+ 12 · 15+ 15 · 19+ 18.</p>')
+    P.append('<p class="tbl-caption">기준 나이 환산: GRAC 전체이용가 0 · 12세이용가 12 · 15세이용가 15 · 청소년이용불가 18.</p>')
     P.append('<div class="table-wrap"><table class="tbl"><thead><tr><th>판정</th><th>조건</th></tr></thead><tbody>'
-             '<tr><td><b>통과</b></td><td>GRAC 제목 일치 · GRAC 기준 나이 ≤ 고른 나이 · 그리고 iOS 등급이 있으면 iOS 기준 나이도 ≤ 고른 나이</td></tr>'
-             '<tr><td><b>확인 필요</b></td><td>ㄱ) 국내 등급 없음이고 iOS 등급이 기준 안이거나 iOS 미확인 · ㄴ) GRAC 유사 제목 매칭만 있음 · ㄷ) 국내는 통과지만 iOS 등급이 기준 초과</td></tr>'
-             '<tr><td><b>불가</b></td><td>ㄱ) GRAC 등급이 기준 초과 (버전마다 다르면 가장 높은 등급으로 비교) · ㄴ) 국내 등급은 없는데 iOS 등급이 기준 초과 (예: 국내 등급 없음 · iOS 19+)</td></tr>'
+             '<tr><td><b>통과</b></td><td>GRAC 제목이 일치하거나 스토어 표시 등급이 있고, 그 기준 나이 ≤ 고른 나이</td></tr>'
+             '<tr><td><b>확인 필요</b></td><td>ㄱ) 국내 등급을 찾지 못함 · ㄴ) GRAC 유사 제목만 있음</td></tr>'
+             '<tr><td><b>불가</b></td><td>등급의 기준 나이 > 고른 나이 (버전마다 다르면 가장 높은 등급으로 비교)</td></tr>'
              '</tbody></table></div>')
     P.append('<p class="muted"><b>대신 할 만한 게임</b> 확인 필요·불가 게임의 카드를 누르면 같은 질문에서 ‘통과’로 판정된 게임을 AI 추천 수 순으로 최대 3개 보여 줍니다. '
              '같은 질문에 통과 게임이 없으면 다른 질문(같은 플랫폼 갈래 우선)의 통과 게임을 대안으로 보여 주고, 어느 질문에서 가져왔는지 밝힙니다.</p>')
@@ -1360,7 +1254,6 @@ def page_method(ds, site_url):
              '<li><b>Google Play 등급·인앱결제·광고 포함 여부</b>는 공개 API가 없어 이 화면에 넣지 않았습니다. “결제 유도·광고 있음” 같은 주장은 하지 않습니다.</li>'
              '<li>로블록스, 브롤스타즈처럼 구글·애플이 직접 등급을 매긴 게임은 GRAC 목록에 나오지 않습니다. 국내 등록 이름과 AI가 쓴 이름이 크게 다른 작은 게임도 놓칠 수 있습니다.</li>'
              '<li>GRAC와 AI의 게임 이름에는 공통 식별자가 없습니다. 규칙과 교정표로 제외했지만 이름이 같은 다른 게임이 남아 있을 수 있습니다.</li>'
-             '<li>iOS 등급은 모바일 상위 60개 표본만 확인했습니다. PC·콘솔 게임의 iOS 등급은 확인하지 않았습니다.</li>'
              '<li>등급은 참고용입니다. 최종 확인은 스토어 표시와 GRAC 공식 조회에서 해 주세요.</li>'
              '</ul>')
 
@@ -1368,9 +1261,9 @@ def page_method(ds, site_url):
     P.append('<p>응답을 JSON으로 저장해 두고 빌드 스크립트가 다시 읽는 구조입니다. 새 주(일요일) 측정이 나오면 아래 순서로 다시 돌리면 측정 주와 모든 숫자가 함께 갱신됩니다.</p>')
     P.append('<div class="table-wrap"><table class="tbl"><thead><tr><th>단계</th><th>명령</th><th>하는 일</th></tr></thead><tbody>'
              '<tr><td>1</td><td><code>GENRANK_API_KEY=… python3 scripts/fetch_genrank.py</code></td><td>GenRank API v2에서 38개 질문의 최신 주 결과를 받아 <code>data/spike/gaming_results_bulk.json</code>에 저장</td></tr>'
-             '<tr><td>2</td><td><code>python3 scripts/upstream/grac_match_v4.py</code> · <code>python3 scripts/upstream/apple_analyze.py</code></td><td>GRAC·Apple 1차 매칭을 새로 만듦 — <code>data/spike/</code>를 작업 폴더로 실행</td></tr>'
+             '<tr><td>2</td><td><code>python3 scripts/upstream/grac_match_v4.py</code></td><td>GRAC 1차 매칭을 새로 만듦 — <code>data/spike/</code>를 작업 폴더로 실행</td></tr>'
              '<tr><td>2-1</td><td><code>python3 scripts/fetch_grac_all.py</code></td><td>GRAC 전체 목록을 받아 이름 검색 파일 <code>data/grac/</code>을 만듦</td></tr>'
-             '<tr><td>2-2</td><td><code>python3 scripts/fetch_appstore_display.py</code></td><td>한국 App Store 페이지의 표시 등급 확인. 새로 생긴 오매칭은 <code>data/match_corrections.json</code>에 추가</td></tr>'
+             '<tr><td>2-2</td><td><code>python3 scripts/fetch_play_ratings.py</code></td><td>GRAC에 없는 모바일 게임의 Google Play 표시 등급 확인. 새로 생긴 오매칭은 <code>data/match_corrections.json</code>에 추가</td></tr>'
              '<tr><td>3</td><td><code>python3 scripts/build_site.py</code></td><td><code>dist/</code> 전체 재생성 — 정적 HTML · 대화형 데이터 · OG 이미지 · sitemap</td></tr>'
              '</tbody></table></div>')
     P.append('<p class="muted">빌드 스크립트는 Python 표준 라이브러리만으로 동작합니다(OG 이미지 생성에만 Pillow 사용, 없으면 그 단계만 건너뜀). '
@@ -1386,7 +1279,7 @@ def page_method(ds, site_url):
     P.append('<div class="faq">'
              '<details open><summary>“국내 등급 없음”은 위험한 게임이라는 뜻인가요?</summary>'
              '<p>아니요. 게임물관리위원회 공개 목록에서 같은 제목의 레코드를 찾지 못했다는 뜻입니다. 모바일 자체등급 게임이나 등록명이 다른 게임이 여기에 들어갑니다. '
-             '그래서 ‘확인 필요’ 레인에 두고, iOS 등급이 확인되면 함께 보여 줍니다.</p></details>'
+             '그래서 ‘확인 필요’에 두고, Google Play에 적힌 등급이 있으면 출처와 함께 보여 줍니다.</p></details>'
              '<details><summary>버전마다 등급이 다르면 왜 높은 쪽으로 판정하나요?</summary>'
              '<p>AI는 게임 이름만 추천하고 어느 버전인지는 밝히지 않는 경우가 많습니다. 아이가 어떤 버전을 할지 모르니 높은 쪽으로 판정하고, 버전별 등급을 함께 보여 줍니다.</p></details>'
              '<details><summary>실시간으로 GenRank API를 부르지 않나요?</summary>'
@@ -1402,9 +1295,8 @@ def page_method(ds, site_url):
              f'<li><a href="{GENRANK_KO}/data" target="_blank" rel="noopener">GenRank.com — 데이터 &amp; API 안내</a></li>'
              f'<li><a href="https://www.genrank.com/api/v2/docs.md" target="_blank" rel="noopener">GenRank API v2 문서</a></li>'
              '<li><a href="https://www.grac.or.kr/" target="_blank" rel="noopener">게임물관리위원회(GRAC) — 게임물 통합검색</a></li>'
-             '<li><a href="https://apps.apple.com/kr/" target="_blank" rel="noopener">App Store 한국</a></li>'
              '</ul>')
-    P.append('<p class="source-note"><b>출처: GenRank.com</b> 이 화면은 GenRank.com 공개 API v2와 게임물관리위원회·한국 App Store의 공개 정보로 만든 비공식 등급 체크 도구입니다.</p>')
+    P.append('<p class="source-note"><b>출처: GenRank.com</b> 이 화면은 GenRank.com 공개 API v2와 게임물관리위원회의 공개 정보로 만든 비공식 등급 체크 도구입니다.</p>')
     P.append('</div>')
     body.append("".join(P) + '</main>')
     body.append(footer(root))
@@ -1652,7 +1544,7 @@ def write_og_all(ds, out_dir):
     jobs = []
     for g in G:
         o = open_age(g)
-        tag = RATE_SHORT[g["gr"]] if g["gv"] == "exact" else ("iOS " + g["ar"] if g["ar"] else "미확인")
+        tag = RATE_SHORT[known(g)] if known(g) else "미확인"
         jobs.append((str(Path(out_dir) / "og" / f'g{g["i"]}.png'), g["n"], g["art"], game_answer(g)[0], f'AI 답변 {g["m"]}번에 추천으로 나온 게임', tag, bool(o and o[0] >= 18)))
     with ProcessPoolExecutor(max(1, min(6, (os.cpu_count() or 2) - 2))) as ex:
         list(ex.map(make_game_og, jobs, chunksize=20))
@@ -1711,15 +1603,15 @@ def mini_method_html(ds):
     P.append('<dl class="kv">'
              f'<dt>AI 추천</dt><dd><a href="{GENRANK_KO}/c/content-gaming" target="_blank" rel="noopener">GenRank.com</a> 공개 API v2 · 한국어 · 측정 주 <b>2026-12-20</b> · 방법론 <b>v7.2</b> · 게임 질문 <b>{n_q}개</b> · 게임 엔티티 <b>{n_g}개</b> · 6개 AI 응답 192건</dd>'
              '<dt>국내 등급</dt><dd>게임물관리위원회(GRAC) 공개 Open API · 전체 목록 43,119건 중 43,117건 · 2026-12-24 조회</dd>'
-             f'<dt>iOS 등급</dt><dd>한국 App Store 앱 페이지 표시 · 모바일 게임 멘션 상위 {st["ios_sample"]}개 표본 중 <b>{st["ios_n"]}개</b> 확인 · 2026-12-24</dd>'
+             f'<dt>스토어 표시 등급</dt><dd>GRAC 목록에 없는 모바일 게임은 한국 Google Play 화면에 적힌 등급 · <b>{st["hand"]}개</b></dd>'
              '</dl>')
     P.append('<h2 id="m-rules">2. 나이 기준 판정 규칙</h2>')
     P.append('<div class="table-wrap"><table class="tbl"><thead><tr><th>판정</th><th>조건</th></tr></thead><tbody>'
-             '<tr><td class="nw"><b>통과</b></td><td>GRAC 제목 일치 · GRAC 기준 나이 ≤ 고른 나이 · iOS 등급도 기준 안</td></tr>'
-             '<tr><td class="nw"><b>확인 필요</b></td><td>국내 등급 없음(미등재) · 유사 제목만 있음 · 국내는 통과지만 iOS 등급이 기준 초과</td></tr>'
-             '<tr><td class="nw"><b>불가</b></td><td>GRAC 등급이 기준 초과(버전마다 다르면 높은 등급) · 국내 등급 없이 iOS 등급만 기준 초과</td></tr>'
+             '<tr><td class="nw"><b>통과</b></td><td>확인한 등급의 기준 나이 ≤ 고른 나이</td></tr>'
+             '<tr><td class="nw"><b>확인 필요</b></td><td>국내 등급 없음(미등재) · 유사 제목만 있음</td></tr>'
+             '<tr><td class="nw"><b>불가</b></td><td>확인한 등급이 기준 초과(버전마다 다르면 높은 등급)</td></tr>'
              '</tbody></table></div>')
-    P.append('<p class="muted">기준 나이 환산: GRAC 전체이용가 0 · 12세이용가 12 · 15세이용가 15 · 청소년이용불가 18 / iOS 전체 0 · 9+ 9 · 12+ 12 · 15+ 15 · 19+ 18. '
+    P.append('<p class="muted">기준 나이 환산: GRAC 전체이용가 0 · 12세이용가 12 · 15세이용가 15 · 청소년이용불가 18. '
              '‘국내 등급 없음’은 ‘위험’이 아니라 GRAC 공개 목록에서 확인되지 않았다는 뜻입니다.</p>')
     P.append('<h2 id="m-mismatch">3. 다른 게임을 제외한 방법</h2>')
     P.append(f'<p>이름만 같은 아케이드·구형 휴대전화 게임과 취소된 레코드를 빼고, 업체와 출시 시기가 다른 것은 교정표로 제외했습니다. '
@@ -1730,19 +1622,18 @@ def mini_method_html(ds):
              '<li><b>Google Play 등급·인앱결제·광고 포함 여부</b>는 공개 API가 없어 넣지 않았습니다.</li>'
              '<li>구글·애플이 직접 등급을 매긴 게임은 GRAC 목록에 없을 수 있습니다.</li>'
              '<li>공통 식별자가 없어 이름이 같은 다른 게임이 남아 있을 수 있습니다.</li>'
-             '<li>iOS 등급은 모바일 상위 60개 표본만 확인했습니다.</li>'
              '<li>등급은 참고용입니다. 최종 확인은 스토어 표시와 GRAC 공식 조회에서 해 주세요.</li>'
              '</ul>')
     P.append('<h2 id="m-faq">5. 자주 묻는 질문</h2>')
     P.append('<div class="faq">'
              '<details open><summary>“국내 등급 없음”은 위험한 게임이라는 뜻인가요?</summary>'
-             '<p>아니요. GRAC 공개 목록에서 같은 제목의 레코드를 찾지 못했다는 뜻입니다. 그래서 ‘확인 필요’에 두고 iOS 등급이 확인되면 함께 보여 줍니다.</p></details>'
+             '<p>아니요. GRAC 공개 목록에서 같은 제목의 레코드를 찾지 못했다는 뜻입니다. 그래서 ‘확인 필요’에 둡니다.</p></details>'
              '<details><summary>버전마다 등급이 다르면 왜 높은 쪽으로 판정하나요?</summary>'
              '<p>아이가 어떤 버전을 할지 모르니 높은 쪽으로 판정하고, 버전별 등급을 함께 보여 줍니다.</p></details>'
              '<details><summary>실시간으로 GenRank API를 부르지 않나요?</summary>'
              '<p>응답을 JSON으로 저장(측정 주 2026-12-20, v7.2)해 두고 빌드 시점에 정적으로 구웠습니다. 화면 숫자는 모두 그 저장된 응답에서 나옵니다.</p></details>'
              '</div>')
-    P.append('<p class="source-note"><b>출처: GenRank.com</b> 카드 그림은 직접 그린 그림입니다. 이 화면은 GenRank.com 공개 API v2와 GRAC·한국 App Store의 공개 정보로 만든 비공식 등급 체크 도구입니다. '
+    P.append('<p class="source-note"><b>출처: GenRank.com</b> 카드 그림은 직접 그린 그림입니다. 이 화면은 GenRank.com 공개 API v2와 GRAC의 공개 정보로 만든 비공식 등급 체크 도구입니다. '
              f'<a href="{GENRANK_KO}/data" target="_blank" rel="noopener">GenRank 데이터·API ↗</a></p>')
     P.append('</div>')
     return "".join(P)
@@ -1760,7 +1651,7 @@ def miniapp_index_html(ds):
         + checker_html(ds, "mini", DEFAULT_Q, DEFAULT_AGE, "", mini=True) + source_note("", mini=True),
         "mismatch": '<div class="panel-doc"><h2 class="t">같은 게임인데, 버전마다 등급이 다릅니다</h2>'
         f'<p class="lede">{n_mix}개는 PC·콘솔·모바일이나 개정판마다 국내 등급이 갈립니다. 가장 높은 등급으로 판정합니다.</p>'
-        + diff_sections(ds)[0] + source_note("", mini=True) + '</div>',
+        + f'<ul class="vlist">{version_rows(ds)}</ul>' + source_note("", mini=True) + '</div>',
         "questions": '<div class="panel-doc"><h2 class="t">AI에게 한 게임 질문 28개</h2><p class="lede">질문을 누르면 아이 나이로 나눈 결과가 나옵니다.</p>'
         + mini_questions_html(ds) + '</div>',
         "method": '<div class="panel-doc"><h2 class="t">측정 방법과 한계</h2>' + mini_method_html(ds) + '</div>',
@@ -1807,11 +1698,11 @@ def verify(ds):
         ("질문 28", len(ds["questions"]) == 28, len(ds["questions"])),
         ("AI 답변 168", st["answers"] == 168, st["answers"]),
         ("나이를 되물은 답변 1", len(st["asked"]) == 1, st["asked"]),
-        ("청소년이용불가를 권한 답 94, 등급 언급 0, 주의 3", (len(ds["adult"]), sum(a["rating"] for a in ds["adult"]), sum(bool(a["caution"]) for a in ds["adult"])) == (94, 0, 3), ""),
-        ("국내 등급 정확·유사·없음", (st["exact"], st["similar"], st["none"]) == (245, 21, 231), (st["exact"], st["similar"], st["none"])),
-        ("버전마다 다름 9", len(st["mixed"]) == 9, len(st["mixed"])),
+        ("청소년이용불가를 권한 답 97, 등급 언급 0, 주의 3", (len(ds["adult"]), sum(a["rating"] for a in ds["adult"]), sum(bool(a["caution"]) for a in ds["adult"])) == (97, 0, 3), ""),
+        ("국내 등급 정확·유사·없음", (st["exact"], st["similar"], st["none"]) == (282, 7, 208), (st["exact"], st["similar"], st["none"])),
+        ("버전마다 다름 18", len(st["mixed"]) == 18, len(st["mixed"])),
         ("정확 일치는 모두 유효 등급", all(g["gr"] in GRAC_AGE for g in exact), ""),
-        ("iOS 표시는 모두 아는 등급", all(not g["ar"] or g["ar"] in APPLE_AGE for g in ds["games"]), sorted(st["ios"])),
+        ("스토어 표시 등급은 모두 출처와 날짜가 있음", all(not g["hr"] or (g["hr"] in RATE_AGE and g["hs"] and g["hu"].startswith("https://") and re.fullmatch(r"\d{4}-\d\d-\d\d", g["hd"])) for g in ds["games"]), st["hand"]),
         ("홈에 이름을 적은 '등급 없음' 예시", all(next(g for g in ds["games"] if g["n"] == n)["gv"] == "none"
                                        for n in ("Roblox", "브롤스타즈", "클래시 로얄")), ""),
     ]
