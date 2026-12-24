@@ -121,7 +121,7 @@ small{font-size:14px;font-weight:500;color:var(--sub)}
 main>.block{margin-top:60px}
 main>.block>h2,.band>h2{font-size:23px;margin-bottom:16px}
 .band>h2{margin-top:12px}
-.lane+.lane{border-top:1.5px solid #93a29a;margin-top:26px;padding-top:4px}
+.lane+.lane,.grac+.lane{border-top:1.5px solid #93a29a;margin-top:26px;padding-top:4px}
 .p{color:var(--sub);max-width:78ch;margin-bottom:18px}
 .rules li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:17px 26px}
 .rules li+li{border-top:1px solid var(--line)}
