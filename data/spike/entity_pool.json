@@ -1,0 +1,8101 @@
+{
+ "active_questions": 32,
+ "retired_questions": 6,
+ "entities": [
+  {
+   "name": "Stardew Valley",
+   "slug": "stardew-valley-2",
+   "mentions": 28,
+   "n_questions": 11,
+   "models": {
+    "anthropic/claude-haiku-5.5": 8,
+    "serpapi/google-ai-overview": 3,
+    "openai/gpt-6-luna": 4,
+    "serpapi/naver-ai-overview": 5,
+    "google/gemini-3.5-flash-lite": 4,
+    "serpapi/naver-ai-mode": 4
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "gaming-mobile-best-general-3",
+    "gaming-pc-best-general-2",
+    "console-games-newcomers-ko",
+    "indie-games-ever-made-ko",
+    "gaming-mobile-best-general",
+    "gaming-pc-best-general-5",
+    "indie-games-innovative-ko",
+    "mobile-games-play-ko",
+    "indie-games-casual-players-ko",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "T1",
+   "slug": "t1-2",
+   "mentions": 21,
+   "n_questions": 4,
+   "models": {
+    "anthropic/claude-haiku-5.5": 4,
+    "google/gemini-3.5-flash-lite": 4,
+    "openai/gpt-6-luna": 3,
+    "serpapi/google-ai-overview": 3,
+    "serpapi/naver-ai-mode": 4,
+    "serpapi/naver-ai-overview": 3
+   },
+   "questions": [
+    "gaming-esports-best-general",
+    "successful-esports-teams-ko",
+    "esports-organizations-dominant-ko",
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Beat Saber",
+   "slug": "beat-saber-2",
+   "mentions": 18,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 3,
+    "google/gemini-3.5-flash-lite": 3,
+    "openai/gpt-6-luna": 3,
+    "serpapi/google-ai-overview": 3,
+    "serpapi/naver-ai-mode": 3,
+    "serpapi/naver-ai-overview": 3
+   },
+   "questions": [
+    "vr-games-available-ko",
+    "vr-games-beginners-ko",
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Baldur's Gate 3",
+   "slug": "baldur-s-gate-3-2",
+   "mentions": 17,
+   "n_questions": 5,
+   "models": {
+    "google/gemini-3.5-flash-lite": 3,
+    "openai/gpt-6-luna": 3,
+    "serpapi/google-ai-overview": 2,
+    "serpapi/naver-ai-mode": 2,
+    "serpapi/naver-ai-overview": 4,
+    "anthropic/claude-haiku-5.5": 3
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "gaming-pc-best-general-2",
+    "console-games-all-time-ko",
+    "pc-games-all-time-ko",
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Genshin Impact",
+   "slug": "genshin-impact-2",
+   "mentions": 15,
+   "n_questions": 7,
+   "models": {
+    "anthropic/claude-haiku-5.5": 4,
+    "google/gemini-3.5-flash-lite": 4,
+    "serpapi/google-ai-overview": 3,
+    "serpapi/naver-ai-overview": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general",
+    "mobile-games-play-ko",
+    "gaming-mobile-best-general-5",
+    "gaming-mobile-best-general-2",
+    "pc-games-newcomers-ko",
+    "gaming-mobile-best-general-4",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Vampire Survivors",
+   "slug": "vampire-survivors-2",
+   "mentions": 15,
+   "n_questions": 7,
+   "models": {
+    "google/gemini-3.5-flash-lite": 7,
+    "serpapi/naver-ai-overview": 4,
+    "openai/gpt-6-luna": 1,
+    "anthropic/claude-haiku-5.5": 2,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3",
+    "gaming-pc-best-general-2",
+    "gaming-mobile-best-general",
+    "gaming-pc-best-general-5",
+    "mobile-games-play-ko",
+    "indie-games-casual-players-ko",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "레드 데드 리뎀션 2",
+   "slug": "레드-데드-리뎀션-2",
+   "mentions": 15,
+   "n_questions": 4,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2,
+    "openai/gpt-6-luna": 2,
+    "serpapi/google-ai-overview": 3,
+    "serpapi/naver-ai-mode": 3,
+    "serpapi/naver-ai-overview": 2,
+    "anthropic/claude-haiku-5.5": 3
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "console-games-all-time-ko",
+    "pc-games-all-time-ko",
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Hades",
+   "slug": "hades-2",
+   "mentions": 14,
+   "n_questions": 6,
+   "models": {
+    "google/gemini-3.5-flash-lite": 4,
+    "openai/gpt-6-luna": 2,
+    "anthropic/claude-haiku-5.5": 3,
+    "serpapi/naver-ai-mode": 2,
+    "serpapi/naver-ai-overview": 2,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "indie-games-ever-made-ko",
+    "gaming-pc-best-general-5",
+    "indie-games-innovative-ko",
+    "indie-games-casual-players-ko",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Roblox",
+   "slug": "roblox-2",
+   "mentions": 14,
+   "n_questions": 5,
+   "models": {
+    "anthropic/claude-haiku-5.5": 4,
+    "google/gemini-3.5-flash-lite": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-overview": 4,
+    "serpapi/google-ai-overview": 2,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-pc-best-general",
+    "mobile-games-play-ko",
+    "mobile-games-popular-worldwide-ko",
+    "gaming-mobile-best-general-2",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "젤다의 전설: 브레스 오브 더 와일드",
+   "slug": "젤다의-전설-브레스-오브-더-와일드",
+   "mentions": 14,
+   "n_questions": 5,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 4,
+    "openai/gpt-6-luna": 2,
+    "serpapi/google-ai-overview": 2,
+    "serpapi/naver-ai-overview": 4,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "console-games-newcomers-ko",
+    "console-games-all-time-ko",
+    "console-exclusives-must-play-titles-ko",
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Disco Elysium",
+   "slug": "disco-elysium-2",
+   "mentions": 13,
+   "n_questions": 5,
+   "models": {
+    "anthropic/claude-haiku-5.5": 4,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "google/gemini-3.5-flash-lite": 4,
+    "serpapi/naver-ai-mode": 2,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "indie-games-ever-made-ko",
+    "indie-games-innovative-ko",
+    "pc-games-all-time-ko",
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Outer Wilds",
+   "slug": "outer-wilds-2",
+   "mentions": 13,
+   "n_questions": 4,
+   "models": {
+    "google/gemini-3.5-flash-lite": 3,
+    "openai/gpt-6-luna": 3,
+    "serpapi/google-ai-overview": 1,
+    "anthropic/claude-haiku-5.5": 2,
+    "serpapi/naver-ai-mode": 2,
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "indie-games-ever-made-ko",
+    "indie-games-innovative-ko",
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "The Witcher 3: Wild Hunt",
+   "slug": "the-witcher-3-wild-hunt-2",
+   "mentions": 13,
+   "n_questions": 5,
+   "models": {
+    "google/gemini-3.5-flash-lite": 3,
+    "serpapi/google-ai-overview": 2,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 4,
+    "anthropic/claude-haiku-5.5": 2,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "console-games-all-time-ko",
+    "pc-games-all-time-ko",
+    "pc-games-newcomers-ko",
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "마인크래프트",
+   "slug": "마인크래프트",
+   "mentions": 13,
+   "n_questions": 8,
+   "models": {
+    "anthropic/claude-haiku-5.5": 4,
+    "openai/gpt-6-luna": 2,
+    "serpapi/google-ai-overview": 3,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-overview": 2,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "console-games-newcomers-ko",
+    "indie-games-ever-made-ko",
+    "gaming-pc-best-general-5",
+    "indie-games-innovative-ko",
+    "mobile-games-play-ko",
+    "pc-games-all-time-ko",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "팀 리퀴드",
+   "slug": "팀-리퀴드",
+   "mentions": 13,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 3,
+    "google/gemini-3.5-flash-lite": 3,
+    "openai/gpt-6-luna": 2,
+    "serpapi/google-ai-overview": 3,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "successful-esports-teams-ko",
+    "esports-organizations-dominant-ko",
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Honkai: Star Rail",
+   "slug": "honkai-star-rail-2",
+   "mentions": 12,
+   "n_questions": 7,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "anthropic/claude-haiku-5.5": 4,
+    "google/gemini-3.5-flash-lite": 3,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-overview": 2,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3",
+    "gaming-mobile-best-general",
+    "mobile-games-play-ko",
+    "gaming-mobile-best-general-5",
+    "gaming-mobile-best-general-2",
+    "pc-games-newcomers-ko",
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Valorant",
+   "slug": "valorant-2",
+   "mentions": 12,
+   "n_questions": 5,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 3,
+    "serpapi/naver-ai-mode": 2,
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "gaming-pc-best-general",
+    "gaming-pc-best-general-2",
+    "gaming-pc-best-general-5",
+    "pc-games-newcomers-ko",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "로열 매치",
+   "slug": "로열-매치",
+   "mentions": 12,
+   "n_questions": 4,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2,
+    "serpapi/google-ai-overview": 3,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 2,
+    "anthropic/claude-haiku-5.5": 3,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3",
+    "mobile-games-play-ko",
+    "mobile-games-popular-worldwide-ko",
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "리그 오브 레전드",
+   "slug": "리그-오브-레전드",
+   "mentions": 12,
+   "n_questions": 5,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 4,
+    "serpapi/naver-ai-mode": 2,
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "gaming-pc-best-general",
+    "gaming-pc-best-general-5",
+    "pc-games-all-time-ko",
+    "pc-games-newcomers-ko",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "데이브 더 다이버",
+   "slug": "데이브-더-다이버",
+   "mentions": 11,
+   "n_questions": 7,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1,
+    "google/gemini-3.5-flash-lite": 3,
+    "serpapi/google-ai-overview": 3,
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 2
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "gaming-pc-best-general-5",
+    "indie-games-innovative-ko",
+    "indie-games-casual-players-ko",
+    "pc-games-newcomers-ko",
+    "gaming-best-general",
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "포털 2",
+   "slug": "포털-2",
+   "mentions": 11,
+   "n_questions": 4,
+   "models": {
+    "openai/gpt-6-luna": 3,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 3,
+    "google/gemini-3.5-flash-lite": 2,
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "gaming-pc-best-general-2",
+    "gaming-pc-best-general-5",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Block Blast!",
+   "slug": "block-blast-2",
+   "mentions": 10,
+   "n_questions": 3,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 3,
+    "anthropic/claude-haiku-5.5": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3",
+    "mobile-games-play-ko",
+    "mobile-games-popular-worldwide-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Gen.G",
+   "slug": "gen-g",
+   "mentions": 10,
+   "n_questions": 3,
+   "models": {
+    "google/gemini-3.5-flash-lite": 3,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 2,
+    "serpapi/naver-ai-mode": 2,
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "gaming-esports-best-general",
+    "esports-organizations-dominant-ko",
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "발라트로",
+   "slug": "발라트로",
+   "mentions": 10,
+   "n_questions": 6,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 2,
+    "anthropic/claude-haiku-5.5": 4,
+    "openai/gpt-6-luna": 2,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko",
+    "gaming-pc-best-general-5",
+    "indie-games-innovative-ko",
+    "mobile-games-play-ko",
+    "indie-games-casual-players-ko",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "브롤스타즈",
+   "slug": "브롤스타즈",
+   "mentions": 10,
+   "n_questions": 4,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2,
+    "serpapi/google-ai-overview": 2,
+    "anthropic/claude-haiku-5.5": 2,
+    "serpapi/naver-ai-overview": 3,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3",
+    "gaming-mobile-best-general",
+    "mobile-games-play-ko",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Mario Kart 8 Deluxe",
+   "slug": "mario-kart-8-deluxe-2",
+   "mentions": 9,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 2,
+    "openai/gpt-6-luna": 2,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko",
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Team Falcons",
+   "slug": "team-falcons-2",
+   "mentions": 9,
+   "n_questions": 3,
+   "models": {
+    "serpapi/google-ai-overview": 3,
+    "anthropic/claude-haiku-5.5": 2,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "successful-esports-teams-ko",
+    "esports-organizations-dominant-ko",
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "The Legend of Zelda: Ocarina of Time",
+   "slug": "the-legend-of-zelda-ocarina-of-time-2",
+   "mentions": 9,
+   "n_questions": 4,
+   "models": {
+    "anthropic/claude-haiku-5.5": 3,
+    "serpapi/naver-ai-overview": 2,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "console-games-newcomers-ko",
+    "console-games-all-time-ko",
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "갓 오브 워 (2018)",
+   "slug": "갓-오브-워-2018",
+   "mentions": 9,
+   "n_questions": 5,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "serpapi/google-ai-overview": 2,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 3,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "console-games-newcomers-ko",
+    "console-games-all-time-ko",
+    "console-exclusives-must-play-titles-ko",
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "슬레이 더 스파이어",
+   "slug": "슬레이-더-스파이어",
+   "mentions": 9,
+   "n_questions": 5,
+   "models": {
+    "anthropic/claude-haiku-5.5": 4,
+    "serpapi/naver-ai-mode": 1,
+    "google/gemini-3.5-flash-lite": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko",
+    "gaming-pc-best-general-5",
+    "indie-games-innovative-ko",
+    "mobile-games-play-ko",
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "언더테일",
+   "slug": "언더테일",
+   "mentions": 9,
+   "n_questions": 4,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 2,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko",
+    "gaming-pc-best-general-5",
+    "indie-games-innovative-ko",
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "엘든 링",
+   "slug": "엘든-링",
+   "mentions": 9,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "console-games-all-time-ko",
+    "pc-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "잇 테이크 투",
+   "slug": "잇-테이크-투",
+   "mentions": 9,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "console-games-newcomers-ko",
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "하프라이프 2",
+   "slug": "하프라이프-2",
+   "mentions": 9,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 3,
+    "openai/gpt-6-luna": 2,
+    "serpapi/naver-ai-overview": 2,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "gaming-pc-best-general-5",
+    "pc-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Celeste",
+   "slug": "celeste-2",
+   "mentions": 8,
+   "n_questions": 4,
+   "models": {
+    "anthropic/claude-haiku-5.5": 3,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-mode": 2,
+    "serpapi/naver-ai-overview": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko",
+    "gaming-pc-best-general-5",
+    "indie-games-casual-players-ko",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Hollow Knight",
+   "slug": "hollow-knight-2",
+   "mentions": 8,
+   "n_questions": 5,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-mode": 2,
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "indie-games-ever-made-ko",
+    "gaming-pc-best-general-5",
+    "indie-games-casual-players-ko",
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "도깨비의 세계",
+   "slug": "도깨비의-세계",
+   "mentions": 8,
+   "n_questions": 4,
+   "models": {
+    "serpapi/naver-ai-overview": 2,
+    "serpapi/naver-ai-mode": 3,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko",
+    "mobile-games-popular-worldwide-ko",
+    "gaming-mobile-best-general-2",
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "명일방주",
+   "slug": "명일방주",
+   "mentions": 8,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 3,
+    "openai/gpt-6-luna": 2,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general",
+    "gaming-mobile-best-general-5",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "워크아웃 미니 골프",
+   "slug": "워크아웃-미니-골프",
+   "mentions": 8,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2,
+    "serpapi/google-ai-overview": 2,
+    "serpapi/naver-ai-overview": 2,
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "vr-games-available-ko",
+    "vr-games-beginners-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "플레이스테이션 5",
+   "slug": "플레이스테이션-5",
+   "mentions": 8,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 2,
+    "serpapi/google-ai-overview": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko",
+    "gaming-console-best-general-2"
+   ],
+   "category": "비게임: 플랫폼/기기"
+  },
+  {
+   "name": "Astro Bot",
+   "slug": "astro-bot",
+   "mentions": 7,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 2,
+    "serpapi/naver-ai-mode": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko",
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Half-Life: Alyx",
+   "slug": "half-life-alyx-2",
+   "mentions": 7,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-available-ko",
+    "vr-games-beginners-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "리니지 M",
+   "slug": "리니지-m",
+   "mentions": 7,
+   "n_questions": 3,
+   "models": {
+    "serpapi/naver-ai-mode": 2,
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 2,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-popular-worldwide-ko",
+    "gaming-mobile-best-general-2",
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "배틀그라운드",
+   "slug": "배틀그라운드",
+   "mentions": 7,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "gaming-pc-best-general",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "전략적 팀 전투",
+   "slug": "전략적-팀-전투",
+   "mentions": 7,
+   "n_questions": 4,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/google-ai-overview": 2
+   },
+   "questions": [
+    "gaming-pc-best-general",
+    "gaming-mobile-best-general",
+    "pc-games-newcomers-ko",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "제우스: 오만의 신",
+   "slug": "제우스-오만의-신",
+   "mentions": 7,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-mode": 2,
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-popular-worldwide-ko",
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "젤다의 전설: 왕국의 눈물",
+   "slug": "젤다의-전설-왕국의-눈물",
+   "mentions": 7,
+   "n_questions": 4,
+   "models": {
+    "google/gemini-3.5-flash-lite": 4,
+    "serpapi/naver-ai-overview": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "console-games-newcomers-ko",
+    "console-games-all-time-ko",
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Animal Crossing: New Horizons",
+   "slug": "animal-crossing-new-horizons-2",
+   "mentions": 6,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko",
+    "console-games-all-time-ko",
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "EA Sports FC Online",
+   "slug": "ea-sports-fc-online",
+   "mentions": 6,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "G2 Esports",
+   "slug": "g2-esports",
+   "mentions": 6,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Grand Theft Auto V",
+   "slug": "grand-theft-auto-v-2",
+   "mentions": 6,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 2,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-games-all-time-ko",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Overcooked! All You Can Eat",
+   "slug": "overcooked-all-you-can-eat-2",
+   "mentions": 6,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "gaming-console-best-general",
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Team Spirit",
+   "slug": "team-spirit-2",
+   "mentions": 6,
+   "n_questions": 3,
+   "models": {
+    "serpapi/google-ai-overview": 3,
+    "google/gemini-3.5-flash-lite": 1,
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "successful-esports-teams-ko",
+    "esports-organizations-dominant-ko",
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Team Vitality",
+   "slug": "team-vitality-2",
+   "mentions": 6,
+   "n_questions": 3,
+   "models": {
+    "serpapi/google-ai-overview": 2,
+    "anthropic/claude-haiku-5.5": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "successful-esports-teams-ko",
+    "esports-organizations-dominant-ko",
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Terraria",
+   "slug": "terraria-2",
+   "mentions": 6,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko",
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Wuthering Waves",
+   "slug": "wuthering-waves-2",
+   "mentions": 6,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 3,
+    "serpapi/google-ai-overview": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "mobile-games-play-ko",
+    "gaming-mobile-best-general-5",
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Zenless Zone Zero",
+   "slug": "zenless-zone-zero-2",
+   "mentions": 6,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko",
+    "gaming-mobile-best-general-5",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "라스트 오브 어스",
+   "slug": "라스트-오브-어스",
+   "mentions": 6,
+   "n_questions": 4,
+   "models": {
+    "serpapi/google-ai-overview": 2,
+    "serpapi/naver-ai-overview": 2,
+    "serpapi/naver-ai-mode": 1,
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "console-games-newcomers-ko",
+    "console-games-all-time-ko",
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "로스트아크",
+   "slug": "로스트아크",
+   "mentions": 6,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "gaming-pc-best-general-3",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "리썰 컴퍼니",
+   "slug": "리썰-컴퍼니",
+   "mentions": 6,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "오딘: 발할라 라이징",
+   "slug": "오딘-발할라-라이징",
+   "mentions": 6,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "openai/gpt-6-luna": 2,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-2",
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "오버워치",
+   "slug": "오버워치",
+   "mentions": 6,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general",
+    "pc-games-newcomers-ko",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "왕자영요",
+   "slug": "왕자영요",
+   "mentions": 6,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 3,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko",
+    "mobile-games-popular-worldwide-ko",
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "월드 오브 워크래프트",
+   "slug": "월드-오브-워크래프트",
+   "mentions": 6,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2,
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "pc-games-all-time-ko",
+    "gaming-pc-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "템빨: 오버기어드",
+   "slug": "템빨-오버기어드",
+   "mentions": 6,
+   "n_questions": 3,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 3
+   },
+   "questions": [
+    "gaming-mobile-best-general-2",
+    "gaming-pc-best-general-3",
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "팰월드",
+   "slug": "팰월드",
+   "mentions": 6,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 2,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Bilibili Gaming",
+   "slug": "bilibili-gaming",
+   "mentions": 5,
+   "n_questions": 2,
+   "models": {
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 2,
+    "serpapi/naver-ai-mode": 2
+   },
+   "questions": [
+    "esports-organizations-dominant-ko",
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Grand Theft Auto VI",
+   "slug": "grand-theft-auto-vi",
+   "mentions": 5,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Job Simulator",
+   "slug": "job-simulator-2",
+   "mentions": 5,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-overview": 2,
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "vr-games-available-ko",
+    "vr-games-beginners-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Marvel Snap",
+   "slug": "marvel-snap-2",
+   "mentions": 5,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "serpapi/google-ai-overview": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3",
+    "gaming-mobile-best-general",
+    "mobile-games-play-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Natus Vincere",
+   "slug": "natus-vincere-2",
+   "mentions": 5,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "successful-esports-teams-ko",
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Nintendo Switch",
+   "slug": "nintendo-switch-2",
+   "mentions": 5,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko",
+    "gaming-console-best-general-2",
+    "gaming-indie-best-general"
+   ],
+   "category": "비게임: 플랫폼/기기"
+  },
+  {
+   "name": "Skul: The Hero Slayer",
+   "slug": "skul-the-hero-slayer",
+   "mentions": 5,
+   "n_questions": 3,
+   "models": {
+    "serpapi/google-ai-overview": 2,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-innovative-ko",
+    "mobile-games-play-ko",
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Xbox Series X and Xbox Series S",
+   "slug": "xbox-series-x-and-xbox-series-s",
+   "mentions": 5,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "비게임: 플랫폼/기기"
+  },
+  {
+   "name": "레 밀즈 바디콤뱃",
+   "slug": "레-밀즈-바디콤뱃",
+   "mentions": 5,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "메이플 키우기",
+   "slug": "메이플-키우기",
+   "mentions": 5,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "바이오하자드 레퀴엠",
+   "slug": "바이오하자드-레퀴엠",
+   "mentions": 5,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "배틀그라운드 모바일",
+   "slug": "배틀그라운드-모바일",
+   "mentions": 5,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko",
+    "mobile-games-popular-worldwide-ko",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "신스라이더스",
+   "slug": "신스라이더스",
+   "mentions": 5,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-available-ko",
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "언패킹",
+   "slug": "언패킹",
+   "mentions": 5,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 2,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "일랜시아 모바일",
+   "slug": "일랜시아-모바일",
+   "mentions": 5,
+   "n_questions": 3,
+   "models": {
+    "serpapi/naver-ai-overview": 2,
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-mode": 2
+   },
+   "questions": [
+    "gaming-mobile-best-general",
+    "gaming-mobile-best-general-2",
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "포르자 호라이즌 6",
+   "slug": "포르자-호라이즌-6",
+   "mentions": 5,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1,
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "pc-games-all-time-ko",
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "화이트아웃 서바이벌",
+   "slug": "화이트아웃-서바이벌",
+   "mentions": 5,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "serpapi/google-ai-overview": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "mobile-games-popular-worldwide-ko",
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "AFK 새로운 여정",
+   "slug": "afk-새로운-여정",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3",
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Albion Online",
+   "slug": "albion-online",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "serpapi/naver-ai-overview": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-3",
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Detroit: Become Human",
+   "slug": "detroit-become-human",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "FaZe Clan",
+   "slug": "faze-clan-2",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "FitXR",
+   "slug": "fitxr",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Fnatic",
+   "slug": "fnatic-2",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Free Fire",
+   "slug": "free-fire-2",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko",
+    "mobile-games-popular-worldwide-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Helldivers 2",
+   "slug": "helldivers-2-2",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Mina the Hollower",
+   "slug": "mina-the-hollower-2",
+   "mentions": 4,
+   "n_questions": 4,
+   "models": {
+    "anthropic/claude-haiku-5.5": 4
+   },
+   "questions": [
+    "indie-games-innovative-ko",
+    "indie-games-casual-players-ko",
+    "gaming-console-best-general-2",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Monopoly Go",
+   "slug": "monopoly-go-2",
+   "mentions": 4,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 3,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko",
+    "mobile-games-popular-worldwide-ko",
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Overcooked! 2",
+   "slug": "overcooked-2",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Path of Exile 2",
+   "slug": "path-of-exile-2",
+   "mentions": 4,
+   "n_questions": 3,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/google-ai-overview": 2,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-pc-best-general",
+    "gaming-pc-best-general-2",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Phantom Blade Zero",
+   "slug": "phantom-blade-zero",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Pokopia",
+   "slug": "pokopia",
+   "mentions": 4,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko",
+    "gaming-console-best-general-2",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Steam",
+   "slug": "steam-2",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "gaming-indie-best-general"
+   ],
+   "category": "비게임: 플랫폼/스토어"
+  },
+  {
+   "name": "Super Mario Party Jamboree",
+   "slug": "super-mario-party-jamboree-2",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Switch 2",
+   "slug": "switch-2",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "비게임: 플랫폼/기기"
+  },
+  {
+   "name": "The Thrill of the Fight",
+   "slug": "the-thrill-of-the-fight",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Xbox",
+   "slug": "xbox-2",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "serpapi/google-ai-overview": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko",
+    "gaming-console-best-general-2"
+   ],
+   "category": "비게임: 플랫폼/기기"
+  },
+  {
+   "name": "검은사막",
+   "slug": "검은사막",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "마비노기 모바일",
+   "slug": "마비노기-모바일",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "openai/gpt-6-luna": 2,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-2",
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "메이플스토리",
+   "slug": "메이플스토리",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general",
+    "gaming-pc-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "브레이드",
+   "slug": "브레이드",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 2,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko",
+    "indie-games-innovative-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "슈퍼 마리오 64",
+   "slug": "슈퍼-마리오-64",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "슈퍼핫 VR",
+   "slug": "슈퍼핫-vr",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "vr-games-available-ko",
+    "vr-games-beginners-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "스타크래프트",
+   "slug": "스타크래프트",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general",
+    "pc-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "실버 팰리스",
+   "slug": "실버-팰리스",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "아스가르드의 분노 2",
+   "slug": "아스가르드의-분노-2",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "아이온 2",
+   "slug": "아이온-2",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "어 쇼트 하이크",
+   "slug": "어-쇼트-하이크",
+   "mentions": 4,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "indie-games-casual-players-ko",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "클래시 로얄",
+   "slug": "클래시-로얄",
+   "mentions": 4,
+   "n_questions": 4,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3",
+    "gaming-mobile-best-general",
+    "mobile-games-play-ko",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "파이널 판타지 14",
+   "slug": "파이널-판타지-14",
+   "mentions": 4,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "피스톨 휩",
+   "slug": "피스톨-휩",
+   "mentions": 4,
+   "n_questions": 3,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-available-ko",
+    "vr-games-beginners-ko",
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Astro’s Playroom",
+   "slug": "astro-s-playroom",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Batman: Arkham Shadow",
+   "slug": "batman-arkham-shadow-2",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Big Walk",
+   "slug": "big-walk",
+   "mentions": 3,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 3
+   },
+   "questions": [
+    "indie-games-innovative-ko",
+    "indie-games-casual-players-ko",
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Black Desert Mobile",
+   "slug": "black-desert-mobile",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-overview": 1,
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko",
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Call of Duty: Mobile",
+   "slug": "call-of-duty-mobile-2",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general",
+    "mobile-games-play-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Cloud9",
+   "slug": "cloud9-esports-organization",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "successful-esports-teams-ko",
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Dplus KIA",
+   "slug": "dplus-kia",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-esports-best-general",
+    "successful-esports-teams-ko"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Into the Breach",
+   "slug": "into-the-breach-2",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Lineage Classic",
+   "slug": "lineage-classic",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-pc-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Mario Kart World",
+   "slug": "mario-kart-world-2",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Nintendo Switch Sports",
+   "slug": "nintendo-switch-sports-2",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "OG",
+   "slug": "og-2",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "successful-esports-teams-ko",
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Skyrim",
+   "slug": "skyrim",
+   "mentions": 3,
+   "n_questions": 3,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "console-games-all-time-ko",
+    "pc-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Super Mario Bros.",
+   "slug": "super-mario-bros",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Super Mario Odyssey",
+   "slug": "super-mario-odyssey-2",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "가디언 테일즈",
+   "slug": "가디언-테일즈",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general",
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "가십하버: 합성 & 스토리 게임",
+   "slug": "가십하버-합성-스토리-게임",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "고스트 오브 쓰시마",
+   "slug": "고스트-오브-쓰시마",
+   "mentions": 3,
+   "n_questions": 3,
+   "models": {
+    "serpapi/naver-ai-overview": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "console-exclusives-must-play-titles-ko",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "더 라스트 오브 어스 파트 1",
+   "slug": "더-라스트-오브-어스-파트-1",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "데몬즈 소울 리메이크",
+   "slug": "demon-s-souls-2020-remake",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "동키콩 바난자",
+   "slug": "동키콩-바난자",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "마블 울버린",
+   "slug": "마블-울버린",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-mode": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko",
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "모스",
+   "slug": "모스",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "vr-games-beginners-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "발레이름",
+   "slug": "발레이름",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "붉은사막 (게임)",
+   "slug": "crimson-desert-video-game",
+   "mentions": 3,
+   "n_questions": 3,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "pc-games-all-time-ko",
+    "gaming-console-best-general-2",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "블루 아카이브",
+   "slug": "블루-아카이브",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "사이버펑크 2077",
+   "slug": "사이버펑크-2077",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 2
+   },
+   "questions": [
+    "gaming-pc-best-general-4",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "삭보이: 어 빅 어드벤처",
+   "slug": "삭보이-어-빅-어드벤처",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko",
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "산나비",
+   "slug": "산나비",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "서든어택",
+   "slug": "서든어택",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-pc-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "슈퍼 마리오 브라더스 원더",
+   "slug": "슈퍼-마리오-브라더스-원더",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "openai/gpt-6-luna": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko",
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "슈퍼 스매시브라더스 얼티밋",
+   "slug": "슈퍼-스매시브라더스-얼티밋",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-overview": 1,
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko",
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "스플릿 픽션",
+   "slug": "split-fiction-2025-video-game",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "승리의 여신: 니케",
+   "slug": "승리의-여신-니케",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "어몽어스",
+   "slug": "어몽어스",
+   "mentions": 3,
+   "n_questions": 3,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general",
+    "gaming-pc-best-general-5",
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "젤다 시간의 오카리나 리메이크",
+   "slug": "젤다-시간의-오카리나-리메이크",
+   "mentions": 3,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "페이퍼 플리즈",
+   "slug": "페이퍼-플리즈",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5",
+    "indie-games-innovative-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "포르자 호라이즌 5",
+   "slug": "포르자-호라이즌-5",
+   "mentions": 3,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "007 퍼스트 라이트",
+   "slug": "007-퍼스트-라이트",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "2048",
+   "slug": "2048",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3",
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "AG.AL",
+   "slug": "ag-al-2",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "esports-organizations-dominant-ko"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "BoxVR",
+   "slug": "boxvr",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "CONTROL Resonant",
+   "slug": "control-resonant",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Candy Crush Saga",
+   "slug": "candy-crush-saga-2",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "mobile-games-popular-worldwide-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Data Wing",
+   "slug": "data-wing-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3",
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Deep Rock Galactic (게임)",
+   "slug": "deep-rock-galactic-video-game",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Denshattack!",
+   "slug": "denshattack",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2
+   },
+   "questions": [
+    "indie-games-casual-players-ko",
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Final Fantasy VII",
+   "slug": "final-fantasy-vii-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Firewatch",
+   "slug": "firewatch-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2
+   },
+   "questions": [
+    "pc-games-newcomers-ko",
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "GTA6",
+   "slug": "gta6",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "console-games-all-time-ko",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Ghost of Yōtei",
+   "slug": "ghost-of-yōtei",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Gran Turismo 7",
+   "slug": "gran-turismo-7-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "openai/gpt-6-luna": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-available-ko",
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Hanwha Life Esports",
+   "slug": "hanwha-life-esports",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-esports-best-general"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Hotline Miami",
+   "slug": "hotline-miami-2",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Into the Radius 2",
+   "slug": "into-the-radius-2",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Jackbox",
+   "slug": "jackbox",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Just Dance VR",
+   "slug": "just-dance-vr",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Kingdom Come: Deliverance II",
+   "slug": "kingdom-come-deliverance-ii-2",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Last War: Survival Game",
+   "slug": "last-war-survival-game",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "mobile-games-popular-worldwide-ko",
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Legend of YMIR",
+   "slug": "legend-of-ymir",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Lego Party",
+   "slug": "lego-party",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "MapleStory M",
+   "slug": "maplestory-m",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Marvel's Spider-Man 2",
+   "slug": "marvel-s-spider-man-2-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko",
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Mewgenics",
+   "slug": "mewgenics-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2
+   },
+   "questions": [
+    "indie-games-innovative-ko",
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Monster Hunter Wilds",
+   "slug": "monster-hunter-wilds-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Monument Valley 3",
+   "slug": "monument-valley-3-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3",
+    "mobile-games-play-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Nioh 3",
+   "slug": "nioh-3-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "PEAK (협동 등반 게임)",
+   "slug": "peak-협동-등반-게임",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Party Animals",
+   "slug": "party-animals",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Persona 5 Royal",
+   "slug": "persona-5-royal-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-overview": 1,
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Phasmophobia",
+   "slug": "phasmophobia-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "PlateUp!",
+   "slug": "plateup",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Ragnarok: The New World",
+   "slug": "ragnarok-the-new-world",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2
+   },
+   "questions": [
+    "gaming-pc-best-general-3",
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Shape of Dreams",
+   "slug": "shape-of-dreams",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Stray",
+   "slug": "stray-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Supernatural",
+   "slug": "supernatural-2",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "TSM",
+   "slug": "tsm",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2
+   },
+   "questions": [
+    "successful-esports-teams-ko",
+    "esports-organizations-dominant-ko"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Tetris",
+   "slug": "tetris-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "console-games-all-time-ko",
+    "pc-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "The Thrill of the Fight 2",
+   "slug": "the-thrill-of-the-fight-2",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Two Dots",
+   "slug": "two-dots-2",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Warframe",
+   "slug": "warframe-2",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Xbox Game Pass",
+   "slug": "xbox-game-pass",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "console-games-newcomers-ko"
+   ],
+   "category": "비게임: 구독 서비스"
+  },
+  {
+   "name": "다크에덴R",
+   "slug": "다크에덴r",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "데드 셀",
+   "slug": "데드-셀",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "드렛지",
+   "slug": "드렛지",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "디아블로 이모르탈(Diablo Immortal)",
+   "slug": "디아블로-이모르탈-diablo-immortal",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "라이브러리 오브 루이나",
+   "slug": "라이브러리-오브-루이나",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "라이즈 오브 툼레이더",
+   "slug": "라이즈-오브-툼레이더",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "리그 오브 레전드: 와일드 리프트",
+   "slug": "리그-오브-레전드-와일드-리프트",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "마녀의샘R",
+   "slug": "마녀의샘r",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "마리오 테니스 피버",
+   "slug": "마리오-테니스-피버",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko",
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "마블 스파이더맨 (게임)",
+   "slug": "marvel-s-spider-man-video-game",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "마블 스파이더맨 시리즈",
+   "slug": "마블-스파이더맨-시리즈",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko",
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "메챠 카멜레온",
+   "slug": "메챠-카멜레온",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 2
+   },
+   "questions": [
+    "indie-games-innovative-ko",
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "무빙 아웃",
+   "slug": "무빙-아웃",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "문명 시리즈",
+   "slug": "문명-시리즈",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "pc-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "바이오하자드 RE:4",
+   "slug": "바이오하자드-re-4",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "밸브",
+   "slug": "밸브",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "비게임: 회사"
+  },
+  {
+   "name": "블레이드 앤 소서리",
+   "slug": "블레이드-앤-소서리",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "슈퍼 마리오 갤럭시 1",
+   "slug": "슈퍼-마리오-갤럭시-1",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "스위치",
+   "slug": "스위치",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "스텔라 나이츠: 픽셀 수집형 RPG",
+   "slug": "스텔라-나이츠-픽셀-수집형-rpg",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "쓰론 앤 리버티",
+   "slug": "쓰론-앤-리버티",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "씨 오브 스타즈",
+   "slug": "씨-오브-스타즈",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko",
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "에브리바디 원 투 스위치!",
+   "slug": "에브리바디-원-투-스위치",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "에픽세븐",
+   "slug": "에픽세븐",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "엘소드",
+   "slug": "엘소드",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-pc-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "연운",
+   "slug": "연운",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "일레븐 테이블 테니스",
+   "slug": "일레븐-테이블-테니스",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/google-ai-overview": 2
+   },
+   "questions": [
+    "vr-games-beginners-ko",
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "젠지 e스포츠",
+   "slug": "젠지-e스포츠",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "successful-esports-teams-ko"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "젤다의 전설 시리즈",
+   "slug": "젤다의-전설-시리즈",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "console-games-all-time-ko",
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "카운터 스트라이크 시리즈",
+   "slug": "카운터-스트라이크-시리즈",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/google-ai-overview": 2
+   },
+   "questions": [
+    "gaming-pc-best-general-5",
+    "pc-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "컴투스프로야구V26",
+   "slug": "컴투스프로야구v26",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "쿠키런: 킹덤",
+   "slug": "쿠키런-킹덤",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1,
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko",
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "클레어 옵스큐어: 익스페디션 33",
+   "slug": "클레어-옵스큐어-익스페디션-33",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-overview": 2
+   },
+   "questions": [
+    "indie-games-innovative-ko",
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "투 더 문",
+   "slug": "투-더-문",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "google/gemini-3.5-flash-lite": 2
+   },
+   "questions": [
+    "indie-games-casual-players-ko",
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "팀 포트리스 2",
+   "slug": "팀-포트리스-2",
+   "mentions": 2,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "팩토리오",
+   "slug": "팩토리오",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-mode": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko",
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "퍼즐앤드래곤",
+   "slug": "퍼즐앤드래곤",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-overview": 1,
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general",
+    "mobile-games-popular-worldwide-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "피크 (게임)",
+   "slug": "피크-게임",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/google-ai-overview": 1,
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2",
+    "indie-games-innovative-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "헤일로",
+   "slug": "헤일로",
+   "mentions": 2,
+   "n_questions": 2,
+   "models": {
+    "serpapi/naver-ai-overview": 1,
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko",
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "51 월드와이드 게임즈",
+   "slug": "51-월드와이드-게임즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "99강화 나무몽둥이 키우기",
+   "slug": "99강화-나무몽둥이-키우기",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Alter Ego",
+   "slug": "alter-ego",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Android",
+   "slug": "android-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "비게임: 운영체제"
+  },
+  {
+   "name": "Apex Legends",
+   "slug": "apex-legends-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Ashes of Creation",
+   "slug": "ashes-of-creation",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Aurora Gaming PH",
+   "slug": "aurora-gaming-ph-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "BALL x PIT",
+   "slug": "ball-x-pit-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "mobile-games-play-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "BioShock",
+   "slug": "bioshock-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Blade & Sorcery: Nomad",
+   "slug": "blade-sorcery-nomad-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Blue Prince",
+   "slug": "blue-prince-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "indie-games-innovative-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Blue Protocol: Star Resonance",
+   "slug": "blue-protocol-star-resonance",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Bus Fever Party!",
+   "slug": "bus-fever-party",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "mobile-games-popular-worldwide-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Cairn",
+   "slug": "cairn-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-innovative-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Citizen Sleeper",
+   "slug": "citizen-sleeper",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Civilization VI",
+   "slug": "civilization-vi-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Clockwork Revolution",
+   "slug": "clockwork-revolution",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Code Vein 2",
+   "slug": "code-vein-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Copy to Paste",
+   "slug": "copy-to-paste",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Counter-Strike 2",
+   "slug": "counter-strike-2-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "pc-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Creature Kitchen",
+   "slug": "creature-kitchen",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Creed: Rise to Glory",
+   "slug": "creed-rise-to-glory",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Cryptid Hollow",
+   "slug": "cryptid-hollow",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Cuphead",
+   "slug": "cuphead-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Darkphobia",
+   "slug": "darkphobia",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Death Stranding 2: On the Beach",
+   "slug": "death-stranding-2-on-the-beach",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Demon Tides",
+   "slug": "demon-tides-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Diablo II",
+   "slug": "diablo-ii-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Diablo IV",
+   "slug": "diablo-iv",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Disco Elysium: The Final Cut",
+   "slug": "disco-elysium-the-final-cut-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Divinity: Original Sin 2",
+   "slug": "divinity-original-sin-2-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Dofus Touch",
+   "slug": "dofus-touch",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Don't Starve Together",
+   "slug": "don-t-starve-together",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Don’t Starve",
+   "slug": "don-t-starve",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Dressmaker",
+   "slug": "dressmaker",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "EDG",
+   "slug": "edg",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "EVE Echoes",
+   "slug": "eve-echoes",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "EVE Online",
+   "slug": "eve-online-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "FTL: Faster Than Light",
+   "slug": "ftl-faster-than-light-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "FURIA",
+   "slug": "furia-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Fall Guys",
+   "slug": "fall-guys",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Final Fantasy VII Remake",
+   "slug": "final-fantasy-vii-remake",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Fine Print: Poster Restoration",
+   "slug": "fine-print-poster-restoration",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Fire Emblem: Fortune’s Weave",
+   "slug": "fire-emblem-fortune-s-weave",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Flamecraft: The Board Game",
+   "slug": "flamecraft-the-board-game",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Flow Free",
+   "slug": "flow-free-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Fluffytail: 다람쥐 대모험",
+   "slug": "fluffytail-다람쥐-대모험",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Forefront",
+   "slug": "forefront-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Forza Horizon series",
+   "slug": "forza-horizon-series-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Friend’s Pass",
+   "slug": "friend-s-pass",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2"
+   ],
+   "category": "비게임: 기능(친구 패스)"
+  },
+  {
+   "name": "Fruit Ninja VR",
+   "slug": "fruit-ninja-vr-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-beginners-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Fujii",
+   "slug": "fujii-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "GTA 시리즈",
+   "slug": "gta-시리즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "GTA: San Andreas",
+   "slug": "gta-san-andreas-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Gang Beasts",
+   "slug": "gang-beasts",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Glaceired",
+   "slug": "glaceired",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Gossip Harbor",
+   "slug": "gossip-harbor-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "mobile-games-popular-worldwide-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Hades II",
+   "slug": "hades-ii-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Hellblade II",
+   "slug": "hellblade-ii-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Her Story",
+   "slug": "her-story-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-innovative-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Horizon Forbidden West",
+   "slug": "horizon-forbidden-west-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Hot Dogs, Horseshoes & Hand Grenades 2",
+   "slug": "hot-dogs-horseshoes-hand-grenades-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "How to Fish",
+   "slug": "how-to-fish",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "I Love Hue",
+   "slug": "i-love-hue-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "IGNOTUS",
+   "slug": "ignotus",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Interscape",
+   "slug": "interscape",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Killa",
+   "slug": "killa",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "L4D2",
+   "slug": "l4d2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "LOUD",
+   "slug": "loud",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "esports-organizations-dominant-ko"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "Letter Tangle",
+   "slug": "letter-tangle",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Little Nightmares VR: Altered Echoes",
+   "slug": "little-nightmares-vr-altered-echoes-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Mafia: Definitive Edition",
+   "slug": "mafia-definitive-edition",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Marvel Tokon: Fighting Souls",
+   "slug": "marvel-tokon-fighting-souls",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Meta Quest series",
+   "slug": "meta-quest-series",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "vr-games-beginners-ko"
+   ],
+   "category": "비게임: 플랫폼/기기"
+  },
+  {
+   "name": "Mini Metro",
+   "slug": "mini-metro-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Mobile Legends: Bang Bang",
+   "slug": "mobile-legends-bang-bang-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "mobile-games-popular-worldwide-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Moonlighter 2: The Endless Vault",
+   "slug": "moonlighter-2-the-endless-vault",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Moving Out 1 & 2",
+   "slug": "moving-out-1-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "NAMMO",
+   "slug": "nammo",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Nintendo Switch Sports Resort",
+   "slug": "nintendo-switch-sports-resort",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Old School RuneScape",
+   "slug": "old-school-runescape-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "One Stroke",
+   "slug": "one-stroke",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "PICO PARK",
+   "slug": "pico-park",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "PICO PARK 2",
+   "slug": "pico-park-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "PS4",
+   "slug": "ps4-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko"
+   ],
+   "category": "비게임: 플랫폼/기기"
+  },
+  {
+   "name": "Palia",
+   "slug": "palia-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Pentiment",
+   "slug": "pentiment",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Phantom Quest VR",
+   "slug": "phantom-quest-vr",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-beginners-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Pokémon TCG Pocket",
+   "slug": "pokémon-tcg-pocket-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "mobile-games-play-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Project Zomboid",
+   "slug": "project-zomboid-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Pummel Party",
+   "slug": "pummel-party",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "R.E.P.O.",
+   "slug": "r-e-p-o",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Ragnarok M: Classic",
+   "slug": "ragnarok-m-classic",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Relooted",
+   "slug": "relooted",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Return of the Obra Dinn",
+   "slug": "return-of-the-obra-dinn-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Rocket League",
+   "slug": "rocket-league-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Rune Bouncer",
+   "slug": "rune-bouncer",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "SOMA (콘텐츠)",
+   "slug": "soma-content",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Saros (사로스)",
+   "slug": "saros-사로스",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Silent Hill 2 (콘텐츠)",
+   "slug": "silent-hill-2-content",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Silent Shadows VR",
+   "slug": "silent-shadows-vr",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Slime Rancher 2",
+   "slug": "slime-rancher-2-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Sonic Pico Park",
+   "slug": "sonic-pico-park-3",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Spelunky",
+   "slug": "spelunky-3",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Steam Frame",
+   "slug": "steam-frame-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "비게임: 플랫폼/기기"
+  },
+  {
+   "name": "SteamVR",
+   "slug": "steamvr-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "비게임: 플랫폼/스토어"
+  },
+  {
+   "name": "Streetdog BMX",
+   "slug": "streetdog-bmx",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Subnautica",
+   "slug": "subnautica-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Sunset Overdrive",
+   "slug": "sunset-overdrive-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "TMNT: Shredder's Revenge",
+   "slug": "tmnt-shredder-s-revenge-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Tetris Effect",
+   "slug": "tetris-effect",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "The Binding of Isaac",
+   "slug": "the-binding-of-isaac",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "The Coma: Recut",
+   "slug": "the-coma-recut",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "The Last of Us Part II",
+   "slug": "the-last-of-us-part-ii",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "The Legend of Heroes: Trails in the Sky the 2nd Chapter",
+   "slug": "the-legend-of-heroes-trails-in-the-sky-the-2nd-chapter",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "The Outer Frame",
+   "slug": "the-outer-frame",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-innovative-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "The Witness",
+   "slug": "the-witness-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Thief VR: Legacy of Shadow",
+   "slug": "thief-vr-legacy-of-shadow-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Triangle Strategy",
+   "slug": "triangle-strategy",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Trickcal Revive",
+   "slug": "trickcal-revive",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Unciv",
+   "slug": "unciv-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "VRChat",
+   "slug": "vrchat-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "WINGSPAN",
+   "slug": "wingspan-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "What Remains of Edith Finch",
+   "slug": "what-remains-of-edith-finch-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "World of Goo",
+   "slug": "world-of-goo",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "Y8 Games",
+   "slug": "y8-games",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "비게임: 웹게임 포털"
+  },
+  {
+   "name": "iOS",
+   "slug": "ios-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "비게임: 운영체제"
+  },
+  {
+   "name": "《러브 앤 딥스페이스》",
+   "slug": "러브-앤-딥스페이스",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "가레나 프리 파이어",
+   "slug": "가레나-프리-파이어",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-popular-worldwide-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "갓 오브 워 라그나로크",
+   "slug": "갓-오브-워-라그나로크",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "갓 오브 워: 라우페이",
+   "slug": "갓-오브-워-라우페이",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "게임스낵스",
+   "slug": "게임스낵스",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "비게임: 웹게임 포털"
+  },
+  {
+   "name": "고릴라 태그",
+   "slug": "고릴라-태그",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "vr-games-beginners-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "구스구스덕",
+   "slug": "구스구스덕",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "귀무자: 웨이 오브 더 소드",
+   "slug": "귀무자-웨이-오브-더-소드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "그랜드 테프트 오토 4",
+   "slug": "그랜드-테프트-오토-4",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "기어즈 오브 워: E-Day",
+   "slug": "기어즈-오브-워-e-day",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "길드 워즈 2",
+   "slug": "길드-워즈-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "꼬치의 달인",
+   "slug": "꼬치의-달인",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "내셔널지오그래픽 익스플로어 VR",
+   "slug": "내셔널지오그래픽-익스플로어-vr",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "닌텐도 (게임기)",
+   "slug": "닌텐도-게임기",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "비게임: 플랫폼/기기"
+  },
+  {
+   "name": "다빈치 코드",
+   "slug": "다빈치-코드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "다크 소울",
+   "slug": "다크-소울",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "다함께 돔황챠!",
+   "slug": "다함께-돔황챠",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "달토끼 키우기",
+   "slug": "달토끼-키우기",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "더 랩",
+   "slug": "더-랩",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "더 블러드 오브 던워커",
+   "slug": "더-블러드-오브-던워커",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "더 블러드 오브 돈워커 (The Blood of Dawnwalker)",
+   "slug": "더-블러드-오브-돈워커-the-blood-of-dawnwalker",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "더 서퍼",
+   "slug": "더-서퍼",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "더 잭박스 파티 팩 12",
+   "slug": "더-잭박스-파티-팩-12",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "던그리드",
+   "slug": "던그리드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "던전앤파이터",
+   "slug": "던전앤파이터",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "데드리 딜리버리",
+   "slug": "데드리-딜리버리",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "도넛 카운티",
+   "slug": "도넛-카운티",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "도블 포켓몬",
+   "slug": "도블-포켓몬",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "도키몬: 퀘스트",
+   "slug": "도키몬-퀘스트",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "동굴 이야기",
+   "slug": "동굴-이야기",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-innovative-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "두근두근 경비 일기!",
+   "slug": "두근두근-경비-일기",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "mobile-games-popular-worldwide-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "두근두근 문예부!",
+   "slug": "두근두근-문예부",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "둠",
+   "slug": "둠",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "pc-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "둠 이터널",
+   "slug": "둠-이터널",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "드래곤 퀘스트 7 Reimagined",
+   "slug": "드래곤-퀘스트-7-reimagined",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "드래곤 퀘스트 몬스터즈 4",
+   "slug": "드래곤-퀘스트-몬스터즈-4",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "디아블로 (콘텐츠)",
+   "slug": "디아블로-content",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "pc-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "디아블로 III",
+   "slug": "디아블로-iii",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "pc-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "뚜까펫: 서바이벌",
+   "slug": "뚜까펫-서바이벌",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "라그나로크 리버스",
+   "slug": "라그나로크-리버스",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "라그나록",
+   "slug": "라그나록",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "라이엇 게임즈",
+   "slug": "라이엇-게임즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "비게임: 회사"
+  },
+  {
+   "name": "라이트복서",
+   "slug": "라이트복서",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "라쳇 앤 클랭크 리프트 어파트",
+   "slug": "라쳇-앤-클랭크-리프트-어파트",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "라쿠카라차",
+   "slug": "라쿠카라차",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "래프트",
+   "slug": "래프트",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "레고 시리즈",
+   "slug": "레고-시리즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "레인보우 식스 모바일",
+   "slug": "레인보우-식스-모바일",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "mobile-games-play-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "레인보우 식스 시즈 (Rainbow Six Siege)",
+   "slug": "레인보우-식스-시즈-rainbow-six-siege",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "레전드 오브 슬라임",
+   "slug": "레전드-오브-슬라임",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "로드나인",
+   "slug": "로드나인",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "로보토미 코퍼레이션",
+   "slug": "로보토미-코퍼레이션",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "로스트 메트로 서울",
+   "slug": "로스트-메트로-서울",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "롤러코스터 타이쿤 시리즈",
+   "slug": "롤러코스터-타이쿤-시리즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "루미나리버",
+   "slug": "루미나리버",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "루미네스",
+   "slug": "루미네스",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "루핑루이",
+   "slug": "루핑루이",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "류미큐브 클래식",
+   "slug": "류미큐브-클래식",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "마리오 파티 슈퍼스타즈",
+   "slug": "마리오-파티-슈퍼스타즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "마법소녀의 인습촌",
+   "slug": "마법소녀의-인습촌",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "마블 라이벌즈",
+   "slug": "마블-라이벌즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "마이시크몰",
+   "slug": "마이시크몰",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "메탈기어 솔리드",
+   "slug": "메탈기어-솔리드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "메탈기어 솔리드 2",
+   "slug": "메탈기어-솔리드-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "메탈릭 차일드",
+   "slug": "메탈릭-차일드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "모뉴먼트 밸리",
+   "slug": "모뉴먼트-밸리",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "모여봐요 동물의 숲 Nintendo Switch 2 Edition",
+   "slug": "모여봐요-동물의-숲-nintendo-switch-2-edition",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "몬길: 스타다이브",
+   "slug": "몬길-스타다이브",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "몬스터 스트라이크",
+   "slug": "몬스터-스트라이크",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-popular-worldwide-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "문라이터",
+   "slug": "문라이터",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "미르의전설2: 레볼루션",
+   "slug": "미르의전설2-레볼루션",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "미스트플레이",
+   "slug": "미스트플레이",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "비게임: 앱테크 앱"
+  },
+  {
+   "name": "미제사건은 끝내야 하니까",
+   "slug": "미제사건은-끝내야-하니까",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "바바 이즈 유",
+   "slug": "바바-이즈-유",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "indie-games-innovative-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "바이오 하자드 빌리지",
+   "slug": "바이오-하자드-빌리지",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "바이오쇼크 컬렉션",
+   "slug": "바이오쇼크-컬렉션",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "바이오하자드",
+   "slug": "바이오하자드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "바이오하자드 4 (리메이크)",
+   "slug": "바이오하자드-4-리메이크",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "방 정리!",
+   "slug": "방-정리-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "mobile-games-popular-worldwide-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "배틀그라운드 (모바일 게임)",
+   "slug": "배틀그라운드-모바일-게임",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "뱀파이어 파티",
+   "slug": "뱀파이어-파티",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "뱀피르",
+   "slug": "뱀피르",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "브라운더스트2",
+   "slug": "브라운더스트2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "브로타토",
+   "slug": "브로타토",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "브롤할라",
+   "slug": "브롤할라",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "뿌요뿌요 테트리스 2",
+   "slug": "뿌요뿌요-테트리스-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "사로스",
+   "slug": "사로스",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "삼국지 GO! : 방치형 키우기 RPG",
+   "slug": "삼국지-go-방치형-키우기-rpg",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "서머너즈 워: 천공의 아레나",
+   "slug": "서머너즈-워-천공의-아레나",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "서울 좀비 시티",
+   "slug": "서울-좀비-시티",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "세계수의 노래",
+   "slug": "세계수의-노래",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "세븐나이츠 리버스",
+   "slug": "세븐나이츠-리버스",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "세피리아",
+   "slug": "세피리아",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "수박게임",
+   "slug": "수박게임",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "console-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "숨겨진 이야기 H",
+   "slug": "숨겨진-이야기-h",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "숲속의 작은 마녀",
+   "slug": "숲속의-작은-마녀",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "쉔무",
+   "slug": "쉔무",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "슈퍼 마리오",
+   "slug": "슈퍼-마리오",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "슈퍼 마리오 브라더스 3",
+   "slug": "슈퍼-마리오-브라더스-3",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "슈퍼 마리오 월드",
+   "slug": "슈퍼-마리오-월드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "슈퍼 마리오 파티 시리즈",
+   "slug": "슈퍼-마리오-파티-시리즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "슈퍼셀",
+   "slug": "슈퍼셀",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "비게임: 회사"
+  },
+  {
+   "name": "스카이 (게임)",
+   "slug": "스카이-게임",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "스카이: 빛의 아이들",
+   "slug": "스카이-빛의-아이들",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "스타바이트",
+   "slug": "스타바이트",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "indie-games-innovative-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "스텔라 블레이드",
+   "slug": "스텔라-블레이드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "스플래툰 3",
+   "slug": "스플래툰-3",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "스플렌더",
+   "slug": "스플렌더",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "심즈 시리즈",
+   "slug": "심즈-시리즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "아르케인 온라인",
+   "slug": "아르케인-온라인",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "아빠놀이카드",
+   "slug": "아빠놀이카드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "아세토 코르사 컴페티치오네",
+   "slug": "아세토-코르사-컴페티치오네",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "암네시아: 더 다크 디센트",
+   "slug": "암네시아-더-다크-디센트",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "애니팡 시리즈",
+   "slug": "애니팡-시리즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "앵그리버드",
+   "slug": "앵그리버드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "어나더 에덴",
+   "slug": "어나더-에덴",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "어몽어스: 크루메이트 에디션",
+   "slug": "어몽어스-크루메이트-에디션",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "언차티드 4: 해적왕과 최후의 보물",
+   "slug": "언차티드-4-해적왕과-최후의-보물",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "언차티드 시리즈",
+   "slug": "언차티드-시리즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "언틸 던 2",
+   "slug": "언틸-던-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "에보니",
+   "slug": "에보니",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "에이지 오브 엠파이어",
+   "slug": "에이지-오브-엠파이어",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "엘더 스크롤 온라인",
+   "slug": "엘더-스크롤-온라인",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "엘더스크롤 5: 스카이림 VR",
+   "slug": "엘더스크롤-5-스카이림-vr",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "vr-games-available-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "오디오 트립",
+   "slug": "오디오-트립",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "오버워치2",
+   "slug": "오버워치2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "올드 스쿨 RuneScape",
+   "slug": "올드-스쿨-runescape",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "올림포스X아스가르드 총력전",
+   "slug": "올림포스x아스가르드-총력전",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "운빨존많겜",
+   "slug": "운빨존많겜",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "워크래프트",
+   "slug": "워크래프트",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "이나리",
+   "slug": "이나리",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "인사이드",
+   "slug": "인사이드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "인왕 3",
+   "slug": "인왕-3",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "저스트 댄스",
+   "slug": "저스트-댄스",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "제노블레이드 크로니클스 3",
+   "slug": "제노블레이드-크로니클스-3",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "젤다의 전설: 과거의 링크",
+   "slug": "젤다의-전설-과거의-링크",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "조선협객전",
+   "slug": "조선협객전",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "좋은 피자, 위대한 피자",
+   "slug": "좋은-피자-위대한-피자",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "죠죠의 기묘한 모험: 골든 스피릿",
+   "slug": "죠죠의-기묘한-모험-골든-스피릿",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "진홍 서약",
+   "slug": "진홍-서약",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "창세기전 모바일",
+   "slug": "창세기전-모바일",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "천상비M2",
+   "slug": "천상비m2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "치치의 작은 광산",
+   "slug": "치치의-작은-광산",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "카르민 코프",
+   "slug": "카르민-코프",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-esports-best-general-2"
+   ],
+   "category": "e스포츠 팀"
+  },
+  {
+   "name": "카발온라인",
+   "slug": "카발온라인",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "카운터사이드",
+   "slug": "카운터사이드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "캐치티니핑 캐치마블",
+   "slug": "캐치티니핑-캐치마블",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "캔디 크러시",
+   "slug": "캔디-크러시",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "코쿤(Cocoon)",
+   "slug": "코쿤-cocoon",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-innovative-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "크로노 트리거",
+   "slug": "크로노-트리거",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "크리스탈 오브 아틀란",
+   "slug": "크리스탈-오브-아틀란",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "클래시 오브 클랜",
+   "slug": "클래시-오브-클랜",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "클레르 옵스퀠: 33 원정대",
+   "slug": "클레르-옵스퀠-33-원정대",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "indie-games-ever-made-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "킹갓캐슬",
+   "slug": "킹갓캐슬",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "타워 오브 판타지",
+   "slug": "타워-오브-판타지",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "타이니 북샵",
+   "slug": "타이니-북샵",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "타일 서바이벌",
+   "slug": "타일-서바이벌",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "탁상탐정단",
+   "slug": "탁상탐정단",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "테라노바",
+   "slug": "테라노바",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "톨람 온라인",
+   "slug": "톨람-온라인",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "툼 레이더",
+   "slug": "툼-레이더",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "파이널 판타지 6편",
+   "slug": "파이널-판타지-6편",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "파이널 판타지 시리즈",
+   "slug": "파이널-판타지-시리즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "console-games-all-time-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "파이널 판타지 택틱스: 더 워 오브 더 라이온즈",
+   "slug": "파이널-판타지-택틱스-더-워-오브-더-라이온즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "mobile-games-play-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "파이어 엠블렘: 만자천홍",
+   "slug": "파이어-엠블렘-만자천홍",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "판타지포유",
+   "slug": "판타지포유",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-4"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "퍼플",
+   "slug": "퍼플",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "openai/gpt-6-luna": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-3"
+   ],
+   "category": "비게임: 앱/플랫폼"
+  },
+  {
+   "name": "포켓몬 GO",
+   "slug": "포켓몬-go",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "포코피아 (포켓몬 게임)",
+   "slug": "포코피아-포켓몬-게임",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "games-considered-must-play-classics-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "포테이토 플라워 팩토리",
+   "slug": "포테이토-플라워-팩토리",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "indie-games-casual-players-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "폴아웃 시리즈",
+   "slug": "폴아웃-시리즈",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "풍화설월",
+   "slug": "풍화설월",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "console-exclusives-must-play-titles-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "프라그마타",
+   "slug": "프라그마타",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "프레즌트",
+   "slug": "프레즌트",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "프리즌 퀸",
+   "slug": "프리즌-퀸",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "프린세스 커넥트!",
+   "slug": "프린세스-커넥트",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "플레이오",
+   "slug": "플레이오",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "비게임: 앱테크 앱"
+  },
+  {
+   "name": "피망포커",
+   "slug": "피망포커",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "피의 거짓",
+   "slug": "피의-거짓",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "픽셀 용병단",
+   "slug": "픽셀-용병단",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-5"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "하스스톤",
+   "slug": "하스스톤",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "할리갈리",
+   "slug": "할리갈리",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "보드게임(실물)"
+  },
+  {
+   "name": "햄스터톡",
+   "slug": "햄스터톡",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-indie-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "헌터키우기",
+   "slug": "헌터키우기",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "헤븐 디바이드 (Heave Ho)",
+   "slug": "헤븐-디바이드-heave-ho",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-pc-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "헤이데이",
+   "slug": "헤이데이",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general-3"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "헬라: 오브 마이스 앤 매직",
+   "slug": "헬라-오브-마이스-앤-매직",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-console-best-general-2"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "헬로키티 파티랜드",
+   "slug": "헬로키티-파티랜드",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-mode": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "호라이즌 제로 던",
+   "slug": "호라이즌-제로-던",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "pc-games-newcomers-ko"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "호지",
+   "slug": "호지",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/naver-ai-overview": 1
+   },
+   "questions": [
+    "gaming-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "화산파 키우기",
+   "slug": "화산파-키우기",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "google/gemini-3.5-flash-lite": 1
+   },
+   "questions": [
+    "gaming-mobile-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "후르츠 닌자 VR 2",
+   "slug": "후르츠-닌자-vr-2",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "serpapi/google-ai-overview": 1
+   },
+   "questions": [
+    "gaming-vr-best-general"
+   ],
+   "category": "게임"
+  },
+  {
+   "name": "휴먼: 폴 플랫",
+   "slug": "휴먼-폴-플랫",
+   "mentions": 1,
+   "n_questions": 1,
+   "models": {
+    "anthropic/claude-haiku-5.5": 1
+   },
+   "questions": [
+    "gaming-console-best-general"
+   ],
+   "category": "게임"
+  }
+ ]
+}

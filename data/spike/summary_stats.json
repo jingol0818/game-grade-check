@@ -1,0 +1,735 @@
+{
+ "measured_at": "2026-12-24",
+ "genrank_week_start": "2026-12-20",
+ "genrank_methodology": "7.2",
+ "genrank_api_calls": 4,
+ "questions": {
+  "total": 38,
+  "active": 32,
+  "retired": 6
+ },
+ "active_questions_all_week_2026_12_20": true,
+ "responses": {
+  "active": 192,
+  "all": 215,
+  "status_ok": 215
+ },
+ "entities": {
+  "total": 557,
+  "game": 497,
+  "esports_team": 24,
+  "boardgame_physical": 13,
+  "non_game": 23
+ },
+ "mentions": {
+  "total": 1455,
+  "game": 1281,
+  "esports_team": 112,
+  "boardgame": 13,
+  "non_game": 49
+ },
+ "grac": {
+  "total_records_server_tcount": 43093,
+  "records_dumped": 39057,
+  "dump_coverage_pct": 90.6,
+  "keyword_search_calls": 299,
+  "alias_search_calls": 111,
+  "alias_map_entries": 90,
+  "verdict_counts": {
+   "exact": 232,
+   "none": 237,
+   "similar": 28
+  },
+  "exact_pct": 46.7,
+  "similar_pct": 5.6,
+  "none_pct": 47.7,
+  "matched_pct": 52.3,
+  "alias_matched": 29,
+  "exact_records_total": 414,
+  "latest_record_givenrate": {
+   "15세이용가": 32,
+   "전체이용가": 67,
+   "청소년이용불가": 90,
+   "12세이용가": 42,
+   "등급취소": 1
+  },
+  "latest_record_descriptors": {
+   "사행성": 26,
+   "약물": 38,
+   "폭력성": 164,
+   "선정성": 32,
+   "언어": 50,
+   "범죄": 12,
+   "공포": 19
+  },
+  "top20_matched_pct": 85.0,
+  "top50_matched_pct": 76.0,
+  "top100_matched_pct": 65.0,
+  "cancel_or_refuse_entities": [
+   "퍼즐앤드래곤 (등급취소 2021-11-18)",
+   "Tetris (구 레코드 cancelstatus=True, 최신은 전체이용가)"
+  ]
+ },
+ "apple": {
+  "sample_size": 60,
+  "sample_pool_mobile_game_entities": 130,
+  "iTunes_calls": 64,
+  "verdict_counts": {
+   "exact": 52,
+   "similar": 8
+  },
+  "matched_pct": 100.0,
+  "contentAdvisoryRating": {
+   "12+": 30,
+   "9+": 7,
+   "17+": 11,
+   "4+": 12
+  },
+  "price": {
+   "무료": 56,
+   "유료": 4
+  },
+  "paid_list": [
+   [
+    "Stardew Valley",
+    "￦7,700"
+   ],
+   [
+    "발라트로",
+    "￦7,800"
+   ],
+   [
+    "모뉴먼트 밸리",
+    "￦6,600"
+   ],
+   [
+    "Mini Metro",
+    "￦6,600"
+   ]
+  ],
+  "grac_vs_apple_discrepancy": {
+   "discrepancy": 11,
+   "compared": 23,
+   "pct": 47.8
+  }
+ },
+ "combined": {
+  "sample_60_any_rating_matched": 60,
+  "sample_60_grac_only": 25
+ },
+ "per_question": [
+  {
+   "slug": "games-considered-must-play-classics-ko",
+   "text": "꼭 해봐야 할 명작 게임은?",
+   "entities": 38,
+   "grac_exact": 26,
+   "grac_similar": 3,
+   "grac_none": 9,
+   "grac_givenrate": {
+    "12세이용가": 5,
+    "청소년이용불가": 15,
+    "전체이용가": 4,
+    "15세이용가": 2
+   },
+   "descriptors": {
+    "폭력성": 23,
+    "사행성": 3,
+    "약물": 10,
+    "선정성": 5,
+    "언어": 9,
+    "범죄": 2,
+    "공포": 1
+   }
+  },
+  {
+   "slug": "gaming-pc-best-general",
+   "text": "PC방 인기 게임 순위 알려줘",
+   "entities": 14,
+   "grac_exact": 13,
+   "grac_similar": 0,
+   "grac_none": 1,
+   "grac_givenrate": {
+    "전체이용가": 3,
+    "15세이용가": 1,
+    "청소년이용불가": 5,
+    "12세이용가": 4
+   },
+   "descriptors": {
+    "폭력성": 12
+   }
+  },
+  {
+   "slug": "gaming-mobile-best-general-3",
+   "text": "출퇴근길에 가볍게 하기 좋은 모바일 게임 추천해 줘",
+   "entities": 24,
+   "grac_exact": 6,
+   "grac_similar": 2,
+   "grac_none": 16,
+   "grac_givenrate": {
+    "12세이용가": 3,
+    "전체이용가": 2,
+    "15세이용가": 1
+   },
+   "descriptors": {
+    "폭력성": 2,
+    "선정성": 2,
+    "언어": 1,
+    "사행성": 1,
+    "약물": 1
+   }
+  },
+  {
+   "slug": "gaming-pc-best-general-2",
+   "text": "친구랑 같이 하기 좋은 PC 게임 추천해 줘",
+   "entities": 30,
+   "grac_exact": 18,
+   "grac_similar": 1,
+   "grac_none": 11,
+   "grac_givenrate": {
+    "청소년이용불가": 7,
+    "15세이용가": 6,
+    "12세이용가": 4,
+    "전체이용가": 1
+   },
+   "descriptors": {
+    "폭력성": 15,
+    "선정성": 1,
+    "언어": 2,
+    "약물": 3,
+    "범죄": 1,
+    "사행성": 1,
+    "공포": 1
+   }
+  },
+  {
+   "slug": "console-games-newcomers-ko",
+   "text": "입문자에게 추천할 콘솔 게임은?",
+   "entities": 21,
+   "grac_exact": 14,
+   "grac_similar": 1,
+   "grac_none": 6,
+   "grac_givenrate": {
+    "12세이용가": 5,
+    "전체이용가": 5,
+    "15세이용가": 2,
+    "청소년이용불가": 2
+   },
+   "descriptors": {
+    "폭력성": 10,
+    "약물": 3,
+    "언어": 3,
+    "사행성": 1
+   }
+  },
+  {
+   "slug": "indie-games-ever-made-ko",
+   "text": "역대 최고의 인디 게임은?",
+   "entities": 24,
+   "grac_exact": 18,
+   "grac_similar": 2,
+   "grac_none": 4,
+   "grac_givenrate": {
+    "전체이용가": 7,
+    "12세이용가": 5,
+    "15세이용가": 3,
+    "청소년이용불가": 3
+   },
+   "descriptors": {
+    "폭력성": 12,
+    "사행성": 2,
+    "선정성": 1,
+    "언어": 1,
+    "약물": 3,
+    "공포": 1
+   }
+  },
+  {
+   "slug": "vr-games-available-ko",
+   "text": "가장 좋은 VR 게임은?",
+   "entities": 28,
+   "grac_exact": 9,
+   "grac_similar": 1,
+   "grac_none": 18,
+   "grac_givenrate": {
+    "청소년이용불가": 2,
+    "12세이용가": 2,
+    "전체이용가": 4,
+    "15세이용가": 1
+   },
+   "descriptors": {
+    "폭력성": 5,
+    "공포": 3,
+    "언어": 1,
+    "약물": 1
+   }
+  },
+  {
+   "slug": "gaming-esports-best-general",
+   "text": "팬이 가장 많은 국내 e스포츠 팀은 어디야?",
+   "entities": 0,
+   "grac_exact": 0,
+   "grac_similar": 0,
+   "grac_none": 0,
+   "grac_givenrate": {},
+   "descriptors": {}
+  },
+  {
+   "slug": "gaming-mobile-best-general",
+   "text": "무과금으로도 할 만한 모바일 게임 추천해 줘",
+   "entities": 29,
+   "grac_exact": 13,
+   "grac_similar": 0,
+   "grac_none": 16,
+   "grac_givenrate": {
+    "전체이용가": 2,
+    "15세이용가": 5,
+    "12세이용가": 4,
+    "등급취소": 1,
+    "청소년이용불가": 1
+   },
+   "descriptors": {
+    "폭력성": 7,
+    "선정성": 3,
+    "언어": 1,
+    "사행성": 2,
+    "약물": 1
+   }
+  },
+  {
+   "slug": "gaming-pc-best-general-5",
+   "text": "저사양 노트북에서도 돌아가는 게임 추천해 줘",
+   "entities": 35,
+   "grac_exact": 23,
+   "grac_similar": 3,
+   "grac_none": 9,
+   "grac_givenrate": {
+    "전체이용가": 3,
+    "15세이용가": 7,
+    "12세이용가": 10,
+    "청소년이용불가": 3
+   },
+   "descriptors": {
+    "폭력성": 18,
+    "공포": 1,
+    "사행성": 3,
+    "약물": 2,
+    "언어": 4,
+    "선정성": 1
+   }
+  },
+  {
+   "slug": "successful-esports-teams-ko",
+   "text": "가장 성공한 e스포츠 팀은 어디인가?",
+   "entities": 0,
+   "grac_exact": 0,
+   "grac_similar": 0,
+   "grac_none": 0,
+   "grac_givenrate": {},
+   "descriptors": {}
+  },
+  {
+   "slug": "console-games-all-time-ko",
+   "text": "역대 최고의 콘솔 게임은?",
+   "entities": 30,
+   "grac_exact": 20,
+   "grac_similar": 5,
+   "grac_none": 5,
+   "grac_givenrate": {
+    "청소년이용불가": 11,
+    "전체이용가": 6,
+    "12세이용가": 3
+   },
+   "descriptors": {
+    "폭력성": 15,
+    "선정성": 6,
+    "사행성": 2,
+    "언어": 9,
+    "약물": 9,
+    "범죄": 5
+   }
+  },
+  {
+   "slug": "indie-games-innovative-ko",
+   "text": "가장 혁신적인 인디 게임은?",
+   "entities": 26,
+   "grac_exact": 14,
+   "grac_similar": 1,
+   "grac_none": 11,
+   "grac_givenrate": {
+    "12세이용가": 4,
+    "전체이용가": 3,
+    "15세이용가": 4,
+    "청소년이용불가": 3
+   },
+   "descriptors": {
+    "폭력성": 8,
+    "사행성": 3,
+    "약물": 3,
+    "선정성": 2,
+    "언어": 3
+   }
+  },
+  {
+   "slug": "esports-organizations-dominant-ko",
+   "text": "가장 강한 e스포츠 게임단은?",
+   "entities": 0,
+   "grac_exact": 0,
+   "grac_similar": 0,
+   "grac_none": 0,
+   "grac_givenrate": {},
+   "descriptors": {}
+  },
+  {
+   "slug": "console-exclusives-must-play-titles-ko",
+   "text": "꼭 해봐야 할 콘솔 독점작은?",
+   "entities": 37,
+   "grac_exact": 26,
+   "grac_similar": 2,
+   "grac_none": 9,
+   "grac_givenrate": {
+    "12세이용가": 4,
+    "15세이용가": 2,
+    "전체이용가": 12,
+    "청소년이용불가": 8
+   },
+   "descriptors": {
+    "폭력성": 18,
+    "언어": 4,
+    "약물": 3,
+    "선정성": 3,
+    "사행성": 1,
+    "공포": 2
+   }
+  },
+  {
+   "slug": "mobile-games-play-ko",
+   "text": "가장 할 만한 모바일 게임은?",
+   "entities": 34,
+   "grac_exact": 17,
+   "grac_similar": 1,
+   "grac_none": 16,
+   "grac_givenrate": {
+    "15세이용가": 7,
+    "12세이용가": 9,
+    "청소년이용불가": 1
+   },
+   "descriptors": {
+    "선정성": 4,
+    "폭력성": 12,
+    "사행성": 4,
+    "언어": 2,
+    "약물": 2
+   }
+  },
+  {
+   "slug": "mobile-games-popular-worldwide-ko",
+   "text": "전 세계에서 가장 인기 있는 모바일 게임은?",
+   "entities": 21,
+   "grac_exact": 3,
+   "grac_similar": 1,
+   "grac_none": 17,
+   "grac_givenrate": {
+    "전체이용가": 1,
+    "등급취소": 1,
+    "청소년이용불가": 1
+   },
+   "descriptors": {
+    "사행성": 1
+   }
+  },
+  {
+   "slug": "pc-games-all-time-ko",
+   "text": "역대 최고의 PC 게임은?",
+   "entities": 20,
+   "grac_exact": 13,
+   "grac_similar": 5,
+   "grac_none": 2,
+   "grac_givenrate": {
+    "청소년이용불가": 8,
+    "전체이용가": 2,
+    "12세이용가": 3
+   },
+   "descriptors": {
+    "폭력성": 12,
+    "선정성": 4,
+    "사행성": 2,
+    "언어": 6,
+    "약물": 4,
+    "범죄": 3,
+    "공포": 1
+   }
+  },
+  {
+   "slug": "vr-games-beginners-ko",
+   "text": "초보자에게 가장 좋은 VR 게임은?",
+   "entities": 11,
+   "grac_exact": 5,
+   "grac_similar": 1,
+   "grac_none": 5,
+   "grac_givenrate": {
+    "15세이용가": 1,
+    "전체이용가": 4
+   },
+   "descriptors": {
+    "폭력성": 2
+   }
+  },
+  {
+   "slug": "gaming-mobile-best-general-5",
+   "text": "수집형 RPG 모바일 게임 추천해 줘",
+   "entities": 26,
+   "grac_exact": 7,
+   "grac_similar": 1,
+   "grac_none": 18,
+   "grac_givenrate": {
+    "15세이용가": 6,
+    "12세이용가": 1
+   },
+   "descriptors": {
+    "선정성": 6,
+    "폭력성": 4,
+    "언어": 1
+   }
+  },
+  {
+   "slug": "indie-games-casual-players-ko",
+   "text": "캐주얼 유저에게 가장 좋은 인디 게임은?",
+   "entities": 32,
+   "grac_exact": 13,
+   "grac_similar": 0,
+   "grac_none": 19,
+   "grac_givenrate": {
+    "전체이용가": 6,
+    "12세이용가": 3,
+    "15세이용가": 4
+   },
+   "descriptors": {
+    "폭력성": 5,
+    "사행성": 3,
+    "약물": 2,
+    "공포": 1
+   }
+  },
+  {
+   "slug": "gaming-mobile-best-general-2",
+   "text": "요즘 모바일 게임 매출 순위 알려줘",
+   "entities": 24,
+   "grac_exact": 9,
+   "grac_similar": 1,
+   "grac_none": 14,
+   "grac_givenrate": {
+    "전체이용가": 1,
+    "15세이용가": 3,
+    "청소년이용불가": 4,
+    "12세이용가": 1
+   },
+   "descriptors": {
+    "폭력성": 7,
+    "선정성": 3,
+    "사행성": 3,
+    "언어": 1
+   }
+  },
+  {
+   "slug": "gaming-pc-best-general-3",
+   "text": "PC MMORPG 중에 지금 할 만한 거 추천해 줘",
+   "entities": 16,
+   "grac_exact": 8,
+   "grac_similar": 2,
+   "grac_none": 6,
+   "grac_givenrate": {
+    "15세이용가": 1,
+    "전체이용가": 1,
+    "청소년이용불가": 5,
+    "12세이용가": 1
+   },
+   "descriptors": {
+    "폭력성": 8,
+    "선정성": 2,
+    "사행성": 5,
+    "약물": 1
+   }
+  },
+  {
+   "slug": "pc-games-newcomers-ko",
+   "text": "입문자에게 추천할 PC 게임은?",
+   "entities": 36,
+   "grac_exact": 30,
+   "grac_similar": 1,
+   "grac_none": 5,
+   "grac_givenrate": {
+    "전체이용가": 4,
+    "12세이용가": 12,
+    "청소년이용불가": 9,
+    "15세이용가": 5
+   },
+   "descriptors": {
+    "폭력성": 24,
+    "사행성": 5,
+    "약물": 7,
+    "선정성": 4,
+    "언어": 7,
+    "범죄": 1,
+    "공포": 1
+   }
+  },
+  {
+   "slug": "gaming-mobile-best-general-4",
+   "text": "모바일 MMORPG 추천해 줘",
+   "entities": 29,
+   "grac_exact": 13,
+   "grac_similar": 0,
+   "grac_none": 16,
+   "grac_givenrate": {
+    "청소년이용불가": 9,
+    "전체이용가": 2,
+    "12세이용가": 1,
+    "15세이용가": 1
+   },
+   "descriptors": {
+    "폭력성": 11,
+    "사행성": 9,
+    "언어": 2,
+    "선정성": 1
+   }
+  },
+  {
+   "slug": "gaming-pc-best-general-4",
+   "text": "스토리가 좋은 PC 게임 추천해 줘",
+   "entities": 26,
+   "grac_exact": 21,
+   "grac_similar": 1,
+   "grac_none": 4,
+   "grac_givenrate": {
+    "청소년이용불가": 18,
+    "15세이용가": 1,
+    "12세이용가": 1,
+    "전체이용가": 1
+   },
+   "descriptors": {
+    "폭력성": 19,
+    "언어": 16,
+    "약물": 13,
+    "선정성": 10,
+    "공포": 3,
+    "사행성": 4,
+    "범죄": 4
+   }
+  },
+  {
+   "slug": "gaming-console-best-general",
+   "text": "여럿이 모여서 하기 좋은 콘솔 파티 게임 추천해 줘",
+   "entities": 33,
+   "grac_exact": 17,
+   "grac_similar": 2,
+   "grac_none": 14,
+   "grac_givenrate": {
+    "15세이용가": 2,
+    "전체이용가": 12,
+    "12세이용가": 2,
+    "청소년이용불가": 1
+   },
+   "descriptors": {
+    "폭력성": 6,
+    "언어": 1,
+    "사행성": 1
+   }
+  },
+  {
+   "slug": "gaming-console-best-general-2",
+   "text": "올해 나온 콘솔 게임 중에 재밌는 거 추천해 줘",
+   "entities": 28,
+   "grac_exact": 16,
+   "grac_similar": 1,
+   "grac_none": 11,
+   "grac_givenrate": {
+    "청소년이용불가": 7,
+    "15세이용가": 2,
+    "전체이용가": 6,
+    "12세이용가": 1
+   },
+   "descriptors": {
+    "폭력성": 12,
+    "선정성": 2,
+    "언어": 6,
+    "약물": 3,
+    "범죄": 3,
+    "공포": 3,
+    "사행성": 1
+   }
+  },
+  {
+   "slug": "gaming-best-general",
+   "text": "요즘 재밌는 게임 추천해 줘",
+   "entities": 36,
+   "grac_exact": 23,
+   "grac_similar": 0,
+   "grac_none": 13,
+   "grac_givenrate": {
+    "청소년이용불가": 10,
+    "12세이용가": 5,
+    "전체이용가": 2,
+    "15세이용가": 6
+   },
+   "descriptors": {
+    "폭력성": 20,
+    "사행성": 2,
+    "약물": 5,
+    "공포": 2,
+    "언어": 5,
+    "범죄": 3,
+    "선정성": 5
+   }
+  },
+  {
+   "slug": "gaming-esports-best-general-2",
+   "text": "해외 e스포츠 명문 구단 어디야?",
+   "entities": 0,
+   "grac_exact": 0,
+   "grac_similar": 0,
+   "grac_none": 0,
+   "grac_givenrate": {},
+   "descriptors": {}
+  },
+  {
+   "slug": "gaming-indie-best-general",
+   "text": "한국 인디 게임 추천해 줘",
+   "entities": 39,
+   "grac_exact": 16,
+   "grac_similar": 0,
+   "grac_none": 23,
+   "grac_givenrate": {
+    "12세이용가": 9,
+    "15세이용가": 3,
+    "전체이용가": 2,
+    "청소년이용불가": 2
+   },
+   "descriptors": {
+    "폭력성": 12,
+    "언어": 3,
+    "사행성": 1,
+    "약물": 2,
+    "공포": 1,
+    "범죄": 1
+   }
+  },
+  {
+   "slug": "gaming-vr-best-general",
+   "text": "운동 되는 VR 게임 추천해 줘",
+   "entities": 16,
+   "grac_exact": 6,
+   "grac_similar": 0,
+   "grac_none": 10,
+   "grac_givenrate": {
+    "15세이용가": 1,
+    "청소년이용불가": 1,
+    "전체이용가": 3,
+    "12세이용가": 1
+   },
+   "descriptors": {
+    "폭력성": 2,
+    "언어": 1
+   }
+  }
+ ]
+}

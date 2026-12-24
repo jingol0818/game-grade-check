@@ -1,0 +1,10 @@
+.env
+.env.*
+__pycache__/
+*.pyc
+.vercel/
+.claude/
+data/rawg_review.txt
+design-drafts/
+PLAN.md
+make_release.py

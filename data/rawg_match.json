@@ -1,0 +1,2882 @@
+{
+ "Stardew Valley": {
+  "query": [
+   "Stardew Valley",
+   ""
+  ],
+  "slug": "stardew-valley",
+  "image": "https://media.rawg.io/media/games/713/713269608dc8f2f40f5a670a14b2de94.jpg"
+ },
+ "Beat Saber": {
+  "query": [
+   "Beat Saber",
+   ""
+  ],
+  "slug": "beat-saber",
+  "image": "https://media.rawg.io/media/screenshots/90f/90f61894908915eff8455e7b43d466a2.jpg"
+ },
+ "Baldur's Gate 3": {
+  "query": [
+   "Baldur's Gate 3",
+   ""
+  ],
+  "slug": "baldurs-gate-3",
+  "image": "https://media.rawg.io/media/games/699/69907ecf13f172e9e144069769c3be73.jpg"
+ },
+ "Genshin Impact": {
+  "query": [
+   "Genshin Impact",
+   ""
+  ],
+  "slug": "genshin-impact",
+  "image": "https://media.rawg.io/media/games/c38/c38bdb5da139005777176d33c463d70f.jpg"
+ },
+ "Vampire Survivors": {
+  "query": [
+   "Vampire Survivors",
+   ""
+  ],
+  "slug": "vampire-survivors",
+  "image": "https://media.rawg.io/media/games/501/501e7019925a3c692bf1c8062f07abe6.jpg"
+ },
+ "레드 데드 리뎀션 2": {
+  "query": [
+   "Red Dead Redemption 2",
+   ""
+  ],
+  "slug": "red-dead-redemption-2",
+  "image": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg"
+ },
+ "Hades": {
+  "query": [
+   "Hades",
+   ""
+  ],
+  "slug": "hades-2018",
+  "image": "https://media.rawg.io/media/games/1f4/1f47a270b8f241e4676b14d39ec620f7.jpg"
+ },
+ "Roblox": {
+  "query": [
+   "Roblox",
+   ""
+  ],
+  "slug": "roblox",
+  "image": "https://media.rawg.io/media/games/3af/3af386b6e26be6741b711ae6215ef42f.jpg"
+ },
+ "젤다의 전설: 브레스 오브 더 와일드": {
+  "query": [
+   "The Legend of Zelda: Breath of the Wild",
+   ""
+  ],
+  "slug": "the-legend-of-zelda-breath-of-the-wild",
+  "image": "https://media.rawg.io/media/games/cc1/cc196a5ad763955d6532cdba236f730c.jpg"
+ },
+ "Disco Elysium": {
+  "query": [
+   "Disco Elysium",
+   ""
+  ],
+  "slug": "disco-elysium",
+  "image": "https://media.rawg.io/media/games/840/8408ad3811289a6a5830cae60fb0b62a.jpg"
+ },
+ "Outer Wilds": {
+  "query": [
+   "Outer Wilds",
+   ""
+  ],
+  "slug": "outer-wilds",
+  "image": "https://media.rawg.io/media/games/9f4/9f418898f5415668ca47b5f4ab1ecfeb.jpg"
+ },
+ "The Witcher 3: Wild Hunt": {
+  "query": [
+   "The Witcher 3: Wild Hunt",
+   ""
+  ],
+  "slug": "the-witcher-3-wild-hunt",
+  "image": "https://media.rawg.io/media/games/618/618c2031a07bbff6b4f611f10b6bcdbc.jpg"
+ },
+ "마인크래프트": {
+  "query": [
+   "Minecraft",
+   ""
+  ],
+  "slug": "minecraft",
+  "image": "https://media.rawg.io/media/games/b4e/b4e4c73d5aa4ec66bbf75375c4847a2b.jpg"
+ },
+ "Honkai: Star Rail": {
+  "query": [
+   "Honkai: Star Rail",
+   ""
+  ],
+  "slug": "honkai-star-rail",
+  "image": "https://media.rawg.io/media/games/e2f/e2f795d9656be698e8c6ab6ffdff027b.jpg"
+ },
+ "Valorant": {
+  "query": [
+   "Valorant",
+   ""
+  ],
+  "slug": "valorant",
+  "image": "https://media.rawg.io/media/games/b11/b11127b9ee3c3701bd15b9af3286d20e.jpg"
+ },
+ "로열 매치": {
+  "query": [
+   "Royal Match",
+   ""
+  ],
+  "slug": "royal-match",
+  "image": "https://media.rawg.io/media/screenshots/542/542b0075065676fbfdd6d5083b3a6694_DzemskV.jpg"
+ },
+ "리그 오브 레전드": {
+  "query": [
+   "League of Legends",
+   ""
+  ],
+  "slug": "league-of-legends",
+  "image": "https://media.rawg.io/media/games/78b/78bc81e247fc7e77af700cbd632a9297.jpg"
+ },
+ "데이브 더 다이버": {
+  "query": [
+   "Dave the Diver",
+   ""
+  ],
+  "slug": "dave-the-diver",
+  "image": "https://media.rawg.io/media/games/1ee/1eec43616e3ff00a674124d746926b23.jpg"
+ },
+ "포털 2": {
+  "query": [
+   "Portal 2",
+   ""
+  ],
+  "slug": "portal-2",
+  "image": "https://media.rawg.io/media/games/2ba/2bac0e87cf45e5b508f227d281c9252a.jpg"
+ },
+ "발라트로": {
+  "query": [
+   "Balatro",
+   ""
+  ],
+  "slug": "balatro",
+  "image": "https://media.rawg.io/media/games/821/821a40bd0cc0ac7dfb3fe97a7878dc1f.jpg"
+ },
+ "브롤스타즈": {
+  "query": [
+   "Brawl Stars",
+   ""
+  ],
+  "slug": "brawl-stars",
+  "image": "https://media.rawg.io/media/screenshots/e94/e94aac28a7b797d4647d448cab957dc5.jpg"
+ },
+ "Mario Kart 8 Deluxe": {
+  "query": [
+   "Mario Kart 8 Deluxe",
+   ""
+  ],
+  "slug": "mario-kart-8-deluxe",
+  "image": "https://media.rawg.io/media/games/6f8/6f846e941c78cfbabe53cd67e55ced83.jpg"
+ },
+ "The Legend of Zelda: Ocarina of Time": {
+  "query": [
+   "The Legend of Zelda: Ocarina of Time",
+   ""
+  ],
+  "slug": "the-legend-of-zelda-ocarina-of-time",
+  "image": "https://media.rawg.io/media/games/3a0/3a0c8e9ed3a711c542218831b893a0fa.jpg"
+ },
+ "갓 오브 워 (2018)": {
+  "query": [
+   "God of War (2018)",
+   ""
+  ],
+  "slug": "god-of-war-2",
+  "image": "https://media.rawg.io/media/games/4be/4be6a6ad0364751a96229c56bf69be59.jpg"
+ },
+ "슬레이 더 스파이어": {
+  "query": [
+   "Slay the Spire",
+   ""
+  ],
+  "slug": "slay-the-spire",
+  "image": "https://media.rawg.io/media/games/f52/f5206d55f918edf8ee07803101106fa6.jpg"
+ },
+ "언더테일": {
+  "query": [
+   "Undertale",
+   ""
+  ],
+  "slug": "undertale",
+  "image": "https://media.rawg.io/media/games/ffe/ffed87105b14f5beff72ff44a7793fd5.jpg"
+ },
+ "엘든 링": {
+  "query": [
+   "Elden Ring",
+   ""
+  ],
+  "slug": "elden-ring",
+  "image": "https://media.rawg.io/media/games/b29/b294fdd866dcdb643e7bab370a552855.jpg"
+ },
+ "잇 테이크 투": {
+  "query": [
+   "It Takes Two",
+   ""
+  ],
+  "slug": "it-takes-two-2",
+  "image": "https://media.rawg.io/media/games/d47/d479582ed0a46496ad34f65c7099d7e5.jpg"
+ },
+ "하프라이프 2": {
+  "query": [
+   "Half-Life 2",
+   ""
+  ],
+  "slug": "half-life-2",
+  "image": "https://media.rawg.io/media/games/b8c/b8c243eaa0fbac8115e0cdccac3f91dc.jpg"
+ },
+ "Celeste": {
+  "query": [
+   "Celeste",
+   ""
+  ],
+  "slug": "celeste",
+  "image": "https://media.rawg.io/media/games/594/59487800889ebac294c7c2c070d02356.jpg"
+ },
+ "Hollow Knight": {
+  "query": [
+   "Hollow Knight",
+   ""
+  ],
+  "slug": "hollow-knight",
+  "image": "https://media.rawg.io/media/games/4cf/4cfc6b7f1850590a4634b08bfab308ab.jpg"
+ },
+ "명일방주": {
+  "query": [
+   "Arknights",
+   ""
+  ],
+  "slug": "arknights",
+  "image": "https://media.rawg.io/media/screenshots/61f/61f6b910bea4d8c5e6f44dfa8a34a755_Zu29igC.jpg"
+ },
+ "워크아웃 미니 골프": {
+  "query": [
+   "Walkabout Mini Golf VR",
+   ""
+  ],
+  "slug": "walkabout-mini-golf-vr",
+  "image": "https://media.rawg.io/media/screenshots/392/392e66df7cb16f1a18d426f3ba0719aa.jpg"
+ },
+ "Astro Bot": {
+  "query": [
+   "Astro Bot",
+   ""
+  ],
+  "slug": "astro-bot",
+  "image": "https://media.rawg.io/media/games/b19/b19cdd6be95ffffd63fdd2d1fbac057a.jpg"
+ },
+ "Half-Life: Alyx": {
+  "query": [
+   "Half-Life: Alyx",
+   ""
+  ],
+  "slug": "half-life-alyx",
+  "image": "https://media.rawg.io/media/games/855/8552c056d729f34c951c30f3cfef9da8.jpg"
+ },
+ "배틀그라운드": {
+  "query": [
+   "PlayerUnknown’s Battlegrounds",
+   ""
+  ],
+  "slug": "playerunknowns-battlegrounds",
+  "image": "https://media.rawg.io/media/games/1bd/1bd2657b81eb0c99338120ad444b24ff.jpg"
+ },
+ "전략적 팀 전투": {
+  "query": [
+   "Teamfight Tactics",
+   ""
+  ],
+  "slug": "teamfight-tactics",
+  "image": "https://media.rawg.io/media/games/f4f/f4fe38e8fc3948fe5c682554dee39248.jpg"
+ },
+ "젤다의 전설: 왕국의 눈물": {
+  "query": [
+   "The Legend of Zelda: Tears of the Kingdom",
+   ""
+  ],
+  "slug": "the-legend-of-zelda-breath-of-the-wild-sequel",
+  "image": "https://media.rawg.io/media/games/556/55684bfd048706f4266d331d70050b37.jpg"
+ },
+ "Animal Crossing: New Horizons": {
+  "query": [
+   "Animal Crossing: New Horizons",
+   ""
+  ],
+  "slug": "animal-crossing-2019",
+  "image": "https://media.rawg.io/media/games/42f/42fe1abd4d7c11ca92d93a0fb0f8662b.jpg"
+ },
+ "Grand Theft Auto V": {
+  "query": [
+   "Grand Theft Auto V",
+   ""
+  ],
+  "slug": "grand-theft-auto-v",
+  "image": "https://media.rawg.io/media/games/20a/20aa03a10cda45239fe22d035c0ebe64.jpg"
+ },
+ "Overcooked! All You Can Eat": {
+  "query": [
+   "Overcooked! All You Can Eat",
+   ""
+  ],
+  "slug": "overcooked-all-you-can-eat",
+  "image": "https://media.rawg.io/media/screenshots/2a6/2a61b0ed0bf014f9f6fbbc8294d08f39.jpg"
+ },
+ "Terraria": {
+  "query": [
+   "Terraria",
+   ""
+  ],
+  "slug": "terraria",
+  "image": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg"
+ },
+ "Wuthering Waves": {
+  "query": [
+   "Wuthering Waves",
+   ""
+  ],
+  "slug": "wuthering-waves",
+  "image": "https://media.rawg.io/media/screenshots/910/9105352cbef7c8156e334a200d5c9aa8.jpg"
+ },
+ "Zenless Zone Zero": {
+  "query": [
+   "Zenless Zone Zero",
+   ""
+  ],
+  "slug": "zenless-zone-zero",
+  "image": "https://media.rawg.io/media/games/ba1/ba1fa7743eaa3b592e4deb8c916eb36b.jpg"
+ },
+ "라스트 오브 어스": {
+  "query": [
+   "The Last of Us",
+   ""
+  ],
+  "slug": "the-last-of-us",
+  "image": "https://media.rawg.io/media/games/a5a/a5a7fb8d9cb8063a8b42ee002b410db6.jpg"
+ },
+ "로스트아크": {
+  "query": [
+   "Lost Ark",
+   ""
+  ],
+  "slug": "lost-ark",
+  "image": "https://media.rawg.io/media/games/d9e/d9e868382c48ec98c9b23b8fbe6a2045.jpg"
+ },
+ "리썰 컴퍼니": {
+  "query": [
+   "Lethal Company",
+   ""
+  ],
+  "slug": "lethal-company",
+  "image": "https://media.rawg.io/media/screenshots/2fa/2faa93b7882a018ac21a1f9cc5176579.jpg"
+ },
+ "오딘: 발할라 라이징": {
+  "query": [
+   "Odin: Valhalla Rising",
+   ""
+  ],
+  "slug": "odin-valhalla-rising",
+  "image": "https://media.rawg.io/media/screenshots/ba3/ba370d9cab680aa57ea6ec28416a8fd4.jpg"
+ },
+ "오버워치": {
+  "query": [
+   "Overwatch",
+   ""
+  ],
+  "slug": "overwatch",
+  "image": "https://media.rawg.io/media/games/4ea/4ea507ceebeabb43edbc09468f5aaac6.jpg"
+ },
+ "왕자영요": {
+  "query": [
+   "Honor of Kings",
+   ""
+  ],
+  "slug": "honor-of-kings",
+  "image": "https://media.rawg.io/media/screenshots/f9d/f9d6bbb80ffa345ac0151e7643e32024_20nf0bv.jpg"
+ },
+ "월드 오브 워크래프트": {
+  "query": [
+   "World of Warcraft",
+   ""
+  ],
+  "slug": "world-of-warcraft",
+  "image": "https://media.rawg.io/media/games/0d9/0d930ea604ee240c5af30c58f73ddf48.jpg"
+ },
+ "팰월드": {
+  "query": [
+   "Palworld",
+   ""
+  ],
+  "slug": "palworld",
+  "image": "https://media.rawg.io/media/games/4e9/4e9c951414c732923fa72d5b1da49402.jpg"
+ },
+ "Grand Theft Auto VI": {
+  "query": [
+   "Grand Theft Auto VI",
+   ""
+  ],
+  "slug": "grand-theft-aito-vi",
+  "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg"
+ },
+ "Job Simulator": {
+  "query": [
+   "Job Simulator",
+   ""
+  ],
+  "slug": "job-simulator",
+  "image": "https://media.rawg.io/media/screenshots/7d0/7d0b7fd7c71c591ca16c7502fec2dc1a.jpg"
+ },
+ "Marvel Snap": {
+  "query": [
+   "Marvel Snap",
+   ""
+  ],
+  "slug": "marvel-snap",
+  "image": "https://media.rawg.io/media/games/1f7/1f73ddf4231f9296d73358ddd5d54e29.jpg"
+ },
+ "Skul: The Hero Slayer": {
+  "query": [
+   "Skul: The Hero Slayer",
+   ""
+  ],
+  "slug": "skul-the-hero-slayer",
+  "image": "https://media.rawg.io/media/games/4f0/4f0a1619ca566080c9f3bb1e813bd6f6.jpg"
+ },
+ "레 밀즈 바디콤뱃": {
+  "query": [
+   "LES MILLS XR BODYCOMBAT",
+   ""
+  ],
+  "slug": "les-mills-xr-bodycombat",
+  "image": "https://media.rawg.io/media/screenshots/2b0/2b05baa861301fc4c564471d759a5aa7.jpg"
+ },
+ "바이오하자드 레퀴엠": {
+  "query": [
+   "Resident Evil 9: Requiem",
+   ""
+  ],
+  "slug": "resident-evil-9-requiem",
+  "image": "https://media.rawg.io/media/games/ed6/ed613937e113a4d43fa0db771e527a2f.jpg"
+ },
+ "배틀그라운드 모바일": {
+  "query": [
+   "PUBG Mobile",
+   ""
+  ],
+  "slug": "pubg-mobile",
+  "image": "https://media.rawg.io/media/screenshots/087/0879f4aab10a12ecde452f6326bac01e.jpg"
+ },
+ "신스라이더스": {
+  "query": [
+   "Synth Riders",
+   ""
+  ],
+  "slug": "synth-riders",
+  "image": "https://media.rawg.io/media/screenshots/1af/1af606e2a8f72509574e68bc6d64a3ef.jpg"
+ },
+ "언패킹": {
+  "query": [
+   "Unpacking",
+   ""
+  ],
+  "slug": "unpacking-2",
+  "image": "https://media.rawg.io/media/games/c11/c1118fbcfd846c631ecb7646f8efc780.jpg"
+ },
+ "포르자 호라이즌 6": {
+  "query": [
+   "Forza Horizon 6",
+   ""
+  ],
+  "slug": "forza-horizon-6",
+  "image": "https://media.rawg.io/media/games/d74/d744a3b0f6f0f0bc63f5ceb9b5e63230.jpeg"
+ },
+ "AFK 새로운 여정": {
+  "query": [
+   "AFK Journey",
+   ""
+  ],
+  "slug": "afk-journey",
+  "image": "https://media.rawg.io/media/screenshots/ea6/ea6e014347a665a1c32069e1a61f7ea2_mS4Nrd9.jpg"
+ },
+ "Albion Online": {
+  "query": [
+   "Albion Online",
+   ""
+  ],
+  "slug": "albion-online",
+  "image": "https://media.rawg.io/media/screenshots/c41/c41d38ea6b8428adb64824df2a1a0a26.jpg"
+ },
+ "Detroit: Become Human": {
+  "query": [
+   "Detroit: Become Human",
+   ""
+  ],
+  "slug": "detroit-become-human",
+  "image": "https://media.rawg.io/media/games/951/951572a3dd1e42544bd39a5d5b42d234.jpg"
+ },
+ "Free Fire": {
+  "query": [
+   "Garena Free Fire",
+   ""
+  ],
+  "slug": "garena-free-fire",
+  "image": "https://media.rawg.io/media/screenshots/a2f/a2fc4a4a2c67b74b29bc6f4959c24f93.jpg"
+ },
+ "Helldivers 2": {
+  "query": [
+   "Helldivers 2",
+   ""
+  ],
+  "slug": "helldivers-2",
+  "image": "https://media.rawg.io/media/screenshots/755/7552f856f88b0de1dee040121039b079.jpg"
+ },
+ "Mina the Hollower": {
+  "query": [
+   "Mina the Hollower",
+   ""
+  ],
+  "slug": "mina-the-hollower",
+  "image": "https://media.rawg.io/media/games/9e5/9e5914a9b6537391752af07412cd8ce3.jpg"
+ },
+ "Monopoly Go": {
+  "query": [
+   "Monopoly GO!",
+   ""
+  ],
+  "slug": "monopoly-go",
+  "image": "https://media.rawg.io/media/screenshots/790/790164859f73891e56de3162f63f3216.jpg"
+ },
+ "Overcooked! 2": {
+  "query": [
+   "Overcooked! 2",
+   ""
+  ],
+  "slug": "overcooked-2",
+  "image": "https://media.rawg.io/media/games/d11/d11470677a829e34562e95a4002c2c7f.jpg"
+ },
+ "Path of Exile 2": {
+  "query": [
+   "Path of Exile 2",
+   ""
+  ],
+  "slug": "path-of-exile-2",
+  "image": "https://media.rawg.io/media/games/401/4010e56adceb7db58ba42d1189796d5e.jpg"
+ },
+ "Phantom Blade Zero": {
+  "query": [
+   "Phantom Blade Zero",
+   ""
+  ],
+  "slug": "phantom-blade-zero",
+  "image": "https://media.rawg.io/media/games/25f/25f536a977488f12ef8a6d013e50fda1.jpg"
+ },
+ "Pokopia": {
+  "query": [
+   "Pokémon Pokopia",
+   ""
+  ],
+  "slug": "pokemon-pokopia",
+  "image": "https://media.rawg.io/media/games/67a/67a161425e620772ba69c3caa8f48a95.jpg"
+ },
+ "Super Mario Party Jamboree": {
+  "query": [
+   "Super Mario Party Jamboree",
+   ""
+  ],
+  "slug": "super-mario-party-jamboree",
+  "image": "https://media.rawg.io/media/games/66f/66fcdc18586ac8c0aa17b2c83fee558d.jpg"
+ },
+ "The Thrill of the Fight": {
+  "query": [
+   "The Thrill of the Fight - VR Boxing",
+   ""
+  ],
+  "slug": "the-thrill-of-the-fight-vr-boxing",
+  "image": "https://media.rawg.io/media/screenshots/2ed/2edd1d80844a66fab014630a47ea6af9.jpg"
+ },
+ "검은사막": {
+  "query": [
+   "Black Desert Online",
+   ""
+  ],
+  "slug": "black-desert-online",
+  "image": "https://media.rawg.io/media/games/651/651ae84f2d5e36206aad90976a453329.jpg"
+ },
+ "메이플스토리": {
+  "query": [
+   "MapleStory",
+   ""
+  ],
+  "slug": "maplestory",
+  "image": "https://media.rawg.io/media/games/ec5/ec52542078d1d019befc0514d588f5d6.jpg"
+ },
+ "브레이드": {
+  "query": [
+   "Braid",
+   ""
+  ],
+  "slug": "braid",
+  "image": "https://media.rawg.io/media/games/a5a/a5abaa1b5cc1567b026fa3aa9fbd828e.jpg"
+ },
+ "슈퍼 마리오 64": {
+  "query": [
+   "Super Mario 64",
+   ""
+  ],
+  "slug": "super-mario-64-1996",
+  "image": "https://media.rawg.io/media/games/1d5/1d565b99cad46c44b534d9803e27bd49.jpg"
+ },
+ "슈퍼핫 VR": {
+  "query": [
+   "SUPERHOT VR",
+   ""
+  ],
+  "slug": "superhot-vr",
+  "image": "https://media.rawg.io/media/screenshots/65e/65e41ec8f819b718adb4286b16df45e5.jpg"
+ },
+ "스타크래프트": {
+  "query": [
+   "StarCraft",
+   ""
+  ],
+  "slug": "starcraft",
+  "image": "https://media.rawg.io/media/games/68a/68a77a21ec04083f3e6af62cdbed9c0a.jpg"
+ },
+ "실버 팰리스": {
+  "query": [
+   "Silver Palace",
+   ""
+  ],
+  "slug": "silver-palace",
+  "image": "https://media.rawg.io/media/screenshots/cb9/cb938fc54e33906440099eb8183a68e7.jpg"
+ },
+ "아스가르드의 분노 2": {
+  "query": [
+   "Asgard's Wrath 2",
+   ""
+  ],
+  "slug": "asgards-wrath-2",
+  "image": "https://media.rawg.io/media/screenshots/f62/f6279168547052c2907feb49559966eb.jpg"
+ },
+ "어 쇼트 하이크": {
+  "query": [
+   "A Short Hike",
+   ""
+  ],
+  "slug": "a-short-hike",
+  "image": "https://media.rawg.io/media/games/c38/c38deeb8f331a78c89e64ad71a1db361.jpg"
+ },
+ "클래시 로얄": {
+  "query": [
+   "Clash Royale",
+   ""
+  ],
+  "slug": "clash-royale",
+  "image": "https://media.rawg.io/media/games/a11/a11912ae667ce96c98619f018ead97ae.jpg"
+ },
+ "파이널 판타지 14": {
+  "query": [
+   "Final Fantasy XIV",
+   ""
+  ],
+  "slug": "final-fantasy-14",
+  "image": "https://media.rawg.io/media/screenshots/8f7/8f73b974f60a58362532440e9183188c.jpg"
+ },
+ "피스톨 휩": {
+  "query": [
+   "Pistol Whip",
+   ""
+  ],
+  "slug": "pistol-whip",
+  "image": "https://media.rawg.io/media/screenshots/619/6196b2342cec75dcd0dad9f835485a14.jpg"
+ },
+ "Astro’s Playroom": {
+  "query": [
+   "ASTRO's PLAYROOM",
+   ""
+  ],
+  "slug": "astros-playroom",
+  "image": "https://media.rawg.io/media/games/bfe/bfe7780b7d4342540be2e5273d49e54c.jpg"
+ },
+ "Batman: Arkham Shadow": {
+  "query": [
+   "Batman: Arkham Shadow",
+   ""
+  ],
+  "slug": "batman-arkham-shadow",
+  "image": "https://media.rawg.io/media/games/858/858538ebd3835f931a5a43e6ea5fb653.jpg"
+ },
+ "Big Walk": {
+  "query": [
+   "Big Walk",
+   ""
+  ],
+  "slug": "big-walk",
+  "image": "https://media.rawg.io/media/games/570/5709d6cddc9024ea3424d79e6d76e366.jpg"
+ },
+ "Black Desert Mobile": {
+  "query": [
+   "Black Desert Mobile",
+   ""
+  ],
+  "slug": "black-desert-mobile",
+  "image": "https://media.rawg.io/media/screenshots/7d6/7d6efc84bfaf3502592e3f0511d49530.jpg"
+ },
+ "Call of Duty: Mobile": {
+  "query": [
+   "Call of Duty: Mobile",
+   ""
+  ],
+  "slug": "call-of-duty-mobile",
+  "image": "https://media.rawg.io/media/games/08f/08f242250bb76520879f116aa7cf33cf.jpg"
+ },
+ "Into the Breach": {
+  "query": [
+   "Into the Breach",
+   ""
+  ],
+  "slug": "into-the-breach",
+  "image": "https://media.rawg.io/media/games/800/800d07ca648a9778a8230f40088e0866.jpg"
+ },
+ "Mario Kart World": {
+  "query": [
+   "Mario Kart World",
+   ""
+  ],
+  "slug": "mario-kart-world",
+  "image": "https://media.rawg.io/media/games/1b8/1b8e007c36040ae1f5762a62ba2faeab.jpg"
+ },
+ "Nintendo Switch Sports": {
+  "query": [
+   "Nintendo Switch Sports",
+   ""
+  ],
+  "slug": "nintendo-switch-sports",
+  "image": "https://media.rawg.io/media/games/ea1/ea1a98c673cdd4c290aa29bc2e2fbd9b.jpg"
+ },
+ "Skyrim": {
+  "query": [
+   "The Elder Scrolls V: Skyrim",
+   "2011"
+  ],
+  "slug": "the-elder-scrolls-v-skyrim",
+  "image": "https://media.rawg.io/media/games/7cf/7cfc9220b401b7a300e409e539c9afd5.jpg"
+ },
+ "Super Mario Bros.": {
+  "query": [
+   "Super Mario Bros.",
+   ""
+  ],
+  "slug": "super-mario-bros",
+  "image": "https://media.rawg.io/media/games/154/154fea9689109f26c49c6a2db6263ef9.jpg"
+ },
+ "Super Mario Odyssey": {
+  "query": [
+   "Super Mario Odyssey",
+   ""
+  ],
+  "slug": "super-mario-odyssey",
+  "image": "https://media.rawg.io/media/games/267/267bd0dbc496f52692487d07d014c061.jpg"
+ },
+ "가디언 테일즈": {
+  "query": [
+   "Guardian Tales",
+   ""
+  ],
+  "slug": "guardian-tales",
+  "image": "https://media.rawg.io/media/screenshots/3fa/3fabef986557b5a1bc94861852e7065e_k1ICJLW.jpg"
+ },
+ "가십하버: 합성 & 스토리 게임": {
+  "query": [
+   "Gossip Harbor: Merge Game",
+   ""
+  ],
+  "slug": "gossip-harbor-merge-game",
+  "image": "https://media.rawg.io/media/screenshots/20b/20b9116660756843d6cfa8e609ade7f7_3bT0X6d.jpg"
+ },
+ "고스트 오브 쓰시마": {
+  "query": [
+   "Ghost of Tsushima",
+   ""
+  ],
+  "slug": "ghost-of-tsushima",
+  "image": "https://media.rawg.io/media/games/f24/f2493ea338fe7bd3c7d73750a85a0959.jpeg"
+ },
+ "더 라스트 오브 어스 파트 1": {
+  "query": [
+   "The Last of Us Part I",
+   ""
+  ],
+  "slug": "the-last-of-us-part-i",
+  "image": "https://media.rawg.io/media/games/71d/71df9e759b2246f9769126c98ac997fc.jpg"
+ },
+ "데몬즈 소울 리메이크": {
+  "query": [
+   "Demon's Souls (2020)",
+   ""
+  ],
+  "slug": "demons-souls-remake",
+  "image": "https://media.rawg.io/media/games/cc4/cc4a56d9e4c2a230293e335000469453.jpg"
+ },
+ "동키콩 바난자": {
+  "query": [
+   "Donkey Kong Bananza",
+   ""
+  ],
+  "slug": "donkey-kong-bananza",
+  "image": "https://media.rawg.io/media/games/db4/db4348b029d2cdaf826d7536bd75b71c.jpg"
+ },
+ "마블 울버린": {
+  "query": [
+   "Marvel's Wolverine",
+   ""
+  ],
+  "slug": "wolverine-2022",
+  "image": "https://media.rawg.io/media/games/28d/28d61be51ec0411e24c28f71122dcaaf.jpeg"
+ },
+ "모스": {
+  "query": [
+   "Moss",
+   "2018"
+  ],
+  "slug": "moss",
+  "image": "https://media.rawg.io/media/games/c02/c0220e3e2ee083531ae461f4a7003c5a.jpg"
+ },
+ "붉은사막 (게임)": {
+  "query": [
+   "Crimson Desert",
+   ""
+  ],
+  "slug": "crimson-desert",
+  "image": "https://media.rawg.io/media/games/dac/dacfcdeaef957a36416f4e6d5ec76229.jpg"
+ },
+ "블루 아카이브": {
+  "query": [
+   "Blue Archive",
+   ""
+  ],
+  "slug": "blue-archive",
+  "image": "https://media.rawg.io/media/screenshots/7ea/7ea528219d53d8987eac8d45292fb907_5OluUrF.jpg"
+ },
+ "사이버펑크 2077": {
+  "query": [
+   "Cyberpunk 2077",
+   ""
+  ],
+  "slug": "cyberpunk-2077",
+  "image": "https://media.rawg.io/media/games/26d/26d4437715bee60138dab4a7c8c59c92.jpg"
+ },
+ "삭보이: 어 빅 어드벤처": {
+  "query": [
+   "Sackboy: A Big Adventure",
+   ""
+  ],
+  "slug": "sackboy-a-big-adventure-2",
+  "image": "https://media.rawg.io/media/games/2ec/2ec8d2b5d990b9407e20dc81d271300d.jpg"
+ },
+ "산나비": {
+  "query": [
+   "SANABI",
+   ""
+  ],
+  "slug": "sanabi",
+  "image": "https://media.rawg.io/media/games/8fd/8fddf3eec9b26d7d40965d57da53cce0.jpg"
+ },
+ "서든어택": {
+  "query": [
+   "Sudden Attack",
+   ""
+  ],
+  "slug": "sudden-attack",
+  "image": "https://media.rawg.io/media/screenshots/7a0/7a0290912cb4cc791682a22cae0a5fde.jpg"
+ },
+ "슈퍼 마리오 브라더스 원더": {
+  "query": [
+   "Super Mario Bros. Wonder",
+   ""
+  ],
+  "slug": "super-mario-bros-wonder",
+  "image": "https://media.rawg.io/media/games/1fd/1fd3f030bee73452d46a0678084a7ed9.jpg"
+ },
+ "슈퍼 스매시브라더스 얼티밋": {
+  "query": [
+   "Super Smash Bros. Ultimate",
+   ""
+  ],
+  "slug": "super-smash-bros-ultimate",
+  "image": "https://media.rawg.io/media/games/9f3/9f3c513b301d8d7250a64dd7e73c62df.jpg"
+ },
+ "스플릿 픽션": {
+  "query": [
+   "Split Fiction",
+   ""
+  ],
+  "slug": "split-fiction",
+  "image": "https://media.rawg.io/media/games/02a/02ac22b3b90717dabaa535640c38534c.jpg"
+ },
+ "승리의 여신: 니케": {
+  "query": [
+   "GODDESS OF VICTORY: NIKKE",
+   ""
+  ],
+  "slug": "goddess-of-victory-nikke",
+  "image": "https://media.rawg.io/media/screenshots/95d/95d15374273a002840c7313144bb939f_ZA7Cc5Q.jpg"
+ },
+ "어몽어스": {
+  "query": [
+   "Among Us",
+   ""
+  ],
+  "slug": "among-us",
+  "image": "https://media.rawg.io/media/games/e74/e74458058b35e01c1ae3feeb39a3f724.jpg"
+ },
+ "페이퍼 플리즈": {
+  "query": [
+   "Papers, Please",
+   ""
+  ],
+  "slug": "papers-please",
+  "image": "https://media.rawg.io/media/games/6d3/6d33014a4ed48a19c30a77ead5a0f62e.jpg"
+ },
+ "포르자 호라이즌 5": {
+  "query": [
+   "Forza Horizon 5",
+   ""
+  ],
+  "slug": "forza-horizon-5",
+  "image": "https://media.rawg.io/media/games/082/082365507ff04d456c700157072d35db.jpg"
+ },
+ "007 퍼스트 라이트": {
+  "query": [
+   "007 First Light",
+   ""
+  ],
+  "slug": "007-first-light",
+  "image": "https://media.rawg.io/media/games/86f/86f2dc1b9671f25a13ff92e069b51786.jpg"
+ },
+ "2048": {
+  "query": [
+   "2048",
+   ""
+  ],
+  "slug": "game-2048",
+  "image": "https://media.rawg.io/media/screenshots/31c/31c4fbb5cb1ea22566ed3f5269c4ee29.jpg"
+ },
+ "BoxVR": {
+  "query": [
+   "BoxVR",
+   ""
+  ],
+  "slug": "boxvr",
+  "image": "https://media.rawg.io/media/screenshots/f3e/f3eb5896b05b84d1307c7f3265d6a091.jpg"
+ },
+ "CONTROL Resonant": {
+  "query": [
+   "CONTROL Resonant",
+   ""
+  ],
+  "slug": "control-resonant",
+  "image": "https://media.rawg.io/media/games/bfc/bfc7b45c6e9d3e21bb1c613c16c088f2.jpeg"
+ },
+ "Candy Crush Saga": {
+  "query": [
+   "Candy Crush Saga",
+   ""
+  ],
+  "slug": "candy-crush-saga",
+  "image": "https://media.rawg.io/media/screenshots/51d/51dd944987e4efb74b4bfd9cf0999d40.jpg"
+ },
+ "Data Wing": {
+  "query": [
+   "Data Wing",
+   ""
+  ],
+  "slug": "data-wing",
+  "image": "https://media.rawg.io/media/screenshots/483/4831b35d8999875d191d7234e86bbea8.jpg"
+ },
+ "Deep Rock Galactic (게임)": {
+  "query": [
+   "Deep Rock Galactic",
+   ""
+  ],
+  "slug": "deep-rock-galactic",
+  "image": "https://media.rawg.io/media/games/c92/c9207a31f0eeb9904a840fc26eae6afb.jpg"
+ },
+ "Denshattack!": {
+  "query": [
+   "Denshattack!",
+   ""
+  ],
+  "slug": "denshattack",
+  "image": "https://media.rawg.io/media/games/4c8/4c87922955d0494dda7ce812a8ee4c6d.jpg"
+ },
+ "Final Fantasy VII": {
+  "query": [
+   "Final Fantasy VII",
+   "1997"
+  ],
+  "slug": "final-fantasy-vii",
+  "image": "https://media.rawg.io/media/games/6c0/6c00ee85d1344f58c469e8e47fd8ae7c.jpg"
+ },
+ "Firewatch": {
+  "query": [
+   "Firewatch",
+   ""
+  ],
+  "slug": "firewatch",
+  "image": "https://media.rawg.io/media/games/0be/0bea0a08a4d954337305391b778a7f37.jpg"
+ },
+ "GTA6": {
+  "query": [
+   "Grand Theft Auto VI",
+   ""
+  ],
+  "slug": "grand-theft-aito-vi",
+  "image": "https://media.rawg.io/media/games/734/7342a1cd82c8997ec620084ae4c2e7e4.jpg"
+ },
+ "Ghost of Yōtei": {
+  "query": [
+   "Ghost of Yotei",
+   ""
+  ],
+  "slug": "ghost-of-yotei",
+  "image": "https://media.rawg.io/media/games/30b/30b195c2321d763f807366967ffad793.jpg"
+ },
+ "Gran Turismo 7": {
+  "query": [
+   "Gran Turismo 7",
+   ""
+  ],
+  "slug": "gran-turismo-7",
+  "image": "https://media.rawg.io/media/games/3f6/3f6a04b856f23310d3c2f5be8c5963f7.jpg"
+ },
+ "Hotline Miami": {
+  "query": [
+   "Hotline Miami",
+   ""
+  ],
+  "slug": "hotline-miami",
+  "image": "https://media.rawg.io/media/games/9fa/9fa63622543e5d4f6d99aa9d73b043de.jpg"
+ },
+ "Into the Radius 2": {
+  "query": [
+   "Into the Radius 2",
+   ""
+  ],
+  "slug": "into-the-radius-2",
+  "image": "https://media.rawg.io/media/screenshots/dd5/dd5f433245f064ff3aae5f38ef1989ac.jpg"
+ },
+ "Kingdom Come: Deliverance II": {
+  "query": [
+   "Kingdom Come: Deliverance II",
+   ""
+  ],
+  "slug": "kingdom-come-deliverance-ii",
+  "image": "https://media.rawg.io/media/games/d84/d842fec4ae7bbd782d330f678c980f7f.jpg"
+ },
+ "Lego Party": {
+  "query": [
+   "Lego Party",
+   ""
+  ],
+  "slug": "legor-party",
+  "image": "https://media.rawg.io/media/screenshots/2d5/2d565c6198271057d608ef434850765d.jpg"
+ },
+ "MapleStory M": {
+  "query": [
+   "MapleStory M",
+   ""
+  ],
+  "slug": "maplestory-m",
+  "image": "https://media.rawg.io/media/screenshots/482/4827ff8a841fe8a2401dddcea3b4ae6c.jpg"
+ },
+ "Marvel's Spider-Man 2": {
+  "query": [
+   "Marvel's Spider-Man 2",
+   ""
+  ],
+  "slug": "marvels-spider-man-2",
+  "image": "https://media.rawg.io/media/games/7ae/7ae5a14cdb4ab222a134c15f4629e430.jpg"
+ },
+ "Mewgenics": {
+  "query": [
+   "Mewgenics",
+   ""
+  ],
+  "slug": "mewgenics",
+  "image": "https://media.rawg.io/media/games/43a/43a9694f5ffe22302bbf1cc93bca4ea1.jpg"
+ },
+ "Monster Hunter Wilds": {
+  "query": [
+   "Monster Hunter Wilds",
+   ""
+  ],
+  "slug": "monster-hunter-wilds",
+  "image": "https://media.rawg.io/media/games/91b/91b4edd8fecf88b2b5ca0752321382ee.jpg"
+ },
+ "Monument Valley 3": {
+  "query": [
+   "Monument Valley 3",
+   ""
+  ],
+  "slug": "monument-valley-3",
+  "image": "https://media.rawg.io/media/games/2cb/2cb70f855efdec3476bf927b61cdd502.jpg"
+ },
+ "Nioh 3": {
+  "query": [
+   "Nioh 3",
+   ""
+  ],
+  "slug": "nioh-3",
+  "image": "https://media.rawg.io/media/games/18f/18f1e09f98c9a0e822b616d68d73c956.jpg"
+ },
+ "PEAK (협동 등반 게임)": {
+  "query": [
+   "PEAK",
+   "2025"
+  ],
+  "slug": "peak-3",
+  "image": "https://media.rawg.io/media/screenshots/c09/c09bf51c988817be0a979586be7fc86c.jpg"
+ },
+ "Party Animals": {
+  "query": [
+   "Party Animals",
+   ""
+  ],
+  "slug": "party-animals-2",
+  "image": "https://media.rawg.io/media/games/b66/b6601abafd9fa58ff7453808ca3581c2.jpg"
+ },
+ "Persona 5 Royal": {
+  "query": [
+   "Persona 5 Royal",
+   ""
+  ],
+  "slug": "persona-5-royal",
+  "image": "https://media.rawg.io/media/games/a9c/a9c789951de65da545d51f664b4f2ce0.jpg"
+ },
+ "Phasmophobia": {
+  "query": [
+   "Phasmophobia",
+   ""
+  ],
+  "slug": "phasmophobia",
+  "image": "https://media.rawg.io/media/screenshots/370/370895ff725d74e26b8d30389222b397.jpg"
+ },
+ "PlateUp!": {
+  "query": [
+   "PlateUp!",
+   ""
+  ],
+  "slug": "plateup",
+  "image": "https://media.rawg.io/media/screenshots/4f7/4f7d3cbeeb01374e9fa5ebb7fbce293f.jpg"
+ },
+ "Shape of Dreams": {
+  "query": [
+   "Shape of Dreams",
+   ""
+  ],
+  "slug": "shape-of-dreams-2",
+  "image": "https://media.rawg.io/media/screenshots/dbf/dbfe464916507eaefd40ebf79695036f.jpg"
+ },
+ "Stray": {
+  "query": [
+   "Stray",
+   ""
+  ],
+  "slug": "stray-2",
+  "image": "https://media.rawg.io/media/games/cd3/cd3c9c7d3e95cb1608fd6250f1b90b7a.jpg"
+ },
+ "Two Dots": {
+  "query": [
+   "Two Dots",
+   ""
+  ],
+  "slug": "two-dots",
+  "image": "https://media.rawg.io/media/screenshots/a3d/a3df728e66d65dfc3883d224f1359ad7.jpg"
+ },
+ "Warframe": {
+  "query": [
+   "Warframe",
+   ""
+  ],
+  "slug": "warframe",
+  "image": "https://media.rawg.io/media/games/f87/f87457e8347484033cb34cde6101d08d.jpg"
+ },
+ "데드 셀": {
+  "query": [
+   "Dead Cells",
+   ""
+  ],
+  "slug": "dead-cells",
+  "image": "https://media.rawg.io/media/games/f90/f90ee1a4239247a822771c40488e68c5.jpg"
+ },
+ "드렛지": {
+  "query": [
+   "DREDGE",
+   ""
+  ],
+  "slug": "dredge",
+  "image": "https://media.rawg.io/media/games/c2c/c2c9f1c026b6c1be5bc2160baf7224ea.jpg"
+ },
+ "디아블로 이모르탈(Diablo Immortal)": {
+  "query": [
+   "Diablo Immortal",
+   ""
+  ],
+  "slug": "diablo-immortal",
+  "image": "https://media.rawg.io/media/games/7fd/7fd73ef44936f8eec7732cfc299dff09.jpg"
+ },
+ "라이브러리 오브 루이나": {
+  "query": [
+   "Library of Ruina",
+   ""
+  ],
+  "slug": "library-of-ruina",
+  "image": "https://media.rawg.io/media/screenshots/dfe/dfea75b69eda147e6e366393a765126f.jpg"
+ },
+ "라이즈 오브 툼레이더": {
+  "query": [
+   "Rise of the Tomb Raider",
+   ""
+  ],
+  "slug": "rise-of-the-tomb-raider",
+  "image": "https://media.rawg.io/media/games/b45/b45575f34285f2c4479c9a5f719d972e.jpg"
+ },
+ "리그 오브 레전드: 와일드 리프트": {
+  "query": [
+   "League of Legends: Wild Rift",
+   ""
+  ],
+  "slug": "league-of-legends-wild-rift",
+  "image": "https://media.rawg.io/media/games/3c7/3c773379b9a4161528bf12a2c9346e93.jpg"
+ },
+ "마녀의샘R": {
+  "query": [
+   "WitchSpring R",
+   ""
+  ],
+  "slug": "witchspring-r",
+  "image": "https://media.rawg.io/media/screenshots/81e/81ec335e3171d726e8d7a560965669c3.jpg"
+ },
+ "마블 스파이더맨 (게임)": {
+  "query": [
+   "Marvel's Spider-Man",
+   "2018"
+  ],
+  "slug": "marvels-spider-man",
+  "image": "https://media.rawg.io/media/games/9aa/9aa42d16d425fa6f179fc9dc2f763647.jpg"
+ },
+ "무빙 아웃": {
+  "query": [
+   "Moving Out",
+   ""
+  ],
+  "slug": "moving-out-2",
+  "image": "https://media.rawg.io/media/games/726/7263e11b6bfb15abe35dcfa3b26147f5.jpg"
+ },
+ "바이오하자드 RE:4": {
+  "query": [
+   "Resident Evil 4",
+   "2023"
+  ],
+  "slug": "resident-evil-4-2023",
+  "image": "https://media.rawg.io/media/games/51a/51a404b9918a0b19fc704a3ca248c69f.jpg"
+ },
+ "블레이드 앤 소서리": {
+  "query": [
+   "Blade & Sorcery",
+   ""
+  ],
+  "slug": "blade-and-sorcery",
+  "image": "https://media.rawg.io/media/games/a05/a0563d1dbdb418169244372e858df01f.jpg"
+ },
+ "슈퍼 마리오 갤럭시 1": {
+  "query": [
+   "Super Mario Galaxy",
+   ""
+  ],
+  "slug": "super-mario-galaxy",
+  "image": "https://media.rawg.io/media/games/936/936f0ffac0b3c9f5c8d185f610ed2631.jpg"
+ },
+ "쓰론 앤 리버티": {
+  "query": [
+   "Throne and Liberty",
+   ""
+  ],
+  "slug": "throne-and-liberty",
+  "image": "https://media.rawg.io/media/screenshots/f5a/f5a47c651a93a57b6b0341b2af53e966.jpg"
+ },
+ "씨 오브 스타즈": {
+  "query": [
+   "Sea of Stars",
+   ""
+  ],
+  "slug": "sea-of-stars-2",
+  "image": "https://media.rawg.io/media/games/1de/1de8ff69ed31d7a47d4f7770f23f20b8.jpg"
+ },
+ "에픽세븐": {
+  "query": [
+   "Epic Seven",
+   ""
+  ],
+  "slug": "epic-seven",
+  "image": "https://media.rawg.io/media/screenshots/a01/a01abf974a8ec39a8bfda9d4c510159b.jpeg"
+ },
+ "엘소드": {
+  "query": [
+   "Elsword",
+   ""
+  ],
+  "slug": "elsword",
+  "image": "https://media.rawg.io/media/screenshots/069/069a8d658b2c06bd29c2a571a1b269d7.jpg"
+ },
+ "연운": {
+  "query": [
+   "Where Winds Meet",
+   ""
+  ],
+  "slug": "where-winds-meet",
+  "image": "https://media.rawg.io/media/screenshots/8a7/8a797083d6dd0f810a42bb2fa379a23a.jpg"
+ },
+ "일레븐 테이블 테니스": {
+  "query": [
+   "Eleven: Table Tennis VR",
+   ""
+  ],
+  "slug": "eleven-table-tennis-vr",
+  "image": "https://media.rawg.io/media/screenshots/133/1336daa65c508b952a1765dc464e6234.jpg"
+ },
+ "쿠키런: 킹덤": {
+  "query": [
+   "Cookie Run: Kingdom",
+   ""
+  ],
+  "slug": "cookie-run-kingdom",
+  "image": "https://media.rawg.io/media/screenshots/65b/65b402821c4bd0df49ee92ffd36392be_Ibaf9hA.jpg"
+ },
+ "클레어 옵스큐어: 익스페디션 33": {
+  "query": [
+   "Clair Obscur: Expedition 33",
+   ""
+  ],
+  "slug": "clair-obscur-expedition-33",
+  "image": "https://media.rawg.io/media/games/466/4667f17fdee9ebbcea2049e54f8e2b96.jpg"
+ },
+ "투 더 문": {
+  "query": [
+   "To the Moon",
+   "2011"
+  ],
+  "slug": "to-the-moon",
+  "image": "https://media.rawg.io/media/games/fae/faebf3c8cbf30db3f46bfbecf6ada3d6.jpg"
+ },
+ "팀 포트리스 2": {
+  "query": [
+   "Team Fortress 2",
+   ""
+  ],
+  "slug": "team-fortress-2",
+  "image": "https://media.rawg.io/media/games/46d/46d98e6910fbc0706e2948a7cc9b10c5.jpg"
+ },
+ "팩토리오": {
+  "query": [
+   "Factorio",
+   ""
+  ],
+  "slug": "factorio",
+  "image": "https://media.rawg.io/media/games/7e4/7e4e22b76da131e9690d5757555093c2.jpg"
+ },
+ "피크 (게임)": {
+  "query": [
+   "PEAK",
+   "2025"
+  ],
+  "slug": "peak-3",
+  "image": "https://media.rawg.io/media/screenshots/c09/c09bf51c988817be0a979586be7fc86c.jpg"
+ },
+ "51 월드와이드 게임즈": {
+  "query": [
+   "51 Worldwide Classics",
+   ""
+  ],
+  "slug": "51-worldwide-classics",
+  "image": "https://media.rawg.io/media/screenshots/f3d/f3dc7c7dad81845a15764517fc5f767f.jpg"
+ },
+ "Apex Legends": {
+  "query": [
+   "Apex Legends",
+   ""
+  ],
+  "slug": "apex-legends",
+  "image": "https://media.rawg.io/media/games/737/737ea5662211d2e0bbd6f5989189e4f1.jpg"
+ },
+ "Ashes of Creation": {
+  "query": [
+   "Ashes of Creation",
+   ""
+  ],
+  "slug": "ashes-of-creation",
+  "image": "https://media.rawg.io/media/screenshots/1b4/1b4fc189ce31439ac78f0985e0a605d0.jpg"
+ },
+ "BALL x PIT": {
+  "query": [
+   "BALL x PIT",
+   ""
+  ],
+  "slug": "ball-x-pit",
+  "image": "https://media.rawg.io/media/games/798/798705b4f25e958e4ab8edf570e215f8.jpg"
+ },
+ "BioShock": {
+  "query": [
+   "BioShock",
+   ""
+  ],
+  "slug": "bioshock",
+  "image": "https://media.rawg.io/media/games/bc0/bc06a29ceac58652b684deefe7d56099.jpg"
+ },
+ "Blue Prince": {
+  "query": [
+   "Blue Prince",
+   ""
+  ],
+  "slug": "blue-prince",
+  "image": "https://media.rawg.io/media/games/258/258f88a911a4233d4f21c2f91dceb892.jpg"
+ },
+ "Blue Protocol: Star Resonance": {
+  "query": [
+   "Blue Protocol: Star Resonance",
+   ""
+  ],
+  "slug": "blue-protocol-star-resonance",
+  "image": "https://media.rawg.io/media/screenshots/edb/edbf6318bcbb26c8d4ebc5f6bcc5ac97.jpg"
+ },
+ "Cairn": {
+  "query": [
+   "Cairn",
+   ""
+  ],
+  "slug": "cairn",
+  "image": "https://media.rawg.io/media/games/e13/e1395f34907fdcc9da63e72e24d868f8.jpg"
+ },
+ "Citizen Sleeper": {
+  "query": [
+   "Citizen Sleeper",
+   ""
+  ],
+  "slug": "citizen-sleeper",
+  "image": "https://media.rawg.io/media/games/391/391954934d459b8fe78d87a8a68c71c6.jpg"
+ },
+ "Civilization VI": {
+  "query": [
+   "Sid Meier's Civilization VI",
+   ""
+  ],
+  "slug": "civilization-vi",
+  "image": "https://media.rawg.io/media/games/997/997ab4d67e96fb20a4092383477d4463.jpg"
+ },
+ "Clockwork Revolution": {
+  "query": [
+   "Clockwork Revolution",
+   ""
+  ],
+  "slug": "clockwork-revolution-xsx",
+  "image": "https://media.rawg.io/media/games/5a7/5a7b78b5d61e48834488159471f48e94.jpg"
+ },
+ "Code Vein 2": {
+  "query": [
+   "Code Vein 2",
+   ""
+  ],
+  "slug": "code-vein-2",
+  "image": "https://media.rawg.io/media/games/189/1895eab697131b69161c388807115888.jpg"
+ },
+ "Counter-Strike 2": {
+  "query": [
+   "Counter-Strike 2",
+   ""
+  ],
+  "slug": "counter-strike-2-2",
+  "image": "https://media.rawg.io/media/games/ec4/ec4b02bdb3eb5c6212992c19bc05697e.jpg"
+ },
+ "Creature Kitchen": {
+  "query": [
+   "Creature Kitchen",
+   ""
+  ],
+  "slug": "creature-kitchen",
+  "image": "https://media.rawg.io/media/games/a4c/a4cc0df875690fd675f87f8b6221c20b.jpg"
+ },
+ "Creed: Rise to Glory": {
+  "query": [
+   "Creed: Rise to Glory",
+   ""
+  ],
+  "slug": "creed-rise-to-glory",
+  "image": "https://media.rawg.io/media/games/0d1/0d14552f01148041afe62f74dbdfb830.jpg"
+ },
+ "Cuphead": {
+  "query": [
+   "Cuphead",
+   ""
+  ],
+  "slug": "cuphead",
+  "image": "https://media.rawg.io/media/games/226/2262cea0b385db6cf399f4be831603b0.jpg"
+ },
+ "Death Stranding 2: On the Beach": {
+  "query": [
+   "Death Stranding 2: On the Beach",
+   ""
+  ],
+  "slug": "death-stranding-2",
+  "image": "https://media.rawg.io/media/games/b85/b85bc300d42588af66fb516b7563f74f.jpg"
+ },
+ "Demon Tides": {
+  "query": [
+   "Demon Tides",
+   ""
+  ],
+  "slug": "demon-tides",
+  "image": "https://media.rawg.io/media/games/66a/66acfbe114b56b0b31b961d8a2ac86ce.jpg"
+ },
+ "Diablo II": {
+  "query": [
+   "Diablo II",
+   ""
+  ],
+  "slug": "diablo-2",
+  "image": "https://media.rawg.io/media/games/8f7/8f79c37b124822e59af54023ae6bb384.jpg"
+ },
+ "Diablo IV": {
+  "query": [
+   "Diablo IV",
+   ""
+  ],
+  "slug": "diablo-iv",
+  "image": "https://media.rawg.io/media/games/77d/77d51f8f4a07c3eecb0f8504027b1bf0.jpg"
+ },
+ "Disco Elysium: The Final Cut": {
+  "query": [
+   "Disco Elysium: Final Cut",
+   ""
+  ],
+  "slug": "disco-elysium-final-cut",
+  "image": "https://media.rawg.io/media/games/0af/0afe9e8ace196123d8c7cf22172cec63.jpg"
+ },
+ "Divinity: Original Sin 2": {
+  "query": [
+   "Divinity: Original Sin 2",
+   ""
+  ],
+  "slug": "divinity-original-sin-2",
+  "image": "https://media.rawg.io/media/games/424/424facd40f4eb1f2794fe4b4bb28a277.jpg"
+ },
+ "Dofus Touch": {
+  "query": [
+   "Dofus Touch",
+   ""
+  ],
+  "slug": "dofus-touch",
+  "image": "https://media.rawg.io/media/screenshots/c52/c52540293f6e2a4394caff4914ed7336_WcxFzli.jpg"
+ },
+ "Don't Starve Together": {
+  "query": [
+   "Don't Starve Together",
+   ""
+  ],
+  "slug": "dont-starve-together",
+  "image": "https://media.rawg.io/media/games/dd5/dd50d4266915d56dd5b63ae1bf72606a.jpg"
+ },
+ "Don’t Starve": {
+  "query": [
+   "Don't Starve",
+   ""
+  ],
+  "slug": "dont-starve",
+  "image": "https://media.rawg.io/media/games/f3e/f3eec35c6218dcfd93a537751e6bfa61.jpg"
+ },
+ "EVE Echoes": {
+  "query": [
+   "EVE Echoes",
+   ""
+  ],
+  "slug": "eve-echoes",
+  "image": "https://media.rawg.io/media/screenshots/ec1/ec194ccf0be916a6c35c4638183ed1bf.jpg"
+ },
+ "EVE Online": {
+  "query": [
+   "EVE Online",
+   ""
+  ],
+  "slug": "eve-online",
+  "image": "https://media.rawg.io/media/games/82b/82be203e68d737762846203811165933.jpg"
+ },
+ "FTL: Faster Than Light": {
+  "query": [
+   "FTL: Faster Than Light",
+   ""
+  ],
+  "slug": "ftl-faster-than-light",
+  "image": "https://media.rawg.io/media/games/5f4/5f4780690dbf04900cbac5f05b9305f3.jpg"
+ },
+ "Fall Guys": {
+  "query": [
+   "Fall Guys",
+   ""
+  ],
+  "slug": "fall-guys",
+  "image": "https://media.rawg.io/media/games/5eb/5eb49eb2fa0738fdb5bacea557b1bc57.jpg"
+ },
+ "Final Fantasy VII Remake": {
+  "query": [
+   "Final Fantasy VII Remake",
+   ""
+  ],
+  "slug": "final-fantasy-vii-remake",
+  "image": "https://media.rawg.io/media/games/d89/d89bd0cf4fcdc10820892980cbba0f49.jpg"
+ },
+ "Flow Free": {
+  "query": [
+   "Flow Free",
+   ""
+  ],
+  "slug": "flow-free",
+  "image": "https://media.rawg.io/media/screenshots/656/656594db3f1c73e69d3f93a7989f1325.jpg"
+ },
+ "Forefront": {
+  "query": [
+   "Forefront",
+   ""
+  ],
+  "slug": "forefront",
+  "image": "https://media.rawg.io/media/screenshots/33f/33f372f9d6492e68cca4ec390f124922.jpg"
+ },
+ "Fruit Ninja VR": {
+  "query": [
+   "Fruit Ninja VR",
+   ""
+  ],
+  "slug": "fruit-ninja-vr",
+  "image": "https://media.rawg.io/media/screenshots/e48/e48d286d98e72ef412eebd902ec8adec.jpg"
+ },
+ "Fujii": {
+  "query": [
+   "Fujii",
+   ""
+  ],
+  "slug": "fujii",
+  "image": "https://media.rawg.io/media/games/c23/c23cf4bd42eb65cd563d1f60e74c7043.jpg"
+ },
+ "GTA: San Andreas": {
+  "query": [
+   "Grand Theft Auto: San Andreas",
+   ""
+  ],
+  "slug": "grand-theft-auto-san-andreas",
+  "image": "https://media.rawg.io/media/games/960/960b601d9541cec776c5fa42a00bf6c4.jpg"
+ },
+ "Gang Beasts": {
+  "query": [
+   "Gang Beasts",
+   ""
+  ],
+  "slug": "gang-beasts",
+  "image": "https://media.rawg.io/media/screenshots/160/160f894fc774f4cc51a99f435abadd4e.jpg"
+ },
+ "Gossip Harbor": {
+  "query": [
+   "Gossip Harbor: Merge Game",
+   ""
+  ],
+  "slug": "gossip-harbor-merge-game",
+  "image": "https://media.rawg.io/media/screenshots/20b/20b9116660756843d6cfa8e609ade7f7_3bT0X6d.jpg"
+ },
+ "Hades II": {
+  "query": [
+   "Hades II",
+   ""
+  ],
+  "slug": "hades-ii",
+  "image": "https://media.rawg.io/media/games/8fd/8fd2e8317849fd265ad8781c324d4ec2.jpg"
+ },
+ "Hellblade II": {
+  "query": [
+   "Senua's Saga: Hellblade II",
+   ""
+  ],
+  "slug": "senuas-saga-hellblade-ii",
+  "image": "https://media.rawg.io/media/games/b5c/b5ced2e44396160e62ff8d70e3adda71.jpg"
+ },
+ "Her Story": {
+  "query": [
+   "Her Story",
+   ""
+  ],
+  "slug": "her-story",
+  "image": "https://media.rawg.io/media/games/a9a/a9a4e45ad8e653df2295e8410b7e96fd.jpg"
+ },
+ "Horizon Forbidden West": {
+  "query": [
+   "Horizon Forbidden West",
+   ""
+  ],
+  "slug": "horizon-zero-dawn-2",
+  "image": "https://media.rawg.io/media/games/bf7/bf73b105ccbba42107986bbcd96fcada.jpg"
+ },
+ "How to Fish": {
+  "query": [
+   "How to Fish",
+   ""
+  ],
+  "slug": "how-to-fish",
+  "image": "https://media.rawg.io/media/games/d96/d967a44fc7eb6ab5bf856e3e20785f2b.jpg"
+ },
+ "I Love Hue": {
+  "query": [
+   "I Love Hue",
+   ""
+  ],
+  "slug": "i-love-hue",
+  "image": "https://media.rawg.io/media/screenshots/572/57295be31b73746ebb4743a8cb6e90d8.jpg"
+ },
+ "L4D2": {
+  "query": [
+   "Left 4 Dead 2",
+   ""
+  ],
+  "slug": "left-4-dead-2",
+  "image": "https://media.rawg.io/media/games/d58/d588947d4286e7b5e0e12e1bea7d9844.jpg"
+ },
+ "Little Nightmares VR: Altered Echoes": {
+  "query": [
+   "Little Nightmares VR: Altered Echoes",
+   ""
+  ],
+  "slug": "little-nightmares-vr-altered-echoes",
+  "image": "https://media.rawg.io/media/screenshots/59a/59a34efc91203ae86cc6633125fcaf7d.jpg"
+ },
+ "Mafia: Definitive Edition": {
+  "query": [
+   "Mafia: Definitive Edition",
+   ""
+  ],
+  "slug": "mafia",
+  "image": "https://media.rawg.io/media/games/345/3452d9d4483686c602372e0e6b3bb4cc.jpg"
+ },
+ "Marvel Tokon: Fighting Souls": {
+  "query": [
+   "Marvel Tokon: Fighting Souls",
+   ""
+  ],
+  "slug": "marvel-tokon-fighting-souls",
+  "image": "https://media.rawg.io/media/screenshots/4ba/4ba7897954c31431c9b38cf18b9e9fdf.jpeg"
+ },
+ "Mini Metro": {
+  "query": [
+   "Mini Metro",
+   ""
+  ],
+  "slug": "mini-metro",
+  "image": "https://media.rawg.io/media/games/c49/c4983df94a8a8167d652b812de742da8.jpg"
+ },
+ "Mobile Legends: Bang Bang": {
+  "query": [
+   "Mobile Legends: Bang Bang",
+   ""
+  ],
+  "slug": "mobile-legends-bang-bang",
+  "image": "https://media.rawg.io/media/screenshots/d57/d57f217454e00c0e5a220ed9d2953459.jpeg"
+ },
+ "Moonlighter 2: The Endless Vault": {
+  "query": [
+   "Moonlighter 2: The Endless Vault",
+   ""
+  ],
+  "slug": "moonlighter-2-the-endless-vault",
+  "image": "https://media.rawg.io/media/screenshots/80f/80f6b8b4e577473083601ba65e5a419a.jpg"
+ },
+ "Old School RuneScape": {
+  "query": [
+   "Old School RuneScape",
+   ""
+  ],
+  "slug": "old-school-runescape",
+  "image": "https://media.rawg.io/media/screenshots/aca/aca80d402fcf64ea31d63cafe14cc6d2.jpg"
+ },
+ "PICO PARK": {
+  "query": [
+   "PICO PARK",
+   ""
+  ],
+  "slug": "pico-park",
+  "image": "https://media.rawg.io/media/screenshots/744/7448401d1e853956a4e1b30b256192a3.jpg"
+ },
+ "PICO PARK 2": {
+  "query": [
+   "PICO PARK 2",
+   ""
+  ],
+  "slug": "pico-park-2",
+  "image": "https://media.rawg.io/media/screenshots/030/030cc8caceb92bd55521f7da882fc3f4.jpg"
+ },
+ "Palia": {
+  "query": [
+   "Palia",
+   ""
+  ],
+  "slug": "palia",
+  "image": "https://media.rawg.io/media/games/30a/30a0519b83acc48ac2068705d0cc7b38.jpg"
+ },
+ "Pentiment": {
+  "query": [
+   "Pentiment",
+   ""
+  ],
+  "slug": "pentiment",
+  "image": "https://media.rawg.io/media/games/f1d/f1d25c007b9b45c98b57ff9ebbca9692.jpg"
+ },
+ "Pokémon TCG Pocket": {
+  "query": [
+   "Pokémon TCG Pocket",
+   ""
+  ],
+  "slug": "pokemon-tcg-pocket",
+  "image": "https://media.rawg.io/media/screenshots/d2a/d2a54e0399967f5aafcd6ed9ad219eeb.jpg"
+ },
+ "Project Zomboid": {
+  "query": [
+   "Project Zomboid",
+   ""
+  ],
+  "slug": "project-zomboid",
+  "image": "https://media.rawg.io/media/screenshots/243/2436b84b99f1121c302367f0c5901b84.jpg"
+ },
+ "Pummel Party": {
+  "query": [
+   "Pummel Party",
+   ""
+  ],
+  "slug": "pummel-party",
+  "image": "https://media.rawg.io/media/screenshots/c96/c968a71ce3529528065cc27385c1e0a9.jpg"
+ },
+ "R.E.P.O.": {
+  "query": [
+   "R.E.P.O.",
+   ""
+  ],
+  "slug": "repo-2",
+  "image": "https://media.rawg.io/media/screenshots/5d7/5d754e1dc0084cc9b1b36c1f087cf21f.jpg"
+ },
+ "Return of the Obra Dinn": {
+  "query": [
+   "Return of the Obra Dinn",
+   ""
+  ],
+  "slug": "return-of-the-obra-dinn",
+  "image": "https://media.rawg.io/media/games/052/052f9afc7aaeea3e2c5d46eafa92c64e.jpg"
+ },
+ "Rocket League": {
+  "query": [
+   "Rocket League",
+   ""
+  ],
+  "slug": "rocket-league",
+  "image": "https://media.rawg.io/media/games/8cc/8cce7c0e99dcc43d66c8efd42f9d03e3.jpg"
+ },
+ "SOMA (콘텐츠)": {
+  "query": [
+   "SOMA",
+   "2015"
+  ],
+  "slug": "soma",
+  "image": "https://media.rawg.io/media/games/149/149bbed9d90dc09328ba79bbacfda3c8.jpg"
+ },
+ "Saros (사로스)": {
+  "query": [
+   "Saros",
+   "2026"
+  ],
+  "slug": "saros",
+  "image": "https://media.rawg.io/media/games/be8/be86ee5cf3a427c784efec1661f9b194.jpg"
+ },
+ "Silent Hill 2 (콘텐츠)": {
+  "query": [
+   "Silent Hill 2",
+   ""
+  ],
+  "slug": "silent-hill-2",
+  "image": "https://media.rawg.io/media/games/003/0033ae7d21418ff5a7807ab2c7d90247.jpg"
+ },
+ "Slime Rancher 2": {
+  "query": [
+   "Slime Rancher 2",
+   ""
+  ],
+  "slug": "slime-rancher-2",
+  "image": "https://media.rawg.io/media/games/d37/d3764044c9ecac93d4bafeb616186604.jpg"
+ },
+ "Spelunky": {
+  "query": [
+   "Spelunky",
+   ""
+  ],
+  "slug": "spelunky",
+  "image": "https://media.rawg.io/media/games/fad/fadc4be043ed07904012d47cd02671e4.jpg"
+ },
+ "Subnautica": {
+  "query": [
+   "Subnautica",
+   ""
+  ],
+  "slug": "subnautica",
+  "image": "https://media.rawg.io/media/games/739/73990e3ec9f43a9e8ecafe207fa4f368.jpg"
+ },
+ "Sunset Overdrive": {
+  "query": [
+   "Sunset Overdrive",
+   ""
+  ],
+  "slug": "sunset-overdrive",
+  "image": "https://media.rawg.io/media/games/c2e/c2eb6021a2596644b437e943612af25c.jpg"
+ },
+ "TMNT: Shredder's Revenge": {
+  "query": [
+   "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+   ""
+  ],
+  "slug": "teenage-mutant-ninja-turtles-shredders-revenge",
+  "image": "https://media.rawg.io/media/games/aac/aac683272f862540a18625f02f5f3679.jpg"
+ },
+ "Tetris Effect": {
+  "query": [
+   "Tetris Effect",
+   ""
+  ],
+  "slug": "tetris-effect",
+  "image": "https://media.rawg.io/media/games/59d/59d568770eecc7b3f18fcedd314b68d3.jpg"
+ },
+ "The Binding of Isaac": {
+  "query": [
+   "The Binding of Isaac",
+   ""
+  ],
+  "slug": "the-binding-of-isaac",
+  "image": "https://media.rawg.io/media/games/cef/cefedf18016cbab466861eb698daf988.jpg"
+ },
+ "The Coma: Recut": {
+  "query": [
+   "The Coma: Recut",
+   ""
+  ],
+  "slug": "the-coma-recut",
+  "image": "https://media.rawg.io/media/screenshots/dc5/dc595cc6883458b42e0a5907cc6a3430.jpg"
+ },
+ "The Last of Us Part II": {
+  "query": [
+   "The Last of Us Part II",
+   ""
+  ],
+  "slug": "the-last-of-us-part-2",
+  "image": "https://media.rawg.io/media/games/909/909974d1c7863c2027241e265fe7011f.jpg"
+ },
+ "The Witness": {
+  "query": [
+   "The Witness",
+   ""
+  ],
+  "slug": "the-witness",
+  "image": "https://media.rawg.io/media/games/00b/00b164224ebaf381104d0b215a37afb3.jpg"
+ },
+ "Triangle Strategy": {
+  "query": [
+   "Triangle Strategy",
+   ""
+  ],
+  "slug": "project-triangle-strategy",
+  "image": "https://media.rawg.io/media/games/334/3340776fc9a78199838c7c1d8ec22bd5.jpg"
+ },
+ "Unciv": {
+  "query": [
+   "Unciv",
+   ""
+  ],
+  "slug": "unciv",
+  "image": "https://media.rawg.io/media/screenshots/830/8302561402dd2cb3800b83adac0e049a.jpg"
+ },
+ "VRChat": {
+  "query": [
+   "VRChat",
+   ""
+  ],
+  "slug": "vrchat",
+  "image": "https://media.rawg.io/media/games/11f/11fd681c312c14644ab360888dba3486.jpg"
+ },
+ "WINGSPAN": {
+  "query": [
+   "WINGSPAN",
+   ""
+  ],
+  "slug": "wingspan",
+  "image": "https://media.rawg.io/media/games/9b8/9b81f13454031d7e358b46a5c0aba521.jpg"
+ },
+ "What Remains of Edith Finch": {
+  "query": [
+   "What Remains of Edith Finch",
+   ""
+  ],
+  "slug": "what-remains-of-edith-finch",
+  "image": "https://media.rawg.io/media/games/34e/34e100b1f648de99f32d477065f04653.jpg"
+ },
+ "World of Goo": {
+  "query": [
+   "World of Goo",
+   ""
+  ],
+  "slug": "world-of-goo",
+  "image": "https://media.rawg.io/media/games/d03/d030347839f74454afcd1008248b08ae.jpg"
+ },
+ "가레나 프리 파이어": {
+  "query": [
+   "Garena Free Fire",
+   ""
+  ],
+  "slug": "garena-free-fire",
+  "image": "https://media.rawg.io/media/screenshots/a2f/a2fc4a4a2c67b74b29bc6f4959c24f93.jpg"
+ },
+ "갓 오브 워 라그나로크": {
+  "query": [
+   "God of War: Ragnarök",
+   ""
+  ],
+  "slug": "god-of-war-ragnarok",
+  "image": "https://media.rawg.io/media/games/1c3/1c305096502c475c00276c827f0fd697.jpg"
+ },
+ "갓 오브 워: 라우페이": {
+  "query": [
+   "God of War: Laufey",
+   ""
+  ],
+  "slug": "god-of-war-laufey",
+  "image": "https://media.rawg.io/media/games/d9e/d9e30f2182a8535a0ef02949dfb1ffed.jpg"
+ },
+ "고릴라 태그": {
+  "query": [
+   "Gorilla Tag",
+   ""
+  ],
+  "slug": "gorilla-tag",
+  "image": "https://media.rawg.io/media/screenshots/74c/74cbaabbef80442c6de5f9ea7efbf44f.jpg"
+ },
+ "구스구스덕": {
+  "query": [
+   "Goose Goose Duck",
+   ""
+  ],
+  "slug": "goose-goose-duck",
+  "image": "https://media.rawg.io/media/screenshots/983/98330a21cccd92d900d7b97b81e6db9e.jpg"
+ },
+ "귀무자: 웨이 오브 더 소드": {
+  "query": [
+   "Onimusha: Way of the Sword",
+   ""
+  ],
+  "slug": "onimusha-way-of-the-sword",
+  "image": "https://media.rawg.io/media/games/48e/48ea2f7adb60615d658887899ffe4d1f.jpg"
+ },
+ "그랜드 테프트 오토 4": {
+  "query": [
+   "Grand Theft Auto IV",
+   ""
+  ],
+  "slug": "grand-theft-auto-iv",
+  "image": "https://media.rawg.io/media/games/4a0/4a0a1316102366260e6f38fd2a9cfdce.jpg"
+ },
+ "기어즈 오브 워: E-Day": {
+  "query": [
+   "Gears of War: E-Day",
+   ""
+  ],
+  "slug": "gears-of-war-e-day",
+  "image": "https://media.rawg.io/media/games/c85/c85991ad8164824715377e603a2d7693.jpg"
+ },
+ "길드 워즈 2": {
+  "query": [
+   "Guild Wars 2",
+   ""
+  ],
+  "slug": "guild-wars-2",
+  "image": "https://media.rawg.io/media/screenshots/420/4205650e0fd16a5ba7bf4f8524fac1f1.jpg"
+ },
+ "다크 소울": {
+  "query": [
+   "Dark Souls",
+   "2011"
+  ],
+  "slug": "dark-souls",
+  "image": "https://media.rawg.io/media/games/582/582b5518a52f5086d15dde128264b94d.jpg"
+ },
+ "더 랩": {
+  "query": [
+   "The Lab",
+   ""
+  ],
+  "slug": "the-lab",
+  "image": "https://media.rawg.io/media/screenshots/d33/d331d95adf10b44ee3678129020bc31f.jpg"
+ },
+ "더 블러드 오브 던워커": {
+  "query": [
+   "The Blood of Dawnwalker",
+   ""
+  ],
+  "slug": "the-blood-of-dawnwalker",
+  "image": "https://media.rawg.io/media/games/319/319d18680fd0233e0ff724f234c97d17.jpg"
+ },
+ "더 블러드 오브 돈워커 (The Blood of Dawnwalker)": {
+  "query": [
+   "The Blood of Dawnwalker",
+   ""
+  ],
+  "slug": "the-blood-of-dawnwalker",
+  "image": "https://media.rawg.io/media/games/319/319d18680fd0233e0ff724f234c97d17.jpg"
+ },
+ "던그리드": {
+  "query": [
+   "Dungreed",
+   ""
+  ],
+  "slug": "dungreed",
+  "image": "https://media.rawg.io/media/screenshots/832/8320688bf301adc39d48314b298fea41.jpg"
+ },
+ "던전앤파이터": {
+  "query": [
+   "Dungeon Fighter Online",
+   ""
+  ],
+  "slug": "dungeon-fighter-online",
+  "image": "https://media.rawg.io/media/screenshots/f66/f669955b99d63d7c59f34b35de0d858d.jpg"
+ },
+ "도넛 카운티": {
+  "query": [
+   "Donut County",
+   ""
+  ],
+  "slug": "donut-county",
+  "image": "https://media.rawg.io/media/games/035/035b7bd6d015e07e501d2234ec629dc3.jpg"
+ },
+ "도키몬: 퀘스트": {
+  "query": [
+   "Dokimon: Quest",
+   ""
+  ],
+  "slug": "dokimon-quest",
+  "image": "https://media.rawg.io/media/screenshots/3f0/3f08fec5b269ee0c541bd5149b3a756e.jpg"
+ },
+ "동굴 이야기": {
+  "query": [
+   "Cave Story",
+   ""
+  ],
+  "slug": "cave-story",
+  "image": "https://media.rawg.io/media/screenshots/4f2/4f2246a85225b7a91d63990fe540b7c4.jpg"
+ },
+ "두근두근 문예부!": {
+  "query": [
+   "Doki Doki Literature Club!",
+   ""
+  ],
+  "slug": "doki-doki-literature-club",
+  "image": "https://media.rawg.io/media/games/972/972aea3c9eb253e893947bec2d2cfbb9.jpg"
+ },
+ "둠": {
+  "query": [
+   "DOOM",
+   "2016"
+  ],
+  "slug": "doom",
+  "image": "https://media.rawg.io/media/games/587/587588c64afbff80e6f444eb2e46f9da.jpg"
+ },
+ "둠 이터널": {
+  "query": [
+   "DOOM Eternal",
+   ""
+  ],
+  "slug": "doom-eternal",
+  "image": "https://media.rawg.io/media/games/3ea/3ea3c9bbd940b6cb7f2139e42d3d443f.jpg"
+ },
+ "드래곤 퀘스트 7 Reimagined": {
+  "query": [
+   "Dragon Quest VII Reimagined",
+   ""
+  ],
+  "slug": "dragon-quest-vii-reimagined",
+  "image": "https://media.rawg.io/media/screenshots/bff/bffdba5be1fff8265e01ab0e08d7cca8.jpg"
+ },
+ "디아블로 (콘텐츠)": {
+  "query": [
+   "Diablo",
+   "1996"
+  ],
+  "slug": "diablo",
+  "image": "https://media.rawg.io/media/games/923/923a5dd13b6e79dd23ab2d09934f0e8d.jpg"
+ },
+ "디아블로 III": {
+  "query": [
+   "Diablo III",
+   ""
+  ],
+  "slug": "diablo-3",
+  "image": "https://media.rawg.io/media/games/a27/a275556fab1a6acaded4cedad0f9dc80.jpg"
+ },
+ "라쳇 앤 클랭크 리프트 어파트": {
+  "query": [
+   "Ratchet & Clank: Rift Apart",
+   ""
+  ],
+  "slug": "ratchet-clank-rift-apart",
+  "image": "https://media.rawg.io/media/games/ccf/ccfd3fd488a8ed61145a3da96c080131.jpg"
+ },
+ "래프트": {
+  "query": [
+   "Raft",
+   ""
+  ],
+  "slug": "raft",
+  "image": "https://media.rawg.io/media/games/6b2/6b253d2d39fc05b2368e5e78bb4abffc.jpg"
+ },
+ "레인보우 식스 시즈 (Rainbow Six Siege)": {
+  "query": [
+   "Tom Clancy's Rainbow Six Siege",
+   ""
+  ],
+  "slug": "tom-clancys-rainbow-six-siege-2",
+  "image": "https://media.rawg.io/media/games/b34/b3419c2706f8f8dbe40d08e23642ad06.jpg"
+ },
+ "레전드 오브 슬라임": {
+  "query": [
+   "Legend of Slime: Idle RPG",
+   ""
+  ],
+  "slug": "legend-of-slime-idle-rpg",
+  "image": "https://media.rawg.io/media/screenshots/78d/78df32601416a45bd96d80bd4bb2f1fb.jpg"
+ },
+ "로보토미 코퍼레이션": {
+  "query": [
+   "Lobotomy Corporation | Monster Management Simulation",
+   ""
+  ],
+  "slug": "lobotomy-corporation-monster-management-simulation",
+  "image": "https://media.rawg.io/media/screenshots/f6b/f6b99946d14b6a505c3f4ac9ad0ed553.jpg"
+ },
+ "루미네스": {
+  "query": [
+   "Lumines",
+   ""
+  ],
+  "slug": "lumines",
+  "image": "https://media.rawg.io/media/screenshots/b14/b1465f80f1109097b039da205e60fe16.jpg"
+ },
+ "마리오 파티 슈퍼스타즈": {
+  "query": [
+   "Mario Party Superstars",
+   ""
+  ],
+  "slug": "mario-party-superstars",
+  "image": "https://media.rawg.io/media/games/92c/92cb7c505365879a95d08fe11cc6ac8b.jpg"
+ },
+ "마블 라이벌즈": {
+  "query": [
+   "Marvel Rivals",
+   ""
+  ],
+  "slug": "marvel-rivals",
+  "image": "https://media.rawg.io/media/screenshots/3f0/3f0fdfc7c71655366aa83ab80ecab9b8.jpg"
+ },
+ "메탈기어 솔리드": {
+  "query": [
+   "Metal Gear Solid",
+   "1998"
+  ],
+  "slug": "metal-gear-solid-1",
+  "image": "https://media.rawg.io/media/games/bbc/bbce6f1659d35ffc16aed8b66e9990a1.jpg"
+ },
+ "메탈기어 솔리드 2": {
+  "query": [
+   "Metal Gear Solid 2: Sons of Liberty",
+   ""
+  ],
+  "slug": "metal-gear-solid-2-sons-of-liberty",
+  "image": "https://media.rawg.io/media/games/0f1/0f105a3d3ba6225269c4a08b43ecbb73.jpg"
+ },
+ "메탈릭 차일드": {
+  "query": [
+   "METALLIC CHILD",
+   ""
+  ],
+  "slug": "metallic-child",
+  "image": "https://media.rawg.io/media/screenshots/ce9/ce9eac8674bd11b7923b09edcc675d60.jpg"
+ },
+ "모뉴먼트 밸리": {
+  "query": [
+   "Monument Valley",
+   ""
+  ],
+  "slug": "monument-valley",
+  "image": "https://media.rawg.io/media/games/158/158e3d88feea5b59bd8c48205a37e341.jpg"
+ },
+ "모여봐요 동물의 숲 Nintendo Switch 2 Edition": {
+  "query": [
+   "Animal Crossing: New Horizons",
+   ""
+  ],
+  "slug": "animal-crossing-2019",
+  "image": "https://media.rawg.io/media/games/42f/42fe1abd4d7c11ca92d93a0fb0f8662b.jpg"
+ },
+ "몬스터 스트라이크": {
+  "query": [
+   "Monster Strike",
+   ""
+  ],
+  "slug": "monster-strike",
+  "image": "https://media.rawg.io/media/screenshots/f23/f239ae561d1c6aa4d4a8eaa25467649a.jpeg"
+ },
+ "문라이터": {
+  "query": [
+   "Moonlighter",
+   ""
+  ],
+  "slug": "moonlighter",
+  "image": "https://media.rawg.io/media/games/5c2/5c2b78d4ee2647849d0bfb5d772345c8.jpg"
+ },
+ "바바 이즈 유": {
+  "query": [
+   "Baba Is You",
+   ""
+  ],
+  "slug": "baba-is-you",
+  "image": "https://media.rawg.io/media/games/0bc/0bca854021e14ffa9005a85c4567d25c.jpg"
+ },
+ "바이오 하자드 빌리지": {
+  "query": [
+   "Resident Evil Village",
+   ""
+  ],
+  "slug": "resident-evil-village",
+  "image": "https://media.rawg.io/media/games/6cc/6cc23249972a427f697a3d10eb57a820.jpg"
+ },
+ "바이오쇼크 컬렉션": {
+  "query": [
+   "BioShock: The Collection",
+   ""
+  ],
+  "slug": "bioshock-the-collection",
+  "image": "https://media.rawg.io/media/games/abd/abd7b98d0ebe13e7e8f2b3bb8300bc0b.jpg"
+ },
+ "바이오하자드": {
+  "query": [
+   "Resident Evil",
+   "1996"
+  ],
+  "slug": "resident-evil",
+  "image": "https://media.rawg.io/media/games/510/51039d0ec5dc8c3e08ae4374dfceecec.jpg"
+ },
+ "바이오하자드 4 (리메이크)": {
+  "query": [
+   "Resident Evil 4",
+   "2023"
+  ],
+  "slug": "resident-evil-4-2023",
+  "image": "https://media.rawg.io/media/games/51a/51a404b9918a0b19fc704a3ca248c69f.jpg"
+ },
+ "배틀그라운드 (모바일 게임)": {
+  "query": [
+   "PUBG Mobile",
+   ""
+  ],
+  "slug": "pubg-mobile",
+  "image": "https://media.rawg.io/media/screenshots/087/0879f4aab10a12ecde452f6326bac01e.jpg"
+ },
+ "브로타토": {
+  "query": [
+   "Brotato",
+   ""
+  ],
+  "slug": "brotato",
+  "image": "https://media.rawg.io/media/screenshots/ed8/ed8a780ca2d64dcd38f8ff3bcecf050a.jpg"
+ },
+ "브롤할라": {
+  "query": [
+   "Brawlhalla",
+   ""
+  ],
+  "slug": "brawlhalla",
+  "image": "https://media.rawg.io/media/games/35b/35b47c4d85cd6e08f3e2ca43ea5ce7bb.jpg"
+ },
+ "뿌요뿌요 테트리스 2": {
+  "query": [
+   "Puyo Puyo Tetris 2",
+   ""
+  ],
+  "slug": "puyo-puyo-tetris-2",
+  "image": "https://media.rawg.io/media/screenshots/5bd/5bda059430f96cf5098fdd29b88c500f.jpg"
+ },
+ "사로스": {
+  "query": [
+   "Saros",
+   "2026"
+  ],
+  "slug": "saros",
+  "image": "https://media.rawg.io/media/games/be8/be86ee5cf3a427c784efec1661f9b194.jpg"
+ },
+ "서머너즈 워: 천공의 아레나": {
+  "query": [
+   "Summoners War",
+   ""
+  ],
+  "slug": "summoners-war",
+  "image": "https://media.rawg.io/media/screenshots/a0a/a0a1c352166948260c19b1824db798fa.jpeg"
+ },
+ "세피리아": {
+  "query": [
+   "Sephiria",
+   ""
+  ],
+  "slug": "sephiria",
+  "image": "https://media.rawg.io/media/screenshots/b39/b392b4d67a582c304c33ff1f24d95d36.jpg"
+ },
+ "수박게임": {
+  "query": [
+   "Suika Game",
+   ""
+  ],
+  "slug": "suika-game",
+  "image": "https://media.rawg.io/media/screenshots/eb6/eb63d11b647e673e846088a08c9886f6.jpg"
+ },
+ "숲속의 작은 마녀": {
+  "query": [
+   "Little Witch in the Woods",
+   ""
+  ],
+  "slug": "little-witch-in-the-woods",
+  "image": "https://media.rawg.io/media/screenshots/0dc/0dc90b6b34c4966f50f8831ee433eca5.jpg"
+ },
+ "쉔무": {
+  "query": [
+   "Shenmue",
+   ""
+  ],
+  "slug": "shenmue",
+  "image": "https://media.rawg.io/media/games/c11/c1194278356d6ef0b65722610f618e5c.jpg"
+ },
+ "슈퍼 마리오 브라더스 3": {
+  "query": [
+   "Super Mario Bros. 3",
+   ""
+  ],
+  "slug": "super-mario-bros-3",
+  "image": "https://media.rawg.io/media/games/8f8/8f848239e24815506ff20eab31c6d6a9.jpg"
+ },
+ "슈퍼 마리오 월드": {
+  "query": [
+   "Super Mario World",
+   ""
+  ],
+  "slug": "super-mario-world",
+  "image": "https://media.rawg.io/media/games/3bb/3bb2c8d774c3a83eb2c17d0d3d51f020.jpg"
+ },
+ "스카이 (게임)": {
+  "query": [
+   "Sky: Children of the Light",
+   ""
+  ],
+  "slug": "sky-light-awaits",
+  "image": "https://media.rawg.io/media/games/cb1/cb14d42b58bdb6cf5948d0eed778c2f0.jpg"
+ },
+ "스카이: 빛의 아이들": {
+  "query": [
+   "Sky: Children of the Light",
+   ""
+  ],
+  "slug": "sky-light-awaits",
+  "image": "https://media.rawg.io/media/games/cb1/cb14d42b58bdb6cf5948d0eed778c2f0.jpg"
+ },
+ "스타바이트": {
+  "query": [
+   "Starbites",
+   ""
+  ],
+  "slug": "starbites",
+  "image": "https://media.rawg.io/media/screenshots/602/602d6fcac27dc10f13d93fb83f63f7eb.jpg"
+ },
+ "스텔라 블레이드": {
+  "query": [
+   "Stellar Blade",
+   ""
+  ],
+  "slug": "project-eve-tba",
+  "image": "https://media.rawg.io/media/games/fbd/fbdef5455da4c4033bed896e1540f6a1.jpg"
+ },
+ "스플래툰 3": {
+  "query": [
+   "Splatoon 3",
+   ""
+  ],
+  "slug": "splatoon-3",
+  "image": "https://media.rawg.io/media/games/360/360ac0a839ab0f0d9a70b35d38264cb0.jpg"
+ },
+ "아세토 코르사 컴페티치오네": {
+  "query": [
+   "Assetto Corsa Competizione",
+   ""
+  ],
+  "slug": "assetto-corsa-competizione",
+  "image": "https://media.rawg.io/media/games/19e/19ea8efb10fcbcf1b9c60729d510ed14.jpg"
+ },
+ "암네시아: 더 다크 디센트": {
+  "query": [
+   "Amnesia: The Dark Descent",
+   ""
+  ],
+  "slug": "amnesia-the-dark-descent",
+  "image": "https://media.rawg.io/media/games/b54/b54598d1d5cc31899f4f0a7e3122a7b0.jpg"
+ },
+ "앵그리버드": {
+  "query": [
+   "Angry Birds",
+   ""
+  ],
+  "slug": "angry-birds",
+  "image": "https://media.rawg.io/media/games/fc8/fc839beb76bd63c2a5b176c46bdb7681.jpg"
+ },
+ "어나더 에덴": {
+  "query": [
+   "Another Eden",
+   ""
+  ],
+  "slug": "another-eden",
+  "image": "https://media.rawg.io/media/screenshots/ed8/ed85a588f3ea1edb4254e4a195d01157_v8LTBu6.jpg"
+ },
+ "어몽어스: 크루메이트 에디션": {
+  "query": [
+   "Among Us",
+   ""
+  ],
+  "slug": "among-us",
+  "image": "https://media.rawg.io/media/games/e74/e74458058b35e01c1ae3feeb39a3f724.jpg"
+ },
+ "언차티드 4: 해적왕과 최후의 보물": {
+  "query": [
+   "Uncharted 4: A Thief's End",
+   ""
+  ],
+  "slug": "uncharted-4-a-thiefs-end",
+  "image": "https://media.rawg.io/media/games/709/709bf81f874ce5d25d625b37b014cb63.jpg"
+ },
+ "에보니": {
+  "query": [
+   "Evony: The King's Return",
+   ""
+  ],
+  "slug": "evony-the-kings-return",
+  "image": "https://media.rawg.io/media/screenshots/57b/57b0f7597d0548746560238d1dc34c05.jpg"
+ },
+ "에이지 오브 엠파이어": {
+  "query": [
+   "Age of Empires",
+   "1997"
+  ],
+  "slug": "age-of-empires",
+  "image": "https://media.rawg.io/media/screenshots/323/323dac3cdfdc40cd87dd4b2582578afe.jpg"
+ },
+ "엘더 스크롤 온라인": {
+  "query": [
+   "The Elder Scrolls Online",
+   ""
+  ],
+  "slug": "the-elder-scrolls-online",
+  "image": "https://media.rawg.io/media/games/1af/1af8786543bcd0ec61a509604902a41f.jpg"
+ },
+ "엘더스크롤 5: 스카이림 VR": {
+  "query": [
+   "The Elder Scrolls V: Skyrim VR",
+   ""
+  ],
+  "slug": "the-elder-scrolls-v-skyrim-vr",
+  "image": "https://media.rawg.io/media/games/291/2919a3b400ace62dd5c1d145d6ee97d5.jpg"
+ },
+ "오디오 트립": {
+  "query": [
+   "Audio Trip",
+   ""
+  ],
+  "slug": "audio-trip",
+  "image": "https://media.rawg.io/media/screenshots/b1d/b1d4dd4d83f4d5d837a6ea93e9f56c47.jpg"
+ },
+ "오버워치2": {
+  "query": [
+   "Overwatch 2",
+   ""
+  ],
+  "slug": "overwatch-2",
+  "image": "https://media.rawg.io/media/games/95a/95a10817d1fc648cff1153f3fa8ef6c5.jpg"
+ },
+ "올드 스쿨 RuneScape": {
+  "query": [
+   "Old School RuneScape",
+   ""
+  ],
+  "slug": "old-school-runescape",
+  "image": "https://media.rawg.io/media/screenshots/aca/aca80d402fcf64ea31d63cafe14cc6d2.jpg"
+ },
+ "인사이드": {
+  "query": [
+   "INSIDE",
+   "2016"
+  ],
+  "slug": "inside",
+  "image": "https://media.rawg.io/media/games/d5a/d5a24f9f71315427fa6e966fdd98dfa6.jpg"
+ },
+ "인왕 3": {
+  "query": [
+   "Nioh 3",
+   ""
+  ],
+  "slug": "nioh-3",
+  "image": "https://media.rawg.io/media/games/18f/18f1e09f98c9a0e822b616d68d73c956.jpg"
+ },
+ "제노블레이드 크로니클스 3": {
+  "query": [
+   "Xenoblade Chronicles 3",
+   ""
+  ],
+  "slug": "xenoblade-chronicles-3",
+  "image": "https://media.rawg.io/media/games/ae7/ae7cfc9a66232839112663899d2c8d8d.jpg"
+ },
+ "젤다의 전설: 과거의 링크": {
+  "query": [
+   "The Legend of Zelda: A Link to the Past",
+   ""
+  ],
+  "slug": "the-legend-of-zelda-a-link-to-the-past",
+  "image": "https://media.rawg.io/media/games/087/08727beb32c364d30e8b2a1aa8595f8e.jpg"
+ },
+ "좋은 피자, 위대한 피자": {
+  "query": [
+   "Good Pizza, Great Pizza",
+   ""
+  ],
+  "slug": "good-pizza-great-pizza",
+  "image": "https://media.rawg.io/media/games/5e8/5e855f2573af62ba6554f89e225e8573.jpg"
+ },
+ "카발온라인": {
+  "query": [
+   "CABAL Online",
+   ""
+  ],
+  "slug": "cabal-online",
+  "image": "https://media.rawg.io/media/screenshots/a97/a974d0b0911763f523d8b3612d28e39a.jpg"
+ },
+ "카운터사이드": {
+  "query": [
+   "CounterSide",
+   ""
+  ],
+  "slug": "counterside",
+  "image": "https://media.rawg.io/media/screenshots/b3d/b3df40065f51627e1f7fdc70135317c7_DHhrVjl.jpg"
+ },
+ "캔디 크러시": {
+  "query": [
+   "Candy Crush Saga",
+   ""
+  ],
+  "slug": "candy-crush-saga",
+  "image": "https://media.rawg.io/media/screenshots/51d/51dd944987e4efb74b4bfd9cf0999d40.jpg"
+ },
+ "코쿤(Cocoon)": {
+  "query": [
+   "COCOON",
+   "2023"
+  ],
+  "slug": "cocoon-2",
+  "image": "https://media.rawg.io/media/games/153/153e8d78ac19e959214dadefb8c27310.jpg"
+ },
+ "크로노 트리거": {
+  "query": [
+   "Chrono Trigger",
+   ""
+  ],
+  "slug": "chrono-trigger-1995",
+  "image": "https://media.rawg.io/media/games/ae4/ae404f4e0f504131199703c09111bb78.jpg"
+ },
+ "크리스탈 오브 아틀란": {
+  "query": [
+   "Crystal of Atlan",
+   ""
+  ],
+  "slug": "crystal-of-atlan",
+  "image": "https://media.rawg.io/media/screenshots/f25/f25c32555023da0efb91fe23ed6adbf6.jpg"
+ },
+ "클래시 오브 클랜": {
+  "query": [
+   "Clash of Clans",
+   ""
+  ],
+  "slug": "clash-of-clans",
+  "image": "https://media.rawg.io/media/screenshots/761/76129e9a98953bd17583f2a8cb776214.jpeg"
+ },
+ "클레르 옵스퀠: 33 원정대": {
+  "query": [
+   "Clair Obscur: Expedition 33",
+   ""
+  ],
+  "slug": "clair-obscur-expedition-33",
+  "image": "https://media.rawg.io/media/games/466/4667f17fdee9ebbcea2049e54f8e2b96.jpg"
+ },
+ "타워 오브 판타지": {
+  "query": [
+   "Tower of Fantasy",
+   ""
+  ],
+  "slug": "tower-of-fantasy",
+  "image": "https://media.rawg.io/media/games/e35/e35b2e3c8e62e27152cc56cd56307497.jpg"
+ },
+ "타이니 북샵": {
+  "query": [
+   "Tiny Bookshop",
+   ""
+  ],
+  "slug": "tiny-bookshop",
+  "image": "https://media.rawg.io/media/games/e0d/e0db3be9b489518f813ffa0ff44576a5.jpg"
+ },
+ "톨람 온라인": {
+  "query": [
+   "Toram Online",
+   ""
+  ],
+  "slug": "toram-online",
+  "image": "https://media.rawg.io/media/screenshots/20e/20e71ebb376c36b16b0784c6432ac3e4.jpg"
+ },
+ "툼 레이더": {
+  "query": [
+   "Tomb Raider",
+   "2013"
+  ],
+  "slug": "tomb-raider",
+  "image": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg"
+ },
+ "파이널 판타지 6편": {
+  "query": [
+   "Final Fantasy VI",
+   ""
+  ],
+  "slug": "final-fantasy-vi",
+  "image": "https://media.rawg.io/media/games/98c/98c87b286cd2a2ba942167df384a9bd3.jpg"
+ },
+ "파이널 판타지 택틱스: 더 워 오브 더 라이온즈": {
+  "query": [
+   "Final Fantasy Tactics: The War of the Lions",
+   ""
+  ],
+  "slug": "final-fantasy-tactics-wotl",
+  "image": "https://media.rawg.io/media/games/d0a/d0affccf7936505528f278a597b9422e.jpg"
+ },
+ "포켓몬 GO": {
+  "query": [
+   "Pokémon GO",
+   ""
+  ],
+  "slug": "pokemon-go",
+  "image": "https://media.rawg.io/media/screenshots/97a/97ab26a9d092783e68190dc686916b0b.jpg"
+ },
+ "포코피아 (포켓몬 게임)": {
+  "query": [
+   "Pokémon Pokopia",
+   ""
+  ],
+  "slug": "pokemon-pokopia",
+  "image": "https://media.rawg.io/media/games/67a/67a161425e620772ba69c3caa8f48a95.jpg"
+ },
+ "풍화설월": {
+  "query": [
+   "Fire Emblem: Three Houses",
+   ""
+  ],
+  "slug": "fire-emblem-three-houses",
+  "image": "https://media.rawg.io/media/games/530/53081dbd5003f990fa5312404ac3d71a.jpg"
+ },
+ "프라그마타": {
+  "query": [
+   "Pragmata",
+   ""
+  ],
+  "slug": "pragmata",
+  "image": "https://media.rawg.io/media/games/9b2/9b20adbf00491d56ad6793654067f2fd.jpg"
+ },
+ "프린세스 커넥트!": {
+  "query": [
+   "Princess Connect! Re:Dive",
+   ""
+  ],
+  "slug": "princess-connect-redive",
+  "image": "https://media.rawg.io/media/screenshots/619/6198c74f359038a4e16a18b24f259ef5.jpg"
+ },
+ "피의 거짓": {
+  "query": [
+   "Lies of P",
+   ""
+  ],
+  "slug": "lies-of-p",
+  "image": "https://media.rawg.io/media/games/458/45838becd01e929b6be8b88d655cebfc.jpg"
+ },
+ "하스스톤": {
+  "query": [
+   "Hearthstone",
+   ""
+  ],
+  "slug": "hearthstone",
+  "image": "https://media.rawg.io/media/games/1db/1dbc3d0c9de2709e21326cdcb91468ae.jpg"
+ },
+ "헤븐 디바이드 (Heave Ho)": {
+  "query": [
+   "Heave Ho",
+   ""
+  ],
+  "slug": "heave-ho",
+  "image": "https://media.rawg.io/media/screenshots/e4a/e4a8cd08b6b73800a2d823ceb69f2a98.jpg"
+ },
+ "헤이데이": {
+  "query": [
+   "Hay Day",
+   ""
+  ],
+  "slug": "hay-day",
+  "image": "https://media.rawg.io/media/screenshots/423/423e4613b95924ee000b6883188e3e2e.jpg"
+ },
+ "호라이즌 제로 던": {
+  "query": [
+   "Horizon Zero Dawn",
+   ""
+  ],
+  "slug": "horizon-zero-dawn",
+  "image": "https://media.rawg.io/media/games/b7d/b7d3f1715fa8381a4e780173a197a615.jpg"
+ },
+ "후르츠 닌자 VR 2": {
+  "query": [
+   "Fruit Ninja VR 2",
+   ""
+  ],
+  "slug": "fruit-ninja-vr-2",
+  "image": "https://media.rawg.io/media/screenshots/7e9/7e9c2bab73b98da6871c919f391fb57c.jpg"
+ },
+ "휴먼: 폴 플랫": {
+  "query": [
+   "Human: Fall Flat",
+   ""
+  ],
+  "slug": "human-fall-flat",
+  "image": "https://media.rawg.io/media/games/74d/74dafeb9a442b87b9dd4a1d4a2faa37b.jpg"
+ }
+}

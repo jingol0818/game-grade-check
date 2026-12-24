@@ -1,0 +1,14 @@
+/* 미니앱 프리뷰 전용. styles.css 뒤에 붙어 한 파일로 들어간다. 글꼴은 앱에 내장된 Pretendard를 이름으로만 쓴다. */
+.mini .top{border-bottom:0}
+.mini .top-row{min-height:56px;padding-top:0}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);background:var(--soft);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:8}
+.tabs button{border:0;border-bottom:3px solid transparent;background:none;min-height:46px;font-size:15px;color:var(--sub);padding:0}
+.tabs [aria-selected=true]{color:var(--ink);font-weight:700;border-color:var(--ink)}
+.mini main>section>.finder,.mini main>section>.qtabs{background:var(--soft);margin-left:calc(-1*var(--px));margin-right:calc(-1*var(--px));padding-left:var(--px);padding-right:var(--px)}
+.mini .qtabs{overflow-x:auto;scrollbar-width:none;justify-content:safe center;padding-top:8px}
+.mini .finder{max-width:none;border-bottom:1px solid var(--line)}
+.mini .panel-doc{max-width:1000px;margin:0 auto;padding-top:26px}
+.mini .panel-doc h2{font-size:22px;margin:38px 0 12px}
+.mini .panel-doc h2.t{font-size:28px;margin-top:0}
+.qpick{display:block;width:100%;border:0;border-bottom:1px solid var(--line);background:none;text-align:left;padding:14px 0}
+.qpick b,.qpick small{display:block}

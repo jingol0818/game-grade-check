@@ -1,0 +1,1452 @@
+[
+ {
+  "name": "Genshin Impact",
+  "slug": "genshin-impact-2",
+  "mobile_mentions": 13,
+  "total_mentions": 15,
+  "verdict": "exact",
+  "app": {
+   "trackName": "원신",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉",
+    "어드벤처"
+   ],
+   "averageUserRating": 4.11456,
+   "userRatingCount": 44656,
+   "trackId": 1517783697,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%9B%90%EC%8B%A0/id1517783697?uo=4",
+   "sellerName": "COGNOSPHERE PTE. LTD.",
+   "releaseDate": "2020-09-26T07:00:00Z"
+  }
+ },
+ {
+  "name": "로열 매치",
+  "slug": "로열-매치",
+  "mobile_mentions": 12,
+  "total_mentions": 12,
+  "verdict": "similar",
+  "app": {
+   "trackName": "로얄 매치 (Royal Match)",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "캐주얼",
+    "퍼즐"
+   ],
+   "averageUserRating": 4.73043,
+   "userRatingCount": 153401,
+   "trackId": 1482155847,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%A1%9C%EC%96%84-%EB%A7%A4%EC%B9%98-royal-match/id1482155847?uo=4",
+   "sellerName": "Dream Games Dijital Teknolojiler A.S.",
+   "releaseDate": "2021-02-25T08:00:00Z"
+  }
+ },
+ {
+  "name": "Block Blast!",
+  "slug": "block-blast-2",
+  "mobile_mentions": 10,
+  "total_mentions": 10,
+  "verdict": "similar",
+  "app": {
+   "trackName": "블록 블라스트 (Block Blast)",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "퍼즐",
+    "캐주얼",
+    "엔터테인먼트"
+   ],
+   "averageUserRating": 4.6459,
+   "userRatingCount": 76430,
+   "trackId": 1617391485,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%B8%94%EB%A1%9D-%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%8A%B8-block-blast/id1617391485?uo=4",
+   "sellerName": "ARETIS LIMITED",
+   "releaseDate": "2022-04-03T07:00:00Z"
+  }
+ },
+ {
+  "name": "Honkai: Star Rail",
+  "slug": "honkai-star-rail-2",
+  "mobile_mentions": 10,
+  "total_mentions": 12,
+  "verdict": "exact",
+  "app": {
+   "trackName": "붕괴: 스타레일",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "어드벤처",
+    "롤플레잉"
+   ],
+   "averageUserRating": 3.98167,
+   "userRatingCount": 7637,
+   "trackId": 1599719154,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%B6%95%EA%B4%B4-%EC%8A%A4%ED%83%80%EB%A0%88%EC%9D%BC/id1599719154?uo=4",
+   "sellerName": "COGNOSPHERE PTE. LTD.",
+   "releaseDate": "2023-04-22T07:00:00Z"
+  }
+ },
+ {
+  "name": "Roblox",
+  "slug": "roblox-2",
+  "mobile_mentions": 10,
+  "total_mentions": 14,
+  "verdict": "similar",
+  "app": {
+   "trackName": "로블록스(Roblox)",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "엔터테인먼트",
+    "액션",
+    "어드벤처"
+   ],
+   "averageUserRating": 4.24174,
+   "userRatingCount": 400823,
+   "trackId": 431946152,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%A1%9C%EB%B8%94%EB%A1%9D%EC%8A%A4-roblox/id431946152?uo=4",
+   "sellerName": "Roblox Corporation",
+   "releaseDate": "2011-11-02T06:04:20Z"
+  }
+ },
+ {
+  "name": "브롤스타즈",
+  "slug": "브롤스타즈",
+  "mobile_mentions": 8,
+  "total_mentions": 10,
+  "verdict": "exact",
+  "app": {
+   "trackName": "브롤스타즈",
+   "contentAdvisoryRating": "9+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "캐주얼",
+    "엔터테인먼트",
+    "액션"
+   ],
+   "averageUserRating": 4.46975,
+   "userRatingCount": 523570,
+   "trackId": 1229016807,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%B8%8C%EB%A1%A4%EC%8A%A4%ED%83%80%EC%A6%88/id1229016807?uo=4",
+   "sellerName": "Supercell Oy",
+   "releaseDate": "2018-12-12T08:27:45Z"
+  }
+ },
+ {
+  "name": "도깨비의 세계",
+  "slug": "도깨비의-세계",
+  "mobile_mentions": 8,
+  "total_mentions": 8,
+  "verdict": "exact",
+  "app": {
+   "trackName": "도깨비의세계",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉"
+   ],
+   "averageUserRating": 4.626,
+   "userRatingCount": 5623,
+   "trackId": 6758975161,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%8F%84%EA%B9%A8%EB%B9%84%EC%9D%98%EC%84%B8%EA%B3%84/id6758975161?uo=4",
+   "sellerName": "Kakao Games Corp.",
+   "releaseDate": "2026-10-05T07:00:00Z"
+  }
+ },
+ {
+  "name": "리니지 M",
+  "slug": "리니지-m",
+  "mobile_mentions": 7,
+  "total_mentions": 7,
+  "verdict": "exact",
+  "app": {
+   "trackName": "리니지M",
+   "contentAdvisoryRating": "17+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉",
+    "액션"
+   ],
+   "averageUserRating": 1.95233,
+   "userRatingCount": 4426,
+   "trackId": 1474589366,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%A6%AC%EB%8B%88%EC%A7%80m/id1474589366?uo=4",
+   "sellerName": "NC Corp.",
+   "releaseDate": "2019-09-24T07:00:00Z"
+  }
+ },
+ {
+  "name": "제우스: 오만의 신",
+  "slug": "제우스-오만의-신",
+  "mobile_mentions": 7,
+  "total_mentions": 7,
+  "verdict": "exact",
+  "app": {
+   "trackName": "제우스: 오만의 신",
+   "contentAdvisoryRating": "17+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉"
+   ],
+   "averageUserRating": 3.59266,
+   "userRatingCount": 545,
+   "trackId": 6504389641,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%A0%9C%EC%9A%B0%EC%8A%A4-%EC%98%A4%EB%A7%8C%EC%9D%98-%EC%8B%A0/id6504389641?uo=4",
+   "sellerName": "Com2uS Corp.",
+   "releaseDate": "2026-08-24T07:00:00Z"
+  }
+ },
+ {
+  "name": "Vampire Survivors",
+  "slug": "vampire-survivors-2",
+  "mobile_mentions": 6,
+  "total_mentions": 15,
+  "verdict": "exact",
+  "app": {
+   "trackName": "Vampire Survivors",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "캐주얼",
+    "액션"
+   ],
+   "averageUserRating": 4.65034,
+   "userRatingCount": 1327,
+   "trackId": 6444525702,
+   "trackViewUrl": "https://apps.apple.com/kr/app/vampire-survivors/id6444525702?uo=4",
+   "sellerName": "Poncle Limited",
+   "releaseDate": "2022-12-08T08:00:00Z"
+  }
+ },
+ {
+  "name": "Wuthering Waves",
+  "slug": "wuthering-waves-2",
+  "mobile_mentions": 6,
+  "total_mentions": 6,
+  "verdict": "similar",
+  "app": {
+   "trackName": "명조:워더링 웨이브 · 영원을 밝힐 불씨",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉",
+    "액션"
+   ],
+   "averageUserRating": 4.68661,
+   "userRatingCount": 14372,
+   "trackId": 6475033368,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%AA%85%EC%A1%B0-%EC%9B%8C%EB%8D%94%EB%A7%81-%EC%9B%A8%EC%9D%B4%EB%B8%8C-%EC%98%81%EC%9B%90%EC%9D%84-%EB%B0%9D%ED%9E%90-%EB%B6%88%EC%94%A8/id6475033368?uo=4",
+   "sellerName": "HK KURO GAMES LIMITED",
+   "releaseDate": "2024-05-21T07:00:00Z"
+  }
+ },
+ {
+  "name": "왕자영요",
+  "slug": "왕자영요",
+  "mobile_mentions": 6,
+  "total_mentions": 6,
+  "verdict": "exact",
+  "app": {
+   "trackName": "아너 오브 킹즈",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "액션",
+    "전략"
+   ],
+   "averageUserRating": 4.71288,
+   "userRatingCount": 4890,
+   "trackId": 1619254071,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%95%84%EB%84%88-%EC%98%A4%EB%B8%8C-%ED%82%B9%EC%A6%88/id1619254071?uo=4",
+   "sellerName": "PROXIMA BETA PTE.LIMITED",
+   "releaseDate": "2024-06-20T07:00:00Z"
+  }
+ },
+ {
+  "name": "오딘: 발할라 라이징",
+  "slug": "오딘-발할라-라이징",
+  "mobile_mentions": 6,
+  "total_mentions": 6,
+  "verdict": "exact",
+  "app": {
+   "trackName": "오딘: 발할라 라이징",
+   "contentAdvisoryRating": "17+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "액션",
+    "엔터테인먼트",
+    "롤플레잉"
+   ],
+   "averageUserRating": 4.45977,
+   "userRatingCount": 45655,
+   "trackId": 1520354659,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%98%A4%EB%94%98-%EB%B0%9C%ED%95%A0%EB%9D%BC-%EB%9D%BC%EC%9D%B4%EC%A7%95/id1520354659?uo=4",
+   "sellerName": "Kakao Games Corp.",
+   "releaseDate": "2021-06-27T07:00:00Z"
+  }
+ },
+ {
+  "name": "Marvel Snap",
+  "slug": "marvel-snap-2",
+  "mobile_mentions": 5,
+  "total_mentions": 5,
+  "verdict": "exact",
+  "app": {
+   "trackName": "마블스냅",
+   "contentAdvisoryRating": "9+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "전략",
+    "카드"
+   ],
+   "averageUserRating": 4.79936,
+   "userRatingCount": 8448,
+   "trackId": 1592081003,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%A7%88%EB%B8%94%EC%8A%A4%EB%83%85/id1592081003?uo=4",
+   "sellerName": "Second Dinner Studios Inc.",
+   "releaseDate": "2022-10-18T07:00:00Z"
+  }
+ },
+ {
+  "name": "명일방주",
+  "slug": "명일방주",
+  "mobile_mentions": 5,
+  "total_mentions": 8,
+  "verdict": "exact",
+  "app": {
+   "trackName": "명일방주",
+   "contentAdvisoryRating": "17+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "전략",
+    "카드"
+   ],
+   "averageUserRating": 4.21074,
+   "userRatingCount": 3203,
+   "trackId": 1473903308,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%AA%85%EC%9D%BC%EB%B0%A9%EC%A3%BC/id1473903308?uo=4",
+   "sellerName": "YOSTAR (HONG KONG) LIMITED",
+   "releaseDate": "2020-01-15T08:00:00Z"
+  }
+ },
+ {
+  "name": "일랜시아 모바일",
+  "slug": "일랜시아-모바일",
+  "mobile_mentions": 5,
+  "total_mentions": 5,
+  "verdict": "exact",
+  "app": {
+   "trackName": "일랜시아 모바일",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉",
+    "어드벤처"
+   ],
+   "averageUserRating": 4.49756,
+   "userRatingCount": 2669,
+   "trackId": 6802933822,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%9D%BC%EB%9E%9C%EC%8B%9C%EC%95%84-%EB%AA%A8%EB%B0%94%EC%9D%BC/id6802933822?uo=4",
+   "sellerName": "Game Duo Co.,Ltd.",
+   "releaseDate": "2026-11-25T08:00:00Z"
+  }
+ },
+ {
+  "name": "Zenless Zone Zero",
+  "slug": "zenless-zone-zero-2",
+  "mobile_mentions": 5,
+  "total_mentions": 6,
+  "verdict": "exact",
+  "app": {
+   "trackName": "젠레스 존 제로",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "액션",
+    "롤플레잉"
+   ],
+   "averageUserRating": 4.17736,
+   "userRatingCount": 2853,
+   "trackId": 1606356401,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%A0%A0%EB%A0%88%EC%8A%A4-%EC%A1%B4-%EC%A0%9C%EB%A1%9C/id1606356401?uo=4",
+   "sellerName": "COGNOSPHERE PTE. LTD.",
+   "releaseDate": "2024-07-02T07:00:00Z"
+  }
+ },
+ {
+  "name": "화이트아웃 서바이벌",
+  "slug": "화이트아웃-서바이벌",
+  "mobile_mentions": 5,
+  "total_mentions": 5,
+  "verdict": "exact",
+  "app": {
+   "trackName": "WOS: 화이트아웃 서바이벌",
+   "contentAdvisoryRating": "9+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "전략",
+    "시뮬레이션"
+   ],
+   "averageUserRating": 4.68804,
+   "userRatingCount": 75633,
+   "trackId": 6443575749,
+   "trackViewUrl": "https://apps.apple.com/kr/app/wos-%ED%99%94%EC%9D%B4%ED%8A%B8%EC%95%84%EC%9B%83-%EC%84%9C%EB%B0%94%EC%9D%B4%EB%B2%8C/id6443575749?uo=4",
+   "sellerName": "Century Games Pte. Ltd.",
+   "releaseDate": "2023-02-12T08:00:00Z"
+  }
+ },
+ {
+  "name": "메이플 키우기",
+  "slug": "메이플-키우기",
+  "mobile_mentions": 5,
+  "total_mentions": 5,
+  "verdict": "exact",
+  "app": {
+   "trackName": "메이플 키우기",
+   "contentAdvisoryRating": "4+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉",
+    "어드벤처"
+   ],
+   "averageUserRating": 4.53925,
+   "userRatingCount": 26435,
+   "trackId": 6739616715,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%A9%94%EC%9D%B4%ED%94%8C-%ED%82%A4%EC%9A%B0%EA%B8%B0/id6739616715?uo=4",
+   "sellerName": "NEXON Korea Corporation",
+   "releaseDate": "2025-11-05T08:00:00Z"
+  }
+ },
+ {
+  "name": "템빨: 오버기어드",
+  "slug": "템빨-오버기어드",
+  "mobile_mentions": 5,
+  "total_mentions": 6,
+  "verdict": "exact",
+  "app": {
+   "trackName": "템빨: 오버기어드",
+   "contentAdvisoryRating": "17+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉"
+   ],
+   "averageUserRating": 2.93759,
+   "userRatingCount": 721,
+   "trackId": 6673894896,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%ED%85%9C%EB%B9%A8-%EC%98%A4%EB%B2%84%EA%B8%B0%EC%96%B4%EB%93%9C/id6673894896?uo=4",
+   "sellerName": "NEXON Korea Corporation",
+   "releaseDate": "2026-11-20T08:00:00Z"
+  }
+ },
+ {
+  "name": "AFK 새로운 여정",
+  "slug": "afk-새로운-여정",
+  "mobile_mentions": 4,
+  "total_mentions": 4,
+  "verdict": "exact",
+  "app": {
+   "trackName": "AFK: 새로운 여정",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "어드벤처",
+    "롤플레잉"
+   ],
+   "averageUserRating": 4.85979,
+   "userRatingCount": 21924,
+   "trackId": 1628970855,
+   "trackViewUrl": "https://apps.apple.com/kr/app/afk-%EC%83%88%EB%A1%9C%EC%9A%B4-%EC%97%AC%EC%A0%95/id1628970855?uo=4",
+   "sellerName": "FARLIGHT PTE. LTD.",
+   "releaseDate": "2024-08-08T07:00:00Z"
+  }
+ },
+ {
+  "name": "배틀그라운드 모바일",
+  "slug": "배틀그라운드-모바일",
+  "mobile_mentions": 4,
+  "total_mentions": 5,
+  "verdict": "exact",
+  "app": {
+   "trackName": "배틀그라운드",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "전략",
+    "액션"
+   ],
+   "averageUserRating": 3.76608,
+   "userRatingCount": 177641,
+   "trackId": 1366526331,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%B0%B0%ED%8B%80%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C/id1366526331?uo=4",
+   "sellerName": "KRAFTON Inc",
+   "releaseDate": "2018-05-15T20:49:12Z"
+  }
+ },
+ {
+  "name": "Free Fire",
+  "slug": "free-fire-2",
+  "mobile_mentions": 4,
+  "total_mentions": 4,
+  "verdict": "similar",
+  "app": {
+   "trackName": "Free Fire: Winterlands",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "어드벤처",
+    "액션"
+   ],
+   "averageUserRating": 3.54561,
+   "userRatingCount": 14459,
+   "trackId": 1300146617,
+   "trackViewUrl": "https://apps.apple.com/kr/app/free-fire-winterlands/id1300146617?uo=4",
+   "sellerName": "GARENA INTERNATIONAL I PRIVATE LIMITED",
+   "releaseDate": "2018-01-15T03:31:55Z"
+  }
+ },
+ {
+  "name": "Monopoly Go",
+  "slug": "monopoly-go-2",
+  "mobile_mentions": 4,
+  "total_mentions": 4,
+  "verdict": "similar",
+  "app": {
+   "trackName": "MONOPOLY GO! (모노폴리 GO!)",
+   "contentAdvisoryRating": "9+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "가족",
+    "보드",
+    "엔터테인먼트"
+   ],
+   "averageUserRating": 4.78531,
+   "userRatingCount": 6088,
+   "trackId": 1621328561,
+   "trackViewUrl": "https://apps.apple.com/kr/app/monopoly-go-%EB%AA%A8%EB%85%B8%ED%8F%B4%EB%A6%AC-go/id1621328561?uo=4",
+   "sellerName": "Scopely, Inc.",
+   "releaseDate": "2023-04-11T07:00:00Z"
+  }
+ },
+ {
+  "name": "실버 팰리스",
+  "slug": "실버-팰리스",
+  "mobile_mentions": 4,
+  "total_mentions": 4,
+  "verdict": "exact",
+  "app": {
+   "trackName": "실버 팰리스",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉"
+   ],
+   "averageUserRating": 3.7543,
+   "userRatingCount": 582,
+   "trackId": 6758292278,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%8B%A4%EB%B2%84-%ED%8C%B0%EB%A6%AC%EC%8A%A4/id6758292278?uo=4",
+   "sellerName": "ELEMENTA GAMES PTE. LTD.",
+   "releaseDate": "2026-12-10T08:00:00Z"
+  }
+ },
+ {
+  "name": "마비노기 모바일",
+  "slug": "마비노기-모바일",
+  "mobile_mentions": 4,
+  "total_mentions": 4,
+  "verdict": "exact",
+  "app": {
+   "trackName": "마비노기 모바일",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "캐주얼",
+    "롤플레잉"
+   ],
+   "averageUserRating": 3.26144,
+   "userRatingCount": 8526,
+   "trackId": 1441742921,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0-%EB%AA%A8%EB%B0%94%EC%9D%BC/id1441742921?uo=4",
+   "sellerName": "NEXON Korea Corporation",
+   "releaseDate": "2025-03-24T07:00:00Z"
+  }
+ },
+ {
+  "name": "클래시 로얄",
+  "slug": "클래시-로얄",
+  "mobile_mentions": 3,
+  "total_mentions": 4,
+  "verdict": "similar",
+  "app": {
+   "trackName": "클래시 로얄 (Clash Royale)",
+   "contentAdvisoryRating": "9+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "전략",
+    "엔터테인먼트",
+    "액션"
+   ],
+   "averageUserRating": 4.3408,
+   "userRatingCount": 194321,
+   "trackId": 1053012308,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%ED%81%B4%EB%9E%98%EC%8B%9C-%EB%A1%9C%EC%96%84-clash-royale/id1053012308?uo=4",
+   "sellerName": "Supercell Oy",
+   "releaseDate": "2016-03-02T07:25:45Z"
+  }
+ },
+ {
+  "name": "Stardew Valley",
+  "slug": "stardew-valley-2",
+  "mobile_mentions": 3,
+  "total_mentions": 28,
+  "verdict": "exact",
+  "app": {
+   "trackName": "Stardew Valley",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "￦7,700",
+   "price": 7700.0,
+   "genres": [
+    "게임",
+    "엔터테인먼트",
+    "롤플레잉",
+    "시뮬레이션"
+   ],
+   "averageUserRating": 4.72766,
+   "userRatingCount": 24873,
+   "trackId": 1406710800,
+   "trackViewUrl": "https://apps.apple.com/kr/app/stardew-valley/id1406710800?uo=4",
+   "sellerName": "ConcernedApe LLC",
+   "releaseDate": "2018-10-23T15:26:39Z"
+  }
+ },
+ {
+  "name": "가디언 테일즈",
+  "slug": "가디언-테일즈",
+  "mobile_mentions": 3,
+  "total_mentions": 3,
+  "verdict": "exact",
+  "app": {
+   "trackName": "가디언 테일즈",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉",
+    "엔터테인먼트",
+    "어드벤처"
+   ],
+   "averageUserRating": 4.59039,
+   "userRatingCount": 45619,
+   "trackId": 1515646155,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EA%B0%80%EB%94%94%EC%96%B8-%ED%85%8C%EC%9D%BC%EC%A6%88/id1515646155?uo=4",
+   "sellerName": "KONG STUDIOS INC",
+   "releaseDate": "2020-07-15T07:00:00Z"
+  }
+ },
+ {
+  "name": "Call of Duty: Mobile",
+  "slug": "call-of-duty-mobile-2",
+  "mobile_mentions": 3,
+  "total_mentions": 3,
+  "verdict": "exact",
+  "app": {
+   "trackName": "콜 오브 듀티: 모바일",
+   "contentAdvisoryRating": "17+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "어드벤처",
+    "액션"
+   ],
+   "averageUserRating": 4.24327,
+   "userRatingCount": 25416,
+   "trackId": 1466195505,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%BD%9C-%EC%98%A4%EB%B8%8C-%EB%93%80%ED%8B%B0-%EB%AA%A8%EB%B0%94%EC%9D%BC/id1466195505?uo=4",
+   "sellerName": "PROXIMA BETA PTE.LIMITED",
+   "releaseDate": "2019-09-30T07:00:00Z"
+  }
+ },
+ {
+  "name": "Black Desert Mobile",
+  "slug": "black-desert-mobile",
+  "mobile_mentions": 3,
+  "total_mentions": 3,
+  "verdict": "exact",
+  "app": {
+   "trackName": "검은사막 모바일",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": null,
+   "genres": [
+    "게임",
+    "롤플레잉"
+   ],
+   "averageUserRating": null,
+   "userRatingCount": null,
+   "trackId": null,
+   "trackViewUrl": null,
+   "sellerName": "Pearl Abyss Corp.",
+   "releaseDate": null
+  }
+ },
+ {
+  "name": "승리의 여신: 니케",
+  "slug": "승리의-여신-니케",
+  "mobile_mentions": 3,
+  "total_mentions": 3,
+  "verdict": "exact",
+  "app": {
+   "trackName": "승리의 여신: 니케",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉",
+    "카드"
+   ],
+   "averageUserRating": 4.69041,
+   "userRatingCount": 34834,
+   "trackId": 1585915174,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%8A%B9%EB%A6%AC%EC%9D%98-%EC%97%AC%EC%8B%A0-%EB%8B%88%EC%BC%80/id1585915174?uo=4",
+   "sellerName": "PROXIMA BETA PTE.LIMITED",
+   "releaseDate": "2022-11-02T07:00:00Z"
+  }
+ },
+ {
+  "name": "블루 아카이브",
+  "slug": "블루-아카이브",
+  "mobile_mentions": 3,
+  "total_mentions": 3,
+  "verdict": "exact",
+  "app": {
+   "trackName": "블루 아카이브",
+   "contentAdvisoryRating": "17+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉",
+    "전략"
+   ],
+   "averageUserRating": 4.04329,
+   "userRatingCount": 4990,
+   "trackId": 1571873795,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%B8%94%EB%A3%A8-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C/id1571873795?uo=4",
+   "sellerName": "NEXON Korea Corporation",
+   "releaseDate": "2021-11-07T07:00:00Z"
+  }
+ },
+ {
+  "name": "가십하버: 합성 & 스토리 게임",
+  "slug": "가십하버-합성-스토리-게임",
+  "mobile_mentions": 3,
+  "total_mentions": 3,
+  "verdict": "exact",
+  "app": {
+   "trackName": "가십하버: 합성 & 스토리 게임",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "퍼즐",
+    "캐주얼"
+   ],
+   "averageUserRating": 4.56999,
+   "userRatingCount": 14581,
+   "trackId": 1623318294,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EA%B0%80%EC%8B%AD%ED%95%98%EB%B2%84-%ED%95%A9%EC%84%B1-%EC%8A%A4%ED%86%A0%EB%A6%AC-%EA%B2%8C%EC%9E%84/id1623318294?uo=4",
+   "sellerName": "Microfun Limited",
+   "releaseDate": "2022-06-02T07:00:00Z"
+  }
+ },
+ {
+  "name": "Data Wing",
+  "slug": "data-wing-2",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "DATA WING",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "레이싱",
+    "캐주얼"
+   ],
+   "averageUserRating": 4.89349,
+   "userRatingCount": 338,
+   "trackId": 1206723870,
+   "trackViewUrl": "https://apps.apple.com/kr/app/data-wing/id1206723870?uo=4",
+   "sellerName": "Daniel Vogt",
+   "releaseDate": "2017-08-16T14:21:42Z"
+  }
+ },
+ {
+  "name": "Two Dots",
+  "slug": "two-dots-2",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "Two Dots",
+   "contentAdvisoryRating": "4+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "보드",
+    "퍼즐"
+   ],
+   "averageUserRating": 4.38164,
+   "userRatingCount": 6679,
+   "trackId": 880178264,
+   "trackViewUrl": "https://apps.apple.com/kr/app/two-dots/id880178264?uo=4",
+   "sellerName": "Playdots, Inc.",
+   "releaseDate": "2014-05-29T05:20:35Z"
+  }
+ },
+ {
+  "name": "2048",
+  "slug": "2048",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "2048",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "엔터테인먼트",
+    "퍼즐",
+    "보드"
+   ],
+   "averageUserRating": 4.07907,
+   "userRatingCount": 860,
+   "trackId": 840919914,
+   "trackViewUrl": "https://apps.apple.com/kr/app/2048/id840919914?uo=4",
+   "sellerName": "Ketchapp",
+   "releaseDate": "2014-03-19T02:29:42Z"
+  }
+ },
+ {
+  "name": "Monument Valley 3",
+  "slug": "monument-valley-3-2",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "Monument Valley 3",
+   "contentAdvisoryRating": "4+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "엔터테인먼트",
+    "퍼즐",
+    "어드벤처"
+   ],
+   "averageUserRating": 4.75301,
+   "userRatingCount": 166,
+   "trackId": 6443563379,
+   "trackViewUrl": "https://apps.apple.com/kr/app/monument-valley-3/id6443563379?uo=4",
+   "sellerName": "ustwo Games Ltd",
+   "releaseDate": "2025-12-03T08:00:00Z"
+  }
+ },
+ {
+  "name": "퍼즐앤드래곤",
+  "slug": "퍼즐앤드래곤",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "퍼즐앤드래곤",
+   "contentAdvisoryRating": "4+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "퍼즐",
+    "롤플레잉"
+   ],
+   "averageUserRating": 4.29032,
+   "userRatingCount": 651,
+   "trackId": 588637521,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%ED%8D%BC%EC%A6%90%EC%95%A4%EB%93%9C%EB%9E%98%EA%B3%A4/id588637521?uo=4",
+   "sellerName": "GungHo Online Entertainment, INC.",
+   "releaseDate": "2013-01-21T02:36:26Z"
+  }
+ },
+ {
+  "name": "발라트로",
+  "slug": "발라트로",
+  "mobile_mentions": 2,
+  "total_mentions": 10,
+  "verdict": "exact",
+  "app": {
+   "trackName": "Balatro",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "￦7,800",
+   "price": 7800.0,
+   "genres": [
+    "게임",
+    "전략",
+    "카드"
+   ],
+   "averageUserRating": 4.9554,
+   "userRatingCount": 4418,
+   "trackId": 6502453075,
+   "trackViewUrl": "https://apps.apple.com/kr/app/balatro/id6502453075?uo=4",
+   "sellerName": "Playstack Ltd",
+   "releaseDate": "2024-09-27T07:00:00Z"
+  }
+ },
+ {
+  "name": "리그 오브 레전드: 와일드 리프트",
+  "slug": "리그-오브-레전드-와일드-리프트",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "리그 오브 레전드: 와일드 리프트",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "액션",
+    "전략"
+   ],
+   "averageUserRating": 3.43609,
+   "userRatingCount": 44135,
+   "trackId": 1480616990,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%A6%AC%EA%B7%B8-%EC%98%A4%EB%B8%8C-%EB%A0%88%EC%A0%84%EB%93%9C-%EC%99%80%EC%9D%BC%EB%93%9C-%EB%A6%AC%ED%94%84%ED%8A%B8/id1480616990?uo=4",
+   "sellerName": "Riot Games",
+   "releaseDate": "2020-10-27T07:00:00Z"
+  }
+ },
+ {
+  "name": "연운",
+  "slug": "연운",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "연운",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "액션",
+    "롤플레잉"
+   ],
+   "averageUserRating": 4.40608,
+   "userRatingCount": 362,
+   "trackId": 6472396866,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%97%B0%EC%9A%B4/id6472396866?uo=4",
+   "sellerName": "NETEASE INTERACTIVE ENTERTAINMENT PTE. LTD",
+   "releaseDate": "2025-12-10T08:00:00Z"
+  }
+ },
+ {
+  "name": "Candy Crush Saga",
+  "slug": "candy-crush-saga-2",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "캔디크러쉬사가",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "엔터테인먼트",
+    "퍼즐",
+    "캐주얼"
+   ],
+   "averageUserRating": 4.67056,
+   "userRatingCount": 78164,
+   "trackId": 553834731,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%BA%94%EB%94%94%ED%81%AC%EB%9F%AC%EC%89%AC%EC%82%AC%EA%B0%80/id553834731?uo=4",
+   "sellerName": "King.com Limited",
+   "releaseDate": "2012-11-14T14:41:32Z"
+  }
+ },
+ {
+  "name": "Last War: Survival Game",
+  "slug": "last-war-survival-game",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "라스트 워: 서바이벌",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "카드",
+    "전략"
+   ],
+   "averageUserRating": 4.72703,
+   "userRatingCount": 44862,
+   "trackId": 6448786147,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%9D%BC%EC%8A%A4%ED%8A%B8-%EC%9B%8C-%EC%84%9C%EB%B0%94%EC%9D%B4%EB%B2%8C/id6448786147?uo=4",
+   "sellerName": "FUNFLY PTE. LTD.",
+   "releaseDate": "2023-08-02T07:00:00Z"
+  }
+ },
+ {
+  "name": "에픽세븐",
+  "slug": "에픽세븐",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "에픽세븐",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉"
+   ],
+   "averageUserRating": 4.46469,
+   "userRatingCount": 31448,
+   "trackId": 1322399438,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%97%90%ED%94%BD%EC%84%B8%EB%B8%90/id1322399438?uo=4",
+   "sellerName": "Smilegate, Inc.",
+   "releaseDate": "2018-08-31T15:19:53Z"
+  }
+ },
+ {
+  "name": "스텔라 나이츠: 픽셀 수집형 RPG",
+  "slug": "스텔라-나이츠-픽셀-수집형-rpg",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "스텔라 나이츠: 픽셀 수집형 RPG",
+   "contentAdvisoryRating": "17+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "전략",
+    "롤플레잉"
+   ],
+   "averageUserRating": 4.78562,
+   "userRatingCount": 737,
+   "trackId": 6813002872,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%8A%A4%ED%85%94%EB%9D%BC-%EB%82%98%EC%9D%B4%EC%B8%A0-%ED%94%BD%EC%85%80-%EC%88%98%EC%A7%91%ED%98%95-rpg/id6813002872?uo=4",
+   "sellerName": "cookapps",
+   "releaseDate": "2026-12-03T08:00:00Z"
+  }
+ },
+ {
+  "name": "컴투스프로야구V26",
+  "slug": "컴투스프로야구v26",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "컴투스프로야구V26",
+   "contentAdvisoryRating": "4+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "시뮬레이션",
+    "스포츠",
+    "엔터테인먼트"
+   ],
+   "averageUserRating": 4.52337,
+   "userRatingCount": 43094,
+   "trackId": 1458848044,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%BB%B4%ED%88%AC%EC%8A%A4%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%ACv26/id1458848044?uo=4",
+   "sellerName": "Com2uS Corp.",
+   "releaseDate": "2022-04-03T07:00:00Z"
+  }
+ },
+ {
+  "name": "Albion Online",
+  "slug": "albion-online",
+  "mobile_mentions": 2,
+  "total_mentions": 4,
+  "verdict": "exact",
+  "app": {
+   "trackName": "알비온 온라인",
+   "contentAdvisoryRating": "12+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "액션",
+    "롤플레잉"
+   ],
+   "averageUserRating": 4.73841,
+   "userRatingCount": 6174,
+   "trackId": 1202788573,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%95%8C%EB%B9%84%EC%98%A8-%EC%98%A8%EB%9D%BC%EC%9D%B8/id1202788573?uo=4",
+   "sellerName": "Sandbox Interactive GmbH",
+   "releaseDate": "2021-06-09T07:00:00Z"
+  }
+ },
+ {
+  "name": "MapleStory M",
+  "slug": "maplestory-m",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "메이플스토리M",
+   "contentAdvisoryRating": "4+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉",
+    "엔터테인먼트",
+    "캐주얼"
+   ],
+   "averageUserRating": 4.40686,
+   "userRatingCount": 130196,
+   "trackId": 1133463693,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%A9%94%EC%9D%B4%ED%94%8C%EC%8A%A4%ED%86%A0%EB%A6%ACm/id1133463693?uo=4",
+   "sellerName": "NEXON Korea Corporation",
+   "releaseDate": "2016-10-13T02:45:32Z"
+  }
+ },
+ {
+  "name": "디아블로 이모르탈(Diablo Immortal)",
+  "slug": "디아블로-이모르탈-diablo-immortal",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "디아블로 이모탈",
+   "contentAdvisoryRating": "17+",
+   "formattedPrice": "무료",
+   "price": null,
+   "genres": [
+    "게임",
+    "액션",
+    "롤플레잉"
+   ],
+   "averageUserRating": 4.81044,
+   "userRatingCount": 78085,
+   "trackId": null,
+   "trackViewUrl": null,
+   "sellerName": "Blizzard Entertainment, Inc.",
+   "releaseDate": null
+  }
+ },
+ {
+  "name": "Legend of YMIR",
+  "slug": "legend-of-ymir",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "레전드 오브 이미르",
+   "contentAdvisoryRating": "17+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉"
+   ],
+   "averageUserRating": 2.21856,
+   "userRatingCount": 1002,
+   "trackId": 6502164351,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%A0%88%EC%A0%84%EB%93%9C-%EC%98%A4%EB%B8%8C-%EC%9D%B4%EB%AF%B8%EB%A5%B4/id6502164351?uo=4",
+   "sellerName": "Wemade Co., Ltd.",
+   "releaseDate": "2025-02-19T08:00:00Z"
+  }
+ },
+ {
+  "name": "다크에덴R",
+  "slug": "다크에덴r",
+  "mobile_mentions": 2,
+  "total_mentions": 2,
+  "verdict": "exact",
+  "app": {
+   "trackName": "다크에덴R",
+   "contentAdvisoryRating": "17+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "롤플레잉"
+   ],
+   "averageUserRating": 2.89474,
+   "userRatingCount": 19,
+   "trackId": 6806967283,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EB%8B%A4%ED%81%AC%EC%97%90%EB%8D%B4r/id6806967283?uo=4",
+   "sellerName": "Playworks. Corporation",
+   "releaseDate": "2026-12-21T08:00:00Z"
+  }
+ },
+ {
+  "name": "One Stroke",
+  "slug": "one-stroke",
+  "mobile_mentions": 1,
+  "total_mentions": 1,
+  "verdict": "similar",
+  "app": {
+   "trackName": "One Stroke - 타일 반전 두뇌 퍼즐",
+   "contentAdvisoryRating": "4+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "캐주얼",
+    "퍼즐"
+   ],
+   "averageUserRating": 0,
+   "userRatingCount": 0,
+   "trackId": 6760407195,
+   "trackViewUrl": "https://apps.apple.com/kr/app/one-stroke-%ED%83%80%EC%9D%BC-%EB%B0%98%EC%A0%84-%EB%91%90%EB%87%8C-%ED%8D%BC%EC%A6%90/id6760407195?uo=4",
+   "sellerName": "CyberGame Limited",
+   "releaseDate": "2026-03-13T07:00:00Z"
+  }
+ },
+ {
+  "name": "Flow Free",
+  "slug": "flow-free-2",
+  "mobile_mentions": 1,
+  "total_mentions": 1,
+  "verdict": "exact",
+  "app": {
+   "trackName": "Flow Free",
+   "contentAdvisoryRating": "4+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "엔터테인먼트",
+    "퍼즐",
+    "보드"
+   ],
+   "averageUserRating": 4.78793,
+   "userRatingCount": 1806,
+   "trackId": 526641427,
+   "trackViewUrl": "https://apps.apple.com/kr/app/flow-free/id526641427?uo=4",
+   "sellerName": "Big Duck Games LLC",
+   "releaseDate": "2012-06-07T00:44:26Z"
+  }
+ },
+ {
+  "name": "모뉴먼트 밸리",
+  "slug": "모뉴먼트-밸리",
+  "mobile_mentions": 1,
+  "total_mentions": 1,
+  "verdict": "exact",
+  "app": {
+   "trackName": "Monument Valley",
+   "contentAdvisoryRating": "4+",
+   "formattedPrice": "￦6,600",
+   "price": 6600.0,
+   "genres": [
+    "게임",
+    "퍼즐",
+    "엔터테인먼트",
+    "어드벤처"
+   ],
+   "averageUserRating": 4.68286,
+   "userRatingCount": 1091,
+   "trackId": 728293409,
+   "trackViewUrl": "https://apps.apple.com/kr/app/monument-valley/id728293409?uo=4",
+   "sellerName": "ustwo Games Ltd",
+   "releaseDate": "2014-04-03T07:00:00Z"
+  }
+ },
+ {
+  "name": "클래시 오브 클랜",
+  "slug": "클래시-오브-클랜",
+  "mobile_mentions": 1,
+  "total_mentions": 1,
+  "verdict": "exact",
+  "app": {
+   "trackName": "클래시 오브 클랜",
+   "contentAdvisoryRating": "9+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "액션",
+    "엔터테인먼트",
+    "전략"
+   ],
+   "averageUserRating": 4.72557,
+   "userRatingCount": 123254,
+   "trackId": 529479190,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%ED%81%B4%EB%9E%98%EC%8B%9C-%EC%98%A4%EB%B8%8C-%ED%81%B4%EB%9E%9C/id529479190?uo=4",
+   "sellerName": "Supercell Oy",
+   "releaseDate": "2012-08-02T08:24:58Z"
+  }
+ },
+ {
+  "name": "헤이데이",
+  "slug": "헤이데이",
+  "mobile_mentions": 1,
+  "total_mentions": 1,
+  "verdict": "exact",
+  "app": {
+   "trackName": "헤이데이",
+   "contentAdvisoryRating": "4+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "시뮬레이션",
+    "가족",
+    "엔터테인먼트"
+   ],
+   "averageUserRating": 4.61798,
+   "userRatingCount": 12083,
+   "trackId": 506627515,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%ED%97%A4%EC%9D%B4%EB%8D%B0%EC%9D%B4/id506627515?uo=4",
+   "sellerName": "Supercell Oy",
+   "releaseDate": "2012-06-21T08:10:22Z"
+  }
+ },
+ {
+  "name": "스카이 (게임)",
+  "slug": "스카이-게임",
+  "mobile_mentions": 1,
+  "total_mentions": 1,
+  "verdict": "exact",
+  "app": {
+   "trackName": "SKY - 빛의 아이들",
+   "contentAdvisoryRating": "9+",
+   "formattedPrice": "무료",
+   "price": null,
+   "genres": [
+    "게임",
+    "어드벤처"
+   ],
+   "averageUserRating": null,
+   "userRatingCount": null,
+   "trackId": null,
+   "trackViewUrl": null,
+   "sellerName": "thatgamecompany",
+   "releaseDate": null
+  }
+ },
+ {
+  "name": "Mini Metro",
+  "slug": "mini-metro-2",
+  "mobile_mentions": 1,
+  "total_mentions": 1,
+  "verdict": "exact",
+  "app": {
+   "trackName": "Mini Metro",
+   "contentAdvisoryRating": "4+",
+   "formattedPrice": "￦6,600",
+   "price": 6600.0,
+   "genres": [
+    "게임",
+    "전략",
+    "엔터테인먼트",
+    "시뮬레이션"
+   ],
+   "averageUserRating": 4.87791,
+   "userRatingCount": 15326,
+   "trackId": 837860959,
+   "trackViewUrl": "https://apps.apple.com/kr/app/mini-metro/id837860959?uo=4",
+   "sellerName": "Dinosaur Polo Club Limited",
+   "releaseDate": "2015-12-25T08:00:00Z"
+  }
+ },
+ {
+  "name": "좋은 피자, 위대한 피자",
+  "slug": "좋은-피자-위대한-피자",
+  "mobile_mentions": 1,
+  "total_mentions": 1,
+  "verdict": "exact",
+  "app": {
+   "trackName": "좋은 피자, 위대한 피자",
+   "contentAdvisoryRating": "4+",
+   "formattedPrice": "무료",
+   "price": 0.0,
+   "genres": [
+    "게임",
+    "캐주얼",
+    "음식 및 음료",
+    "시뮬레이션"
+   ],
+   "averageUserRating": 4.73145,
+   "userRatingCount": 115161,
+   "trackId": 911121200,
+   "trackViewUrl": "https://apps.apple.com/kr/app/%EC%A2%8B%EC%9D%80-%ED%94%BC%EC%9E%90-%EC%9C%84%EB%8C%80%ED%95%9C-%ED%94%BC%EC%9E%90/id911121200?uo=4",
+   "sellerName": "TAPBLAZE, LLC",
+   "releaseDate": "2015-03-06T18:33:45Z"
+  }
+ }
+]
