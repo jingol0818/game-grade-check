@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """배포 전 정적 감사. 사용: python3 scripts/qa_audit.py [--site-url 주소]
 
-dist/ 32쪽과 miniapp-preview/를 읽어 데이터·판정·링크·메타 정보를 검사한다.
+dist/의 모든 쪽과 miniapp-preview/를 읽어 데이터·판정·링크·메타 정보를 검사한다.
 기대값은 손으로 적지 않고 빌드와 같은 데이터·규칙에서 계산한다.
 화면 배치와 조작은 브라우저에서 따로 확인한다(docs/phone.md).
 """
@@ -47,7 +47,7 @@ ok("grk_" not in blob, "데이터에 API 키 없음")
 pages = sorted(DIST.rglob("*.html"))
 text = {p: p.read_text(encoding="utf-8") for p in pages}
 ids = {p: set(re.findall(r'\sid="([^"]+)"', s)) for p, s in text.items()}
-ok(len(pages) == 4 + len(QS), f"페이지 수 {len(pages)}")
+ok(len(pages) == 5 + len(QS) + len(DS["games"]), f"페이지 수 {len(pages)}")
 titles, descs = {}, {}
 
 
@@ -83,9 +83,9 @@ for p, s in text.items():
         u = urlsplit(html.unescape(ref))
         if u.scheme or ref.startswith("//"):
             if re.search(r'\ssrc="' + re.escape(ref) + '"', s):
-                ok(ref.startswith(B.RAWG_CROP), f"{rel}: 허용하지 않은 외부 파일 {ref}")
+                ok(ref.startswith(B.RAWG_CROP) or ref == B.FONT_CSS, f"{rel}: 허용하지 않은 외부 파일 {ref}")
             continue
-        target = (p.parent / unquote(u.path)).resolve() if u.path else p
+        target = (DIST / unquote(u.path).lstrip("/") if u.path.startswith("/") else p.parent / unquote(u.path)).resolve() if u.path else p
         if target.is_dir():
             target = target / "index.html"
         ok(target.is_file(), f"{rel}: 링크 {ref}")
@@ -113,7 +113,34 @@ for slug in QS:
         have = [int(x) for x in re.findall(r'data-gi="(\d+)"', got.get(lane, ""))]
         ok(sorted(have) == sorted(x["gi"] for x in want[lane]), f"{slug}: {lane} {len(have)}/{len(want[lane])}")
     arts = re.findall(r'data-gi="\d+"[^>]*href="([^"]+)"|href="([^"]+)"[^>]*data-gi="\d+"', s)
-    ok(arts and all("genrank.com/" in (a or b) for a, b in arts), f"{slug}: 카드의 GenRank 링크")
+    ok(arts and all((a or b).startswith("/g/") for a, b in arts), f"{slug}: 카드의 게임별 쪽 링크")
+    ok(f"/ko-kr/q/{slug}\"" in s, f"{slug}: 질문의 GenRank 링크")
+
+# 4-1. 게임별 쪽: 제목·답·GenRank 링크가 데이터와 같은지
+import enrich  # noqa: E402
+B.search_names(DS)
+WORDS, ADULT = enrich.ai_words(DS, B.load_spike(REPO / "data" / "spike")["bulk"])
+RAW = {(r["question"]["slug"], enrich.ai_name(a["model_id"])): enrich.norm(enrich.clean((a["response_text"] or "").replace("\n", " ")))
+       for r in B.load_spike(REPO / "data" / "spike")["bulk"]["results"] for a in r["responses"]}
+for g in DS["games"]:
+    s = text[DIST / "g" / f'{g["s"]}.html']
+    ok(html.escape(B.game_answer(g)[0]) in s, f'{g["n"]}: 몇 살부터인지')
+    ok(B.ent_url(g) in html.unescape(s), f'{g["n"]}: GenRank 게임 링크')
+    for w in WORDS[g["i"]]:
+        head = enrich.norm(w["t"])[:14]
+        ok(not head or head in RAW[(w["q"], w["ai"])], f'{g["n"]}: 인용이 원문에 없음 — {w["t"][:40]}')
+un = text[DIST / "unsaid.html"]
+ok(f"답변 {len(ADULT)}개, 등급을 알린 답변 {sum(a['rating'] for a in ADULT)}개" in un, "AI가 빠뜨린 말: 숫자")
+ok(un.count("<tr><td><a") == len(ADULT), "AI가 빠뜨린 말: 답변 전체 목록")
+
+# 4-2. 국내 등급 전체 검색 파일
+gi = json.loads((DIST / "data" / "grac" / "index.json").read_text(encoding="utf-8"))
+n_sh = -(-len(gi["rows"]) // gi["shard"])
+ok(len(gi["rows"]) > 30000, "등급 기록 3만 건 이상")
+for k in range(n_sh):
+    f = DIST / "data" / "grac" / f"{k}.json"
+    ok(f.is_file() and len(json.loads(f.read_text(encoding="utf-8"))) == min(gi["shard"], len(gi["rows"]) - k * gi["shard"]), f"등급 기록 묶음 {k}")
+ok(all(0 <= r[1] <= 3 and 0 <= r[2] <= 2 and r[4] < len(gi["ent"]) for r in gi["rows"]), "등급 기록 값")
 
 # 5. sitemap·robots
 sm = re.findall(r"<loc>([^<]+)</loc>", (DIST / "sitemap.xml").read_text(encoding="utf-8"))

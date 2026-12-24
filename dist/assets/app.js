@@ -13,6 +13,7 @@
     });
   }
 
+  D.games.forEach(function (g) { ['gr', 'gt', 'gdate', 'gratno', 'gplat', 'gx', 'ar', 'au', 'sm', 'ge', 'en'].forEach(function (k) { g[k] = g[k] || ''; }); g.gd = g.gd || []; });
   var MODE = APP.getAttribute('data-mode');
   var GRAC_AGE = { '전체이용가': 0, '12세이용가': 12, '15세이용가': 15, '청소년이용불가': 18 };
   var APPLE_AGE = { '전체': 0, '4+': 0, '9+': 9, '12+': 12, '13+': 13, '15+': 15, '16+': 16, '17+': 17, '18+': 18, '19+': 18 };
@@ -23,7 +24,42 @@
   D.ages.forEach(function (a) { AGE[a.key] = a; });
   D.questions.forEach(function (q) { Q[q.slug] = q; });
   var FACT = document.querySelector('.fact').outerHTML;
-  var state = { q: APP.getAttribute('data-question'), age: APP.getAttribute('data-age'), term: '' };
+  var state = { q: APP.getAttribute('data-question'), age: APP.getAttribute('data-age'), term: '', birth: '', ex: [] };
+  var ROOT = MODE === 'q' ? '../' : '';
+
+  // ---- 이 기기에만 저장 ----
+  function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function save(k, v) { try { if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); return true; } catch (e) { return false; } }
+
+  // ---- 생일과 날짜 ----
+  function today() { var d = new Date(); return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+  function parse(b) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(b || '');
+    if (!m) return null;
+    var d = new Date(+m[1], m[2] - 1, +m[3]);
+    return d.getMonth() === m[2] - 1 && d <= today() && d.getFullYear() > 1925 ? d : null;
+  }
+  function turns(n) { var b = parse(state.birth); return new Date(b.getFullYear() + n, b.getMonth(), b.getDate()); }
+  function years() { var n = today().getFullYear() - parse(state.birth).getFullYear(); return turns(n) > today() ? n - 1 : n; }
+  function ymd(d) { return d.getFullYear() + '년 ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일'; }
+  function until(d) {
+    var t = today(), days = Math.round((d - t) / 864e5);
+    if (days <= 0) return '';
+    if (days < 60) return days + '일 남음';
+    var m = (d.getFullYear() - t.getFullYear()) * 12 + d.getMonth() - t.getMonth() - (d.getDate() < t.getDate() ? 1 : 0);
+    return (m >= 12 ? Math.floor(m / 12) + '년 ' : '') + (m % 12 ? m % 12 + '개월 ' : '') + '남음';
+  }
+  // 고른 나이. 생일을 넣었으면 오늘의 만 나이로 센다.
+  function who() {
+    if (!state.birth) return AGE[state.age];
+    var n = years();
+    return { need: n, label: '만 ' + n + '세', crit: '만 ' + n + '세 기준', title: '만 ' + n + '세가 해도 되는 게임' };
+  }
+  // 몇 번째 생일부터 할 수 있는지. 등급을 모르면 -1. build_site.py의 open_age()와 같다.
+  function openAge(g) {
+    if (g.gv === 'exact') return Math.max(GRAC_AGE[g.gr], g.ar ? APPLE_AGE[g.ar] : 0);
+    return g.gv === 'none' && g.ar ? APPLE_AGE[g.ar] : -1;
+  }
 
   // ---- 판정 ----
   function classify(g, need) {
@@ -58,18 +94,20 @@
     return '미확인';
   }
   function note(g, res) {
+    if (state.birth && res.lane === 'block') return ymd(turns(openAge(g))) + '부터';
     if (g.gx) return '버전마다 ' + g.gx;
     if (res.code === 'apple') return 'App Store 표시는 ' + g.ar;
     if (g.gv === 'exact') return g.gd.length ? g.gd.join(' · ') : '내용 표시 없음';
     if (g.gv === 'similar') return '유사한 제목만 있음';
     return '국내 등급 못 찾음' + (g.ar && res.code === 'noneapple' ? ' · App Store ' + g.ar : '');
   }
+  function pageUrl(g) { return MODE === 'mini' ? entUrl(g) : '/g/' + encodeURIComponent(g.s) + '.html'; }
   function entUrl(g) { return D.genrankBase + '/e/' + encodeURIComponent(g.s); }
   function card(gi, count, res, need) {
     var g = D.games[gi];
-    return '<li class="card ' + res.lane + '"><a href="' + esc(entUrl(g)) + '" data-gi="' + gi + '" target="_blank" rel="noopener">' +
+    return '<li class="card ' + res.lane + '"><a href="' + esc(pageUrl(g)) + '" data-gi="' + gi + '">' +
       '<span class="im">' + art(g) + '<span class="bd">' + esc(badge(g, need)) + '</span></span>' +
-      '<b>' + esc(g.n) + '</b><small>' + esc(count) + '</small><small>' + esc(note(g, res)) + '</small></a></li>';
+      '<b>' + esc(g.n) + '</b><small>' + esc(count) + '</small><small' + (state.birth && res.lane === 'block' ? ' class="when"' : '') + '>' + esc(note(g, res)) + '</small></a></li>';
   }
   function section(cls, title, txt, cards) {
     return '<section class="lane" data-lane="' + cls + '"><div class="hd"><h2>' + esc(title) + '</h2>' + (txt ? '<p>' + esc(txt) + '</p>' : '') +
@@ -77,19 +115,28 @@
       '<button type="button" data-mv="-1" aria-label="이전 게임">←</button><button type="button" data-mv="1" aria-label="다음 게임">→</button></div></div>' +
       '<ul class="row">' + cards + '</ul></section>';
   }
-  function laneTitle(lane, age, n) {
-    var t = lane === 'pass' ? AGE[age].title : lane === 'block' ? (age === 'all' ? '나이 제한이 있는 게임' : '아직 안 되는 게임') : '등급을 확인해야 하는 게임';
+  function laneTitle(lane, n) {
+    var t = lane === 'pass' ? who().title : lane === 'block' ? (!state.birth && state.age === 'all' ? '나이 제한이 있는 게임' : '아직 안 되는 게임') : '등급을 확인해야 하는 게임';
     return t + ' ' + n + '개';
   }
-  function lanesHTML(slug, age) {
-    var need = AGE[age].need, L = lanesOf(slug, need), h = '';
+  function excluded(g) { return state.ex.length && g.gd.some(function (d) { return state.ex.indexOf(d) >= 0; }); }
+  function lanesHTML(slug) {
+    var need = who().need, L = lanesOf(slug, need), h = '', hid = 0;
+    LANES.forEach(function (lane) {
+      var n = L[lane].length;
+      L[lane] = L[lane].filter(function (it) { return !excluded(D.games[it.gi]); });
+      hid += n - L[lane].length;
+    });
+    if (state.ex.length) {
+      h += '<p class="exnote">' + esc(state.ex.join(', ')) + ' 표시가 있는 게임 ' + hid + '개를 뺐어요. 국내 등급을 못 찾은 게임은 내용 표시를 알 수 없어 남아 있습니다.</p>';
+    }
     LANES.forEach(function (lane) {
       if (L[lane].length) {
-        h += section(lane, laneTitle(lane, age, L[lane].length), NOTE[lane], L[lane].map(function (it) {
+        h += section(lane, laneTitle(lane, L[lane].length), lane === 'block' && state.birth ? '언제부터 할 수 있는지 날짜로 적었어요' : NOTE[lane], L[lane].map(function (it) {
           return card(it.gi, 'AI ' + it.m + '곳 추천', it.res, need);
         }).join(''));
       } else if (lane === 'pass') {
-        h += '<p class="empty">이 질문에서 AI가 추천한 게임 중에는 ' + esc(AGE[age].label) + ' 기준을 통과한 게임이 없어요. 아래 게임을 누르면 다른 질문에서 찾은 대안이 나옵니다.</p>';
+        h += '<p class="empty">이 질문에서 AI가 추천한 게임 중에는 ' + esc(who().label) + ' 기준을 통과한 게임이 없어요. 아래 게임을 누르면 다른 질문에서 찾은 대안이 나옵니다.</p>';
       }
       if (lane === 'pass') h += FACT;
     });
@@ -103,22 +150,157 @@
   function score(names, t) {
     return names.reduce(function (s, n) { return Math.max(s, n === t ? 3 : n.indexOf(t) === 0 ? 2 : n.indexOf(t) > 0 ? 1 : 0); }, 0);
   }
-  function searchHTML(term, age) {
-    var need = AGE[age].need, t = norm(term), hits = [], pts = {};
+  function find(term) {
+    var t = norm(term), hits = [], pts = {};
     if (t) INDEX.forEach(function (n, i) { if ((pts[i] = score(n, t))) hits.push(i); });
-    if (!hits.length) {
-      return '<p class="empty">‘' + esc(term) + '’은(는) AI가 추천한 게임 ' + D.games.length + '개에 없어요. ' +
-        '<a href="https://www.grac.or.kr/" target="_blank" rel="noopener">게임물관리위원회에서 직접 찾아보기 ↗</a> <button type="button" class="linklike" data-clear>검색 지우기</button></p>';
-    }
     hits.sort(function (a, b) { return pts[b] - pts[a] || D.games[b].m - D.games[a].m || a - b; });
-    var rank = { pass: '해도 되는', block: '아직 안 되는', check: '확인할' }, c = { pass: 0, block: 0, check: 0 };
-    var cards = hits.map(function (i) {
-      var res = classify(D.games[i], need);
-      c[res.lane]++;
-      return card(i, 'AI 답변 ' + D.games[i].m + '번 등장', res, need);
-    }).join('');
-    var sum = LANES.filter(function (k) { return c[k]; }).map(function (k) { return rank[k] + ' 게임 ' + c[k] + '개'; }).join(', ');
-    return section('find', '‘' + term + '’ 검색 결과 ' + hits.length + '개', AGE[age].crit + '으로 ' + sum, cards).replace('<div class="ar">', '<div class="ar"><button type="button" class="all" data-clear>검색 지우기</button>');
+    return { list: hits, best: hits.length && pts[hits[0]] === 3 ? hits[0] : -1 };
+  }
+  function searchHTML(term) {
+    var a = who(), hits = find(term).list, bar = '<button type="button" class="all" data-clear>검색 지우기</button>', h;
+    if (!hits.length) {
+      h = '<p class="empty">‘' + esc(term) + '’ 게임은 AI가 추천한 ' + D.games.length + '개에 없어요. <button type="button" class="linklike" data-clear>검색 지우기</button></p>';
+    } else {
+      var word = { pass: '해도 되는', block: '아직 안 되는', check: '확인할' }, c = { pass: 0, block: 0, check: 0 };
+      var cards = hits.map(function (i) {
+        var res = classify(D.games[i], a.need);
+        c[res.lane]++;
+        return card(i, 'AI 답변 ' + D.games[i].m + '번 등장', res, a.need);
+      }).join('');
+      var sum = LANES.filter(function (k) { return c[k]; }).map(function (k) { return word[k] + ' 게임 ' + c[k] + '개'; }).join(', ');
+      h = section('find', 'AI가 추천한 게임에서 ' + hits.length + '개', a.crit + '으로 ' + sum, cards).replace('<div class="ar">', '<div class="ar">' + bar);
+    }
+    return h + '<section class="grac" id="grac" aria-live="polite"></section>';
+  }
+
+  // ---- 국내 등급 전체 기록 찾기: 이름을 칠 때만 불러온다 ----
+  var GP = ['PC', '모바일', '콘솔'], GR = ['전체', '12세', '15세', '청불'], GA = [0, 12, 15, 18];
+  var grac = { data: null, job: null, shard: {}, more: 0, term: '' };
+  function getJSON(name) {
+    return fetch(ROOT + 'data/grac/' + name).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
+  function gracLoad() {
+    if (!grac.job) {
+      grac.job = getJSON('index.json').then(function (j) {
+        j.key = j.rows.map(function (r) { return norm(r[0]); });
+        grac.data = j;
+      });
+      grac.job.catch(function () { grac.job = null; });
+    }
+    return grac.job;
+  }
+  var GRAC_LINK = '<a href="https://www.grac.or.kr/" target="_blank" rel="noopener">게임물관리위원회에서 직접 찾기 ↗</a>';
+  function gracBox(html) { var b = $('grac'); if (b) b.innerHTML = '<h2>국내 등급 기록 전체에서</h2>' + html; }
+  function gracSearch(term) {
+    if (MODE === 'mini') { gracBox('<p class="p">이 화면에서는 AI가 추천한 게임만 찾을 수 있어요. ' + GRAC_LINK + '</p>'); return; }
+    if (norm(term).length < 2) { gracBox('<p class="p">두 글자 이상 적으면 AI가 추천하지 않은 게임도 찾아 드려요.</p>'); return; }
+    if (grac.data) { gracShow(term); return; }
+    gracBox('<p class="p">등급 기록을 불러오고 있어요…</p>');
+    var slow = setTimeout(function () { if (!grac.data) gracBox('<p class="p">인터넷이 느려서 오래 걸리고 있어요. 위의 AI 추천 게임은 먼저 볼 수 있습니다.</p>'); }, 5000);
+    gracLoad().then(function () { clearTimeout(slow); if (state.term) gracShow(state.term); }, function () {
+      clearTimeout(slow);
+      gracBox('<p class="p">등급 기록을 불러오지 못했어요. <button type="button" class="linklike" data-retry>다시 불러오기</button> ' + GRAC_LINK + '</p>');
+    });
+  }
+  function gracGroups(term) {
+    var ts = [norm(term)], best = find(term).best, by = {}, out = [];
+    // '배그', '마크'처럼 줄임말로 찾으면 정식 이름으로도 찾는다
+    if (best >= 0) INDEX[best].forEach(function (n) { if (n.length > 3 && ts.indexOf(n) < 0) ts.push(n); });
+    grac.data.key.forEach(function (k, i) {
+      var p = Math.max.apply(null, ts.map(function (t) { return k === t ? 3 : k.indexOf(t) === 0 ? 2 : k.indexOf(t) > 0 ? 1 : 0; }));
+      if (!p) return;
+      if (!by[k]) { by[k] = { p: p, at: [] }; out.push(by[k]); }
+      by[k].at.push(i);
+    });
+    return out.sort(function (a, b) { return b.p - a.p || b.at.length - a.at.length || a.at[0] - b.at[0]; });
+  }
+  function gracShow(term) {
+    if (grac.term !== term) { grac.term = term; grac.more = 10; }
+    var g = gracGroups(term), R = grac.data.rows, a = who();
+    if (!g.length) {
+      gracBox('<p class="empty">국내 등급 기록에도 이 이름이 없어요. 로블록스나 브롤스타즈처럼 구글·애플이 직접 등급을 매긴 게임은 이 기록에 나오지 않습니다. 앱 스토어의 설치 화면에 적힌 등급을 확인하세요. ' + GRAC_LINK + '</p>');
+      return;
+    }
+    gracBox('<p class="p">AI 추천과 상관없이 게임물관리위원회에 등록된 이름 ' + g.length + '개입니다. 이름이 같아도 다른 게임일 수 있으니 회사와 기종을 확인하세요.</p><ul class="glist">' +
+      g.slice(0, grac.more).map(function (x) {
+        var rs = {}, first = R[x.at[0]];
+        x.at.forEach(function (i) { rs[R[i][1]] = 1; });
+        var ks = Object.keys(rs).map(Number).sort(), okN = x.at.filter(function (i) { return GA[R[i][1]] <= a.need; }).length;
+        var say = okN === x.at.length ? a.label + ' 등급 안' : okN ? '버전마다 달라요' : a.label + '에는 아직';
+        return '<li><details data-rows="' + x.at.join(',') + '"><summary><span><b>' + esc(first[0]) + '</b><small>' + esc([GP[first[2]], first[3] + '년', grac.data.ent[first[4]]].join(' · ')) + (x.at.length > 1 ? ' 외 ' + (x.at.length - 1) + '건' : '') + '</small></span>' +
+          '<span class="gsay">' + ks.map(function (k) { return '<span class="rate ' + ['', '', 'g-warn', 'g-block'][k] + '">' + GR[k] + '</span>'; }).join('') + '<small>' + esc(say) + '</small></span></summary><div class="gbody"></div></details></li>';
+      }).join('') + '</ul>' + (g.length > grac.more ? '<p class="more"><button type="button" class="linklike" data-gmore>이름 더 보기</button></p>' : ''));
+  }
+  function gracOpen(el) {
+    var body = el.querySelector('.gbody'), at = el.getAttribute('data-rows').split(',').map(Number), J = grac.data, S = J.shard;
+    if (body.innerHTML) return;
+    var table = '<ul class="grecs">' + at.slice(0, 12).map(function (i) {
+      var r = J.rows[i];
+      return '<li><span class="rate ' + ['', '', 'g-warn', 'g-block'][r[1]] + '">' + GR[r[1]] + '</span> ' + esc([GP[r[2]], r[3] + '년', J.ent[r[4]], J.genre[r[5]], J.desc[r[6]]].filter(Boolean).join(' · ')) + '</li>';
+    }).join('') + '</ul>' + (at.length > 12 ? '<p class="p">기록 ' + at.length + '건 중 최근 12건입니다.</p>' : '');
+    body.innerHTML = '<p class="p">게임 설명을 불러오고 있어요…</p>' + table;
+    var k = Math.floor(at[0] / S);
+    (grac.shard[k] || (grac.shard[k] = getJSON(k + '.json'))).then(function (rows) {
+      var d = rows[at[0] % S];
+      body.innerHTML = '<p>' + esc(d[0] || '등록된 게임 설명이 없어요.') + '</p>' + table + '<p class="p">가장 최근 기록: ' + esc(d[2] + (d[1] ? ', ' + d[1] : '')) + '. 출처: 게임물관리위원회</p>';
+    }, function () { grac.shard[k] = null; body.innerHTML = '<p class="p">게임 설명은 불러오지 못했어요. 등급 기록은 아래와 같습니다.</p>' + table; });
+  }
+
+  // ---- 기다리는 게임 ----
+  function waits() { return (load('gg-wait') || '').split('|').map(function (s) { return D.games.filter(function (g) { return g.s === s; })[0]; }).filter(Boolean); }
+  function toggleWait(g) {
+    var l = waits().map(function (x) { return x.s; }), i = l.indexOf(g.s);
+    if (i >= 0) l.splice(i, 1); else l.push(g.s);
+    return save('gg-wait', l.join('|'));
+  }
+  function drawWait() {
+    var w = waits(), box = $('wait');
+    box.hidden = !w.length;
+    if (!w.length) { box.innerHTML = ''; return; }
+    w.sort(function (a, b) { return openAge(a) - openAge(b); });
+    box.innerHTML = '<div class="hd"><h2>기다리는 게임 ' + w.length + '개</h2><p>이 기기에 저장돼 있어요</p></div><ul class="wlist">' + w.map(function (g) {
+      var n = openAge(g), txt, sub = '';
+      if (state.birth) { var d = turns(n); sub = until(d); txt = sub ? ymd(d) : '이제 할 수 있어요'; } else txt = '만 ' + n + '번째 생일부터';
+      return '<li><button type="button" class="wn" data-gi="' + g.i + '"><span class="im">' + art(g) + '</span><span><b>' + esc(g.n) + '</b><small>' + esc(txt) + (sub ? ', ' + esc(sub) : '') + '</small></span></button>' +
+        '<button type="button" class="x2" data-unwait="' + g.i + '" aria-label="' + esc(g.n) + ' 목록에서 빼기">×</button></li>';
+    }).join('') + '</ul>' + (state.birth ? '' : '<p class="p"><button type="button" class="linklike" data-askbirth>아이 생일을 넣으면 날짜로 바뀌어요</button></p>');
+  }
+  function ics(g) {
+    function f(d) { return d.getFullYear() + ('0' + (d.getMonth() + 1)).slice(-2) + ('0' + d.getDate()).slice(-2); }
+    var d = turns(openAge(g)), e = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1);
+    var body = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//game-grade-check//KO', 'BEGIN:VEVENT', 'UID:' + g.i + '-' + f(d) + '@game-grade-check', 'DTSTAMP:' + f(today()) + 'T000000Z',
+      'DTSTART;VALUE=DATE:' + f(d), 'DTEND;VALUE=DATE:' + f(e), 'SUMMARY:' + g.n.replace(/([,;\\])/g, '\\$1') + ' 할 수 있는 날', 'URL:' + D.site + '/g/' + encodeURIComponent(g.s) + '.html', 'END:VEVENT', 'END:VCALENDAR', ''].join('\r\n');
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([body], { type: 'text/calendar;charset=utf-8' }));
+    a.download = 'game-day.ics';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 5000);
+  }
+
+  // ---- 보낼 말 ----
+  function replyText(g, res, alts) {
+    var names = alts.slice(0, 2).map(function (i) { return '「' + D.games[i].n + '」'; }).join(', '), n = openAge(g);
+    var t = '「' + g.n + '」 찾아봤어. ';
+    if (res.lane === 'pass') return t + '국내 등급이 ' + g.gr + '라서 해도 돼. 게임 안에서 돈을 쓰는 건 먼저 물어보고 하자.';
+    if (res.lane === 'check') return t + '아직 등급을 확인하지 못했어. 설치 화면에 적힌 나이 등급을 찍어서 보내 줄래?' + (names ? ' 기다리는 동안 ' + names + ' 먼저 봐도 좋아.' : '');
+    return t + (g.gv === 'exact' ? '국내 등급이 ' + g.gr + '라서 ' : 'App Store 등급이 ' + g.ar + '라서 ') + (state.birth ? ymd(turns(n)) : '만 ' + n + '번째 생일') + '부터 할 수 있어.' + (names ? ' 그때까지 ' + names + ' 중에서 골라 볼래?' : '');
+  }
+  function kid() { return !state.birth && state.age === 'all' ? '어린아이' : who().label.replace(/^(\d)/, '만 $1').replace(' 이상', '') + ' 아이'; }
+  function askGame(g) {
+    return kid() + '가 「' + g.n + '」 게임을 하고 싶어 해. 한국 이용등급과 그 등급을 받은 이유, 게임 안에서 돈을 쓰게 되는 부분과 확률형 아이템, 모르는 사람과 채팅할 수 있는지를 출처와 함께 알려 줘. 이 나이에 맞지 않으면 비슷한 게임 3개를 한국 이용등급과 같이 추천해 줘.';
+  }
+  function askAgain() {
+    return kid() + '가 할 게임을 찾고 있어. ' + Q[state.q].text + ' 한국 이용등급이 아이 나이에 맞는 게임만 고르고, 게임마다 이용등급, 결제와 채팅이 있는지, 확인한 출처를 함께 적어 줘.';
+  }
+  function copy(btn, text) {
+    function done(ok) {
+      var old = btn.getAttribute('data-t') || btn.textContent;
+      btn.setAttribute('data-t', old);
+      btn.textContent = ok ? '복사했어요' : '글을 길게 눌러 복사하세요';
+      setTimeout(function () { btn.textContent = old; }, 2200);
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    else done(false);
   }
 
   // ---- 그리기 ----
@@ -144,12 +326,12 @@
   }
   function clearFind() { state.term = ''; $('find').value = ''; render(); $('find').focus(); }
   function render(first) {
-    var q = Q[state.q], a = AGE[state.age];
+    var q = Q[state.q], a = who();
     $('v-age').textContent = a.label;
     $('v-q').textContent = q.text;
     $('q-text').textContent = q.text;
     $('q-genrank').href = D.genrankBase + '/q/' + encodeURIComponent(q.slug);
-    all('[data-age]').forEach(function (b) { if (b.tagName === 'BUTTON') b.setAttribute('aria-pressed', String(b.getAttribute('data-age') === state.age)); });
+    all('[data-age]').forEach(function (b) { if (b.tagName === 'BUTTON') b.setAttribute('aria-pressed', String(!state.birth && b.getAttribute('data-age') === state.age)); });
     all('[data-q]').forEach(function (b) {
       var on = b.getAttribute('data-q') === state.q;
       if (b.tagName === 'BUTTON') b.setAttribute('aria-pressed', String(on));
@@ -158,7 +340,12 @@
     });
     var qline = document.querySelector('.qline');
     qline.hidden = !!state.term;
-    $('lanes').innerHTML = state.term ? searchHTML(state.term, state.age) : lanesHTML(state.q, state.age);
+    $('lanes').innerHTML = state.term ? searchHTML(state.term) : lanesHTML(state.q);
+    if (state.term) gracSearch(state.term);
+    document.querySelector('.exs').hidden = $('again').hidden = !!state.term;
+    $('again-t').textContent = askAgain();
+    all('[data-ex]').forEach(function (b) { b.setAttribute('aria-pressed', String(state.ex.indexOf(b.getAttribute('data-ex')) >= 0)); });
+    drawWait();
     mixed(a.need);
     wire();
     if (first) return;
@@ -167,8 +354,10 @@
     if (MODE !== 'mini' && window.history.replaceState) {
       var p = new URLSearchParams(location.search);
       if (MODE === 'home') p.set('q', state.q);
-      p.set('age', state.age);
+      if (state.birth) p.delete('age'); else p.set('age', state.age);
       if (state.term) p.set('find', state.term); else p.delete('find');
+      if (state.ex.length) p.set('ex', state.ex.join(',')); else p.delete('ex');
+      p.delete('game');
       try { history.replaceState(null, '', location.pathname + '?' + p + location.hash); } catch (e) { /* file:// */ }
     }
   }
@@ -179,6 +368,29 @@
     }
     state.q = slug; state.term = ''; $('find').value = '';
     render();
+  }
+
+  // ---- 생일 고르기 ----
+  function drawBirth() {
+    var box = document.querySelector('[data-birth]'), b = state.birth.split('-'), y = today().getFullYear();
+    function sel(name, unit, from, to, v) {
+      var o = '<option value="">' + unit + '</option>';
+      for (var i = from; from < to ? i <= to : i >= to; i += from < to ? 1 : -1) o += '<option' + (+v === i ? ' selected' : '') + ' value="' + i + '">' + i + unit + '</option>';
+      return '<select data-b="' + name + '" aria-label="태어난 ' + unit + '">' + o + '</select>';
+    }
+    box.innerHTML = sel('y', '년', y, y - 19, b[0]) + sel('m', '월', 1, 12, b[1]) + sel('d', '일', 1, 31, b[2]) + '<p class="berr" role="alert"></p>' +
+      (state.birth ? '<button type="button" class="linklike" data-nobirth>생일 지우기</button>' : '');
+  }
+  function onBirth() {
+    var v = {};
+    all('[data-b]').forEach(function (s) { v[s.getAttribute('data-b')] = s.value; });
+    if (!v.y || !v.m || !v.d) return;
+    var b = v.y + '-' + ('0' + v.m).slice(-2) + '-' + ('0' + v.d).slice(-2);
+    if (!parse(b)) { document.querySelector('.berr').textContent = '없는 날짜이거나 오늘보다 뒤예요. 다시 골라 주세요.'; return; }
+    state.birth = b;
+    save('gg-birth', b);
+    pop(); drawBirth(); render(); $('seg-age').focus();
+    if (dlg.gi !== undefined && dlg.back) { dlg.back = 0; show(dlg.gi); }
   }
 
   // ---- 고르기 창 ----
@@ -227,37 +439,64 @@
     return { from: '다른 질문에서', list: list.slice(0, 3) };
   }
   function plat(p) { return p.replace('비디오 게임', '콘솔').replace('PC/온라인 게임', 'PC').replace('온라인 게임', 'PC 온라인').replace(' 게임', ''); }
+  function fold(title, body) { return '<details class="fold"><summary>' + title + '</summary><div>' + body + '</div></details>'; }
   function show(gi) {
-    var g = D.games[gi], a = AGE[state.age], res = classify(g, a.need), h = '';
-    var verdict = { pass: '해도 돼요', block: '아직 안 돼요', check: '설치 전에 확인하세요' }[res.lane];
+    var g = D.games[gi], a = who(), res = classify(g, a.need), n = openAge(g), h = '';
+    var verdict = { pass: '해도 돼요', block: '만 ' + n + '번째 생일부터 할 수 있어요', check: '설치 전에 확인하세요' }[res.lane], left = '';
+    if (res.lane === 'block' && state.birth) { verdict = ymd(turns(n)) + '부터 할 수 있어요'; left = until(turns(n)); }
     var inQ = (D.qgames[state.q] || []).filter(function (p) { return p[0] === gi; })[0];
+    var alt = alternatives(gi, a.need), isAdult = g.gr === '청소년이용불가' && g.gv === 'exact';
+    dlg.gi = gi;
     h += '<div class="im">' + art(g) + '<button type="button" class="x" data-close aria-label="닫기">×</button></div><div class="dt">';
-    h += '<h2 id="dlg-h">' + esc(g.n) + '</h2><p class="vd ' + res.lane + '"><b>' + verdict + '</b> ' + esc(why(g, res, a.crit)) + '</p><dl>';
-    h += '<dt>국내 등급</dt><dd>' + (g.gv === 'exact' ? esc(g.gr) + '<small>' + esc([plat(g.gplat), g.gdate, g.gratno].filter(Boolean).join(' · ')) + '</small>' : g.gv === 'similar' ? '유사한 제목만 있음' : '찾지 못함') + '</dd>';
+    h += '<h2 id="dlg-h">' + esc(g.n) + '</h2><p class="vd ' + res.lane + '"><b>' + esc(verdict) + '</b>' + (left ? '<span class="left">' + esc(left) + '</span>' : '') + '</p>';
+    h += '<p>' + esc(why(g, res, a.crit)) + (n === 18 ? ' 만 18세라도 고등학생이면 졸업한 뒤부터예요.' : '') + '</p>';
+    if (res.lane === 'block') {
+      var on = waits().indexOf(g) >= 0;
+      h += '<div class="acts"><button type="button" data-wait="' + gi + '" aria-pressed="' + on + '">' + (on ? '기다리는 중' : '기다리는 목록에 넣기') + '</button>' +
+        (state.birth ? '<button type="button" data-ics="' + gi + '">달력에 넣기</button>' : '<button type="button" data-askbirth>생일 넣고 날짜 보기</button>') + '</div>';
+    }
+    if (g.sm) h += '<p class="sm">' + esc(g.sm) + '</p>';
+    h += '<dl><dt>국내 등급</dt><dd>' + (g.gv === 'exact' ? esc(g.gr) + '<small>' + esc([plat(g.gplat), g.gdate, g.gratno].filter(Boolean).join(' · ')) + '</small>' : g.gv === 'similar' ? '유사한 제목만 있음' : '찾지 못함<small>구글·애플이 직접 등급을 매긴 게임은 국내 기록에 없을 수 있어요</small>') + '</dd>';
     if (g.gv === 'exact') h += '<dt>내용 표시</dt><dd>' + esc(g.gd.join(', ') || '없음') + '</dd>';
     h += '<dt>App Store</dt><dd>' + (g.ar ? (g.au ? '<a href="' + esc(g.au) + '" target="_blank" rel="noopener">' + esc(g.ar) + ' ↗</a>' : esc(g.ar)) : '미확인') + '</dd>';
+    if (g.gv === 'exact' && (g.ge || g.en)) h += '<dt>장르와 회사</dt><dd>' + esc([g.ge, g.en].filter(Boolean).join(' · ')) + '</dd>';
     h += '<dt>AI 추천</dt><dd>' + (inQ ? '이 질문에서 6곳 중 ' + inQ[1] + '곳' : '질문 28개의 답변에서 ' + g.m + '번 등장') + '</dd></dl>';
-    if (res.lane !== 'pass') {
-      var alt = alternatives(gi, a.need);
-      if (alt.list.length) {
-        h += '<h3>대신 할 만한 게임</h3><p class="alt-src">' + esc(alt.from) + ' AI가 추천했고 ' + esc(a.crit) + '을 통과했어요.</p><div class="alts">' +
-          alt.list.map(function (i) {
-            var x = D.games[i];
-            return '<button type="button" data-gi="' + i + '"><span class="im">' + art(x) + '</span><b>' + esc(x.n) + '</b><small>' + RATE[x.gr] + '</small></button>';
-          }).join('') + '</div>';
-      }
+    if (g.w) {
+      h += '<h3>AI는 이렇게 권했어요</h3><ul class="words">' + g.w.slice(0, 2).map(function (w) {
+        var q = D.questions[w[1]];
+        return '<li><p>' + esc(w[2]) + '</p><small><b>' + esc(w[0]) + '</b> <a href="' + D.genrankBase + '/q/' + encodeURIComponent(q.slug) + '" target="_blank" rel="noopener">「' + esc(q.text) + '」 답변 원문 ↗</a></small></li>';
+      }).join('') + '</ul>';
+      if (isAdult) h += '<p class="not"><b>빠뜨린 말</b> 국내 등급은 청소년이용불가' + (g.gd.length ? ' (내용 표시: ' + esc(g.gd.join(', ')) + ')' : '') + '</p>';
     }
-    h += '<a class="cta" href="' + esc(entUrl(g)) + '" target="_blank" rel="noopener">GenRank에서 AI 추천 기록 보기 ↗</a>';
-    if (g.img) h += '<p class="credit">게임 이미지: <a href="https://rawg.io/games/' + esc(g.rs) + '" target="_blank" rel="noopener">RAWG ↗</a></p>';
-    h += '</div>';
+    if (res.lane !== 'pass' && alt.list.length) {
+      h += '<h3>대신 할 만한 게임</h3><p class="alt-src">' + esc(alt.from) + ' AI가 추천했고 ' + esc(a.crit) + '을 통과했어요.</p><div class="alts">' +
+        alt.list.map(function (i) {
+          var x = D.games[i];
+          return '<button type="button" data-gi="' + i + '"><span class="im">' + art(x) + '</span><b>' + esc(x.n) + '</b><small>' + RATE[x.gr] + '</small></button>';
+        }).join('') + '</div>';
+    }
+    h += fold('아이에게 보낼 답장', '<p class="copy" id="c-reply">' + esc(replyText(g, res, alt.list)) + '</p><button type="button" class="cbtn" data-copy="c-reply">답장 복사</button>' +
+      (navigator.share ? ' <button type="button" class="cbtn" data-share="c-reply">보내기</button>' : ''));
+    h += fold('AI에게 다시 물어볼 말', '<p class="copy" id="c-ask">' + esc(askGame(g)) + '</p><button type="button" class="cbtn" data-copy="c-ask">질문 복사</button>');
+    h += fold('설치하기 전에 부모가 볼 것', '<ul class="bul"><li>앱 스토어에서 결제할 때마다 비밀번호를 묻게 했나요?</li><li>모르는 사람의 채팅과 친구 요청을 끌 수 있나요?</li><li>확률형 아이템이나 광고가 있나요?</li><li>하루에 얼마나 할지 아이와 정했나요?</li></ul>');
+    h += '<a class="cta" href="' + esc(pageUrl(g)) + '"' + (MODE === 'mini' ? ' target="_blank" rel="noopener">GenRank에서 AI 추천 기록 보기 ↗' : '>이 게임 기록 모두 보기') + '</a>';
+    h += '<p class="credit">' + (MODE === 'mini' ? '' : '<a href="' + esc(entUrl(g)) + '" target="_blank" rel="noopener">GenRank 추천 기록 ↗</a> ') + '측정 주 ' + D.week +
+      (g.img ? ' · 이미지 <a href="https://rawg.io/games/' + esc(g.rs) + '" target="_blank" rel="noopener">RAWG ↗</a>' : '') + '</p></div>';
     dlg.innerHTML = h;
     if (!dlg.open) dlg.showModal();
     dlg.scrollTop = 0;
+  }
+  function askBirth() {
+    if (dlg.open) { dlg.back = 1; dlg.close(); }
+    if (window.GG_TAB) window.GG_TAB('check');
+    if ($('pop-age').hidden) pop('age');
+    $('pop-age').querySelector('select').focus();
   }
 
   // ---- 이벤트 ----
   document.addEventListener('click', function (e) {
     var t = e.target, el;
+    if ((el = t.closest('[data-askbirth]'))) { askBirth(); return; }
     if (t === dlg || t.closest('[data-close]')) { dlg.close(); return; }
     if (!t.closest('.pill') && all('.pop').some(function (p) { return !p.hidden; })) {
       pop();
@@ -266,10 +505,29 @@
     var menu = document.querySelector('.menu[open]');
     if (menu && !t.closest('.menu')) menu.open = false;
     if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+    if ((el = t.closest('[data-unwait]'))) { toggleWait(D.games[+el.getAttribute('data-unwait')]); drawWait(); return; }
+    if ((el = t.closest('[data-wait]'))) {
+      if (!toggleWait(D.games[+el.getAttribute('data-wait')])) { el.textContent = '이 브라우저에는 저장할 수 없어요'; return; }
+      var on = el.getAttribute('aria-pressed') !== 'true';
+      el.setAttribute('aria-pressed', String(on));
+      el.textContent = on ? '기다리는 중' : '기다리는 목록에 넣기';
+      drawWait(); return;
+    }
+    if ((el = t.closest('[data-ics]'))) { ics(D.games[+el.getAttribute('data-ics')]); return; }
+    if ((el = t.closest('[data-copy]'))) { copy(el, $(el.getAttribute('data-copy')).textContent); return; }
+    if ((el = t.closest('[data-share]'))) { navigator.share({ text: $(el.getAttribute('data-share')).textContent }).catch(function () { /* 취소 */ }); return; }
+    if ((el = t.closest('[data-ex]'))) {
+      var x = el.getAttribute('data-ex'), k = state.ex.indexOf(x);
+      if (k >= 0) state.ex.splice(k, 1); else state.ex.push(x);
+      render(); return;
+    }
+    if (t.closest('[data-nobirth]')) { state.birth = ''; save('gg-birth', ''); drawBirth(); render(); return; }
+    if (t.closest('[data-retry]')) { gracSearch(state.term); return; }
+    if (t.closest('[data-gmore]')) { grac.more += 20; gracShow(state.term); return; }
     if ((el = t.closest('[data-gi]'))) { e.preventDefault(); show(+el.getAttribute('data-gi')); return; }
     if ((el = t.closest('button[data-age]'))) {
       state.age = el.getAttribute('data-age');
-      try { localStorage.setItem('gg-age', state.age); } catch (err) { /* 저장 불가 */ }
+      state.birth = ''; save('gg-birth', ''); drawBirth(); save('gg-age', state.age);
       pop(); $('seg-age').focus(); render(); return; }
     if ((el = t.closest('[data-q]'))) {
       e.preventDefault();
@@ -301,23 +559,41 @@
   $('find').addEventListener('keydown', function (e) {
     if (e.key === 'Enter' && !e.isComposing) { e.target.blur(); $('app').scrollIntoView({ behavior: 'smooth' }); }
   });
+  document.addEventListener('change', function (e) { if (e.target.closest('[data-birth]')) onBirth(); });
+  document.addEventListener('toggle', function (e) { if (e.target.open && e.target.matches && e.target.matches('[data-rows]')) gracOpen(e.target); }, true);
+  dlg.addEventListener('close', function () { var p = new URLSearchParams(location.search); if (p.has('game') && MODE !== 'mini') { p.delete('game'); try { history.replaceState(null, '', location.pathname + '?' + p); } catch (e) { /* file:// */ } } });
   $('find').addEventListener('focus', function () { pop(); });
-  $('find').addEventListener('input', function (e) { state.term = e.target.value.trim(); render(); });
+  var typing;
+  $('find').addEventListener('input', function (e) {
+    clearTimeout(typing);
+    typing = setTimeout(function () { state.term = e.target.value.trim(); render(); }, 180);
+  });
   window.addEventListener('resize', function () { all('.row').forEach(arrows); });
 
   // ---- 처음 상태: 주소의 나이·질문 ----
   if (MODE !== 'mini') {
     var sp = new URLSearchParams(location.search), qa = sp.get('age'), qq = sp.get('q');
-    var changed = false, saved = null;
-    try { saved = localStorage.getItem('gg-age'); } catch (e) { /* 저장 불가 */ }
-    if (!AGE[qa]) qa = saved;
+    var changed = false;
+    if (!AGE[qa]) { qa = load('gg-age'); }
+    var sb = load('gg-birth');
+    if (!AGE[sp.get('age')] && parse(sb)) { state.birth = sb; changed = true; }
+    var ex = (sp.get('ex') || '').split(',').filter(function (x) { return document.querySelector('[data-ex="' + x.replace(/[^가-힣]/g, '') + '"]') && x; });
+    if (ex.length) { state.ex = ex; changed = true; }
     var ft = (sp.get('find') || '').trim().slice(0, 40);
     if (ft) { state.term = ft; $('find').value = ft; changed = true; }
     if (qa && AGE[qa] && qa !== state.age) { state.age = qa; changed = true; }
     if (MODE === 'home' && qq && Q[qq] && qq !== state.q) { state.q = qq; changed = true; }
     if (changed) render(true);
+    var gs = sp.get('game'), gg = gs && D.games.filter(function (g) { return g.s === gs; })[0];
+    if (gg) show(gg.i);
   }
+  drawBirth();
+  drawWait();
   wire();
+  // 새 측정 주가 지났으면 알린다 (GenRank는 매주 일요일에 새로 측정한다)
+  if (new Date() - new Date(D.week + 'T00:00:00+09:00') > 14 * 864e5) {
+    all('.source-note').forEach(function (n) { n.insertAdjacentHTML('beforeend', ' <b>이 화면은 ' + D.week + ' 주의 답변입니다. 그 뒤에 바뀐 추천은 질문 옆 GenRank 링크에서 볼 수 있어요.</b>'); });
+  }
 
   // ---- 미니앱 탭 ----
   var tabs = all('[role="tab"]');

@@ -1,0 +1,353 @@
+{
+ "_설명": "국내 등급 전체 기록(scripts/fetch_grac_all.py)에서 새로 찾은 연결. 업체·기종·연도를 하나씩 보고 같은 게임으로 확인한 것만 적었다.",
+ "add": {
+  "아이온 2": [
+   {
+    "rateno": "CC-OM-250814-001",
+    "rateddate": "2025-08-14",
+    "gametitle": "AION2",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "주식회사 엔씨",
+    "summary": "＇최후의 전쟁＇으로 아이온 탑이 파괴된 후, 천족과 마족의 세상이 방벽으로 단절된 세계를 배경으로 하는 MMORPG 게임물",
+    "givenrate": "청소년이용불가",
+    "genre": "MMORPG",
+    "platform": "모바일 게임",
+    "descriptors": "선정성,사행성",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "Call of Duty: Mobile": [
+   {
+    "rateno": "CC-OM-201210-009",
+    "rateddate": "2020-12-10",
+    "gametitle": "콜 오브 듀티: 모바일",
+    "orgname": "게임물관리위원회",
+    "entname": "Shenzhen Tencent Computer System Co., Ltd",
+    "summary": "스마트폰 환경에서 실행되며 멀티플레이를 지원하는 FPS 게임물",
+    "givenrate": "15세이용가",
+    "genre": "FPS/TPS",
+    "platform": "모바일 게임",
+    "descriptors": "폭력성",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "Skyrim": [
+   {
+    "rateno": "CC-NV-171011-001",
+    "rateddate": "2017-10-11",
+    "gametitle": "The Elder Scrolls V: Skyrim(엘더스크롤5 스카이림)",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "한국닌텐도 주식회사",
+    "summary": "용의 침략을 막는 주인공의 모험을 그린 롤플레잉 게임물",
+    "givenrate": "청소년이용불가",
+    "genre": "롤플레잉",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성,선정성,약물,범죄",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "마블 울버린": [
+   {
+    "rateno": "GC-CC-NV-260522-004",
+    "rateddate": "2026-05-22",
+    "gametitle": "Marvel＇s Wolverine(마블스 울버린)",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "(주)소니인터랙티브엔터테인먼트코리아",
+    "summary": "플레이어가 울버린을 조작하여 인류와 돌연변이를 모두 위협하는 존재를 막기 위해 싸우는 3인칭 액션 게임",
+    "givenrate": "청소년이용불가",
+    "genre": "액션",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성,언어,약물",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "스플릿 픽션": [
+   {
+    "rateno": "GC-CC-NV-250103-001",
+    "rateddate": "2025-01-03",
+    "gametitle": "Split Fiction™",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "일렉트로닉아츠코리아(유)",
+    "summary": "두 명의 주인공이 협력하여 시뮬레이션 머신에서 탈출하는 내용의 협동 액션 게임",
+    "givenrate": "15세이용가",
+    "genre": "액션",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "마블 스파이더맨 (게임)": [
+   {
+    "rateno": "GC-CC-NV-180630-022",
+    "rateddate": "2018-06-30",
+    "gametitle": "Marvel＇s Spider-Man (마블스 스파이더맨)",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "(주)소니인터랙티브엔터테인먼트코리아",
+    "summary": "스파이더맨이 뉴욕의 악당들을 무찌르며 사건을 해결해가는 내용의 PlayStation4용 액션 어드벤처 게임",
+    "givenrate": "15세이용가",
+    "genre": "액션",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성,약물",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "GTA: San Andreas": [
+   {
+    "rateno": "CC-NV-130125-003",
+    "rateddate": "2013-01-25",
+    "gametitle": "Grand Theft Auto: San Andreas (그랜드 테프트 오토: 산 안드레아스)",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "(주)소니인터랙티브엔터테인먼트코리아",
+    "summary": "주인공이 되어 몰락한 자신의 조직을 재건하고 도시를 제패하는 내용을 다룬 게임",
+    "givenrate": "청소년이용불가",
+    "genre": "액션",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성,선정성,사행성,언어,약물,범죄",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   },
+   {
+    "rateno": "CC-NP-120104-010",
+    "rateddate": "2012-01-04",
+    "gametitle": "Grand Theft Auto: San Andreas (그랜트 테프트 오토: 산안드레아스)",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "테이크투인터랙티브유한회사",
+    "summary": "주인공이 되어 몰락한 자신의 조직을 재건하고 도시를 제패하는 내용을 다룬 게임",
+    "givenrate": "청소년이용불가",
+    "genre": "액션",
+    "platform": "PC/온라인 게임",
+    "descriptors": "폭력성,선정성,사행성,언어,약물,범죄",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "Hellblade II": [
+   {
+    "rateno": "CC-NP-240404-003",
+    "rateddate": "2024-04-04",
+    "gametitle": "Senua＇s Saga: Hellblade II(세누아의 전설: 헬블레이드 2)",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "한국마이크로소프트(유)",
+    "summary": "아이슬란드의 신화와 생존을 위한 여정을 다룬 액션 어드벤처 게임물",
+    "givenrate": "청소년이용불가",
+    "genre": "어드벤처",
+    "platform": "PC/온라인 게임",
+    "descriptors": "폭력성",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "L4D2": [
+   {
+    "rateno": "OL-090909-017",
+    "rateddate": "2009-09-09",
+    "gametitle": "LEFT4DEAD 2(레프트 4 데드 2)_PC",
+    "orgname": "게임물관리위원회",
+    "entname": "EA Swiss Sarl",
+    "summary": "동료간의 협동 플레이가 주 내용이며 좀비와의 사투를 다룬 PC 패키지 게임임",
+    "givenrate": "청소년이용불가",
+    "genre": "FPS/TPS",
+    "platform": "PC/온라인 게임",
+    "descriptors": "폭력성,공포",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   },
+   {
+    "rateno": "VC-090909-004",
+    "rateddate": "2009-09-09",
+    "gametitle": "LEFT4DEAD 2(레프트 4 데드 2)_Xbox360",
+    "orgname": "게임물관리위원회",
+    "entname": "EA Swiss Sarl",
+    "summary": "동료간의 협동 플레이가 주 내용이며 좀비와의 사투를 다룬 콘솔 패키지 게임임(Xbox360)",
+    "givenrate": "청소년이용불가",
+    "genre": "FPS/TPS",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성,공포",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "TMNT: Shredder's Revenge": [
+   {
+    "rateno": "GC-CC-NP-220401-008",
+    "rateddate": "2022-04-01",
+    "gametitle": "Teenage Mutant Ninja Turtles: Shredder＇s Revenge (닌자 거북이: 슈레더의 복수)",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "(주)에이치투인터렉티브",
+    "summary": "돌연변이 닌자 거북이가 슈레더와 그 무리들을 무찌른다는 내용의 PC 액션 어드벤처 게임.",
+    "givenrate": "12세이용가",
+    "genre": "어드벤처",
+    "platform": "PC/온라인 게임",
+    "descriptors": "폭력성",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "귀무자: 웨이 오브 더 소드": [
+   {
+    "rateno": "CC-NP-251016-003",
+    "rateddate": "2025-10-16",
+    "gametitle": "Onimusha: Way of the Sword",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "게임피아(주)",
+    "summary": "원치 않게 귀신의 힘을 얻은 주인공 미야모토 무사시가 악마 및 초자연적인 위협에 맞서 싸우는 이야기를 그린 어드밴처 액션 게임물",
+    "givenrate": "청소년이용불가",
+    "genre": "액션",
+    "platform": "PC/온라인 게임",
+    "descriptors": "폭력성,언어",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "기어즈 오브 워: E-Day": [
+   {
+    "rateno": "GC-CC-NV-260424-001",
+    "rateddate": "2026-04-24",
+    "gametitle": "Gears of War: E-Day(기어스 오브 워: E-데이)",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "한국마이크로소프트(유)",
+    "summary": "기어스 오브 워 시리즈의 최신작으로 1편 이전의 마커스와 도미닉의 일대기를 다룬 프리퀄",
+    "givenrate": "청소년이용불가",
+    "genre": "FPS/TPS",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성,공포,언어",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "메탈기어 솔리드 2": [
+   {
+    "rateno": "CC-NV-100303-005",
+    "rateddate": "2010-03-03",
+    "gametitle": "METAL GEAR SOLID2 -SONS OF LIBERTY(메탈기어 솔리드 2 : 선즈 오브 리버티 )",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "(주)코나미디지털엔터테인먼트",
+    "summary": "메탈기어 솔리드 시리즈의 2탄. 잠입액션게임으로 현대 전쟁 테러게임물",
+    "givenrate": "청소년이용불가",
+    "genre": "액션",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "어몽어스: 크루메이트 에디션": [
+   {
+    "rateno": "CC-OP-210114-001",
+    "rateddate": "2021-01-14",
+    "gametitle": "Among Us",
+    "orgname": "게임물관리위원회",
+    "entname": "Innersloth LLC",
+    "summary": "크루를 죽이려는 ＇임포스터＇와 이를 추방하려는 ＇크루＇의 대결을 그린 캐주얼 게임물",
+    "givenrate": "15세이용가",
+    "genre": "캐주얼",
+    "platform": "PC/온라인 게임",
+    "descriptors": "폭력성",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "엘더스크롤 5: 스카이림 VR": [
+   {
+    "rateno": "CC-NV-171108-001",
+    "rateddate": "2017-11-08",
+    "gametitle": "The Elder Scrolls V: Skyrim VR (엘더 스크롤 V: 스카이림 VR)",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "(주)소니인터랙티브엔터테인먼트코리아",
+    "summary": "용의 침략을 막는 주인공의 모험을 그린 롤플레잉 게임물",
+    "givenrate": "청소년이용불가",
+    "genre": "롤플레잉",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성,선정성,약물,범죄",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "인왕 3": [
+   {
+    "rateno": "GC-CC-NV-251114-007",
+    "rateddate": "2025-11-14",
+    "gametitle": "Nioh 3",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "(주)디지털터치",
+    "summary": "무시무시한 요괴를 만나고, 어둠이 도사리는 위험천만한 마을을 탐험하며, 지옥의 불길한 존재에 맞서 싸우는 액션 RPG",
+    "givenrate": "청소년이용불가",
+    "genre": "롤플레잉",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "젤다의 전설: 과거의 링크": [
+   {
+    "rateno": "VC-080514-010",
+    "rateddate": "2008-05-14",
+    "gametitle": "The Legend of Zelda A Link to the Past(젤다의 전설 신들의 트라이포스)",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "한국닌텐도 주식회사",
+    "summary": "본 게임물은 슈퍼패미콤으로 출시된 내용을 OSMP(One Source Multi Platform)형식으로 기획하여 닌텐도(Wii) 가정용플랫폼의 특징에 맞도록 전용버튼 및 2D 게임엔진을 근간으로 하여 구현함",
+    "givenrate": "전체이용가",
+    "genre": "롤플레잉",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "파이널 판타지 6편": [
+   {
+    "rateno": "CC-NV-110422-001",
+    "rateddate": "2011-04-22",
+    "gametitle": "FINAL FANTASY VI (파이널 판타지 VI)",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "(주)소니인터랙티브엔터테인먼트코리아",
+    "summary": "가상 세계를 배경으로 주인공과 동료들의 모험담을 그린 파이날판타지 시리즈의 6편",
+    "givenrate": "전체이용가",
+    "genre": "롤플레잉",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "포코피아 (포켓몬 게임)": [
+   {
+    "rateno": "GC-CC-NV-251128-003",
+    "rateddate": "2025-11-28",
+    "gametitle": "Pokémon Pokopia(포켓몬 포코피아)",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "한국닌텐도 주식회사",
+    "summary": "인간 모습으로 변신한 메타몽을 조작해 야생에서 만난 포켓몬들의 기술을 배워 마을을 꾸며나가는 샌드박스 게임",
+    "givenrate": "전체이용가",
+    "genre": "롤플레잉",
+    "platform": "비디오 게임",
+    "descriptors": "",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ],
+  "프라그마타": [
+   {
+    "rateno": "GC-CC-NV-251114-001",
+    "rateddate": "2025-11-14",
+    "gametitle": "Pragmata",
+    "orgname": "게임콘텐츠등급분류위원회",
+    "entname": "게임피아(주)",
+    "summary": "주인공 ‘휴’와 안드로이드 ‘다이애나’가 힘을 합쳐 적들을 물리치고 지구로 귀환하기 위해 노력하는 내용의 액션 어드벤처 게임",
+    "givenrate": "12세이용가",
+    "genre": "액션",
+    "platform": "비디오 게임",
+    "descriptors": "폭력성",
+    "cancelstatus": "False",
+    "canceleddate": ""
+   }
+  ]
+ }
+}

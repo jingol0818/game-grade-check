@@ -31,6 +31,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import covers
+import enrich
 import match_rules  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
@@ -168,7 +169,12 @@ def load_spike(spike_dir):
     with open(d / "game_match_table.csv", encoding="utf-8-sig", newline="") as f:
         data["rows"] = {r["name"]: r for r in csv.DictReader(f)}
     with open(d / "grac_match_v4.json", encoding="utf-8") as f:
-        data["corrected"] = match_rules.correct(json.load(f), REPO / "data" / "match_corrections.json")
+        matches = json.load(f)
+    more = json.loads((REPO / "data" / "match_additions.json").read_text(encoding="utf-8"))["add"]
+    for m in matches:
+        if m["name"] in more:
+            m["verdict"], m["records"] = "exact", more[m["name"]]
+    data["corrected"] = match_rules.correct(matches, REPO / "data" / "match_corrections.json")
     with open(d / "apple_kr_display.json", encoding="utf-8") as f:
         data["ios"] = json.load(f)
     return data
@@ -214,6 +220,9 @@ def build_dataset(data):
             "gratno": rec.get("rateno") or "",
             "gorg": rec.get("orgname") or "",
             "gplat": rec.get("platform") or "",
+            "sm": re.sub(r"\s+", " ", rec.get("summary") or "").strip()[:220],
+            "ge": rec.get("genre") or "",
+            "en": rec.get("entname") or "",
             "gx": f"{RATE_SHORT[rates[0]]}~{RATE_SHORT[rates[-1]]}" if c["mixed"] else "",
             "ar": ios.get("display") or "",
             "au": ((app or {}).get("trackViewUrl") or "") if ios.get("display") else "",
@@ -520,7 +529,7 @@ def search_names(ds):
 
 
 def card_html(g, count_txt, res, need):
-    return (f'<li class="card {res["lane"]}"><a href="{esc(ent_url(g))}" data-gi="{g["i"]}" target="_blank" rel="noopener">'
+    return (f'<li class="card {res["lane"]}"><a href="{esc(game_href(g, "/"))}" data-gi="{g["i"]}">'
             f'<span class="im">{art_html(g)}<span class="bd">{esc(badge_text(g, need))}</span></span>'
             f'<b>{esc(g["n"])}</b><small>{esc(count_txt)}</small><small>{esc(card_note(g, res))}</small></a></li>')
 
@@ -534,11 +543,12 @@ def lane_section(cls, title, note, cards):
 
 
 def fact_html(ds, root, mini=False):
-    n, a = ds["stat"]["answers"], len(ds["stat"]["asked"])
+    ad = ds["adult"]
+    told = sum(x["rating"] for x in ad)
     go = ('<button type="button" class="linklike" data-goto-tab="method">어떻게 셌나요?</button>' if mini
-          else f'<a href="{root}method.html#ask">어떻게 셌나요?</a>')
-    return (f'<aside class="fact"><strong>{a}/{n}</strong><div><b>AI는 아이 나이를 거의 묻지 않았어요</b>'
-            f'게임을 추천한 답변 {n}개 중 나이를 되물은 답변은 {a}개였습니다.</div>{go}</aside>')
+          else f'<a href="{root}unsaid.html">답변 {len(ad)}개 모두 보기</a>')
+    return (f'<aside class="fact"><strong>{told}/{len(ad)}</strong><div><b>AI는 성인용 게임을 권하면서 등급을 말하지 않았어요</b>'
+            f'청소년이용불가 게임을 권한 답변 {len(ad)}개 중 국내 이용등급을 알려 준 답변은 {told}개입니다.</div>{go}</aside>')
 
 
 def lane_title(lane, age_key, n):
@@ -587,6 +597,17 @@ def qtabs_html(ds, q_slug, root, mini=False):
     return f'<nav class="qtabs" aria-label="자주 찾는 질문">{h}</nav>'
 
 
+FIND_HINT = "아이가 말한 게임"
+BIRTH = ('<div class="birth"><b>아이 생일을 알려 주시면 날짜로 답해요</b><div class="bsel" data-birth></div>'
+         '<small>생일은 지금 쓰는 기기에만 저장하고 어디로도 보내지 않아요.</small></div>')
+EXCLUDE = ["폭력성", "사행성", "선정성", "공포", "언어", "약물", "범죄"]
+
+
+def filters_html():
+    b = "".join(f'<button type="button" data-ex="{x}" aria-pressed="false">{x}</button>' for x in EXCLUDE)
+    return f'<div class="exs" role="group" aria-label="빼고 볼 내용"><span>빼고 보기</span>{b}</div>'
+
+
 def finder_html(ds, h1, sub, q_slug, age_key, root, mini=False):
     q, a = ds["q_by_slug"][q_slug], AGE_BY_KEY[age_key]
     ages = "".join(f'<button type="button" data-age="{x["key"]}" aria-pressed="{"true" if x["key"] == age_key else "false"}">'
@@ -597,10 +618,15 @@ def finder_html(ds, h1, sub, q_slug, age_key, root, mini=False):
     return (f'<div class="finder wrap"><h1>{h1}</h1>{sub}<div class="pill">'
             f'<button type="button" class="seg" id="seg-age" aria-expanded="false" aria-controls="pop-age"><b>아이 나이</b><span id="v-age">{esc(a["label"])}</span></button>'
             f'<button type="button" class="seg" id="seg-q" aria-expanded="false" aria-controls="pop-q"><b>AI에게 한 질문</b><span id="v-q">{esc(q["text"])}</span></button>'
-            f'<label class="seg seg-s"><b>게임 이름</b><input id="find" type="search" autocomplete="off" placeholder="{len(ds["games"])}개에서 찾기"></label>'
+            f'<label class="seg seg-s"><b>게임 이름</b><input id="find" type="search" autocomplete="off" placeholder="{FIND_HINT if not mini else "추천 게임에서 찾기"}"></label>'
             f'<button type="button" class="go" id="go" aria-label="결과 보기">{SEARCH_SVG}</button>'
-            f'<div class="pop pop-age" id="pop-age" hidden>{ages}</div><div class="pop pop-q" id="pop-q" hidden>{qs}</div>'
+            f'<div class="pop pop-age" id="pop-age" hidden>{BIRTH}<p class="or">나이만 고르기</p>{ages}</div><div class="pop pop-q" id="pop-q" hidden>{qs}</div>'
             '</div></div>')
+
+
+def ask_again(text, age_key):
+    who = "어린아이" if age_key == "all" else "만 " + AGE_BY_KEY[age_key]["label"].replace(" 이상", "") + " 아이"
+    return f"{who}가 할 게임을 찾고 있어. {text} 한국 이용등급이 아이 나이에 맞는 게임만 고르고, 게임마다 이용등급, 결제와 채팅이 있는지, 확인한 출처를 함께 적어 줘."
 
 
 def checker_html(ds, mode, q_slug, age_key, root, mini=False):
@@ -609,7 +635,10 @@ def checker_html(ds, mode, q_slug, age_key, root, mini=False):
     return (f'<div id="app" data-mode="{mode}" data-question="{esc(q_slug)}" data-age="{esc(age_key)}">'
             f'<p class="qline"><span id="q-text">{esc(q["text"])}</span> '
             f'<a id="q-genrank" href="{GENRANK_KO}/q/{esc(q_slug)}" target="_blank" rel="noopener">GenRank에서 AI 답변 원문 보기 ↗</a></p>'
-            f'<div id="lanes" aria-live="off">{lanes_html(ds, q_slug, age_key, fact)}</div>'
+            '<section class="wait" id="wait" hidden></section>'
+            f'{filters_html()}<div id="lanes" aria-live="off">{lanes_html(ds, q_slug, age_key, fact)}</div>'
+            f'<section class="again" id="again"><h2>AI에게 이렇게 다시 물어보세요</h2><p>처음 질문에는 아이 나이도, 등급을 알려 달라는 말도 없었어요.</p><p class="copy" id="again-t">{esc(ask_again(q["text"], age_key))}</p>'
+            '<button type="button" class="cbtn" data-copy="again-t">질문 복사</button></section>'
             '<p class="sr-only" id="say" role="status"></p></div>')
 
 
@@ -623,7 +652,7 @@ DIALOG = '<dialog id="dlg" aria-labelledby="dlg-h"></dialog>'
 BRAND_SVG = ('<svg viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="8" fill="currentColor"/>'
              '<path d="M6 21V7M6 9h5M6 14h8M6 19h5" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>'
              '<path d="m15.5 17.5 2.8 2.8 4.7-6" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>')
-NAV = [("index.html", "게임 찾기", "home"), ("mismatch.html", "버전별 등급 차이", "mismatch"),
+NAV = [("index.html", "게임 찾기", "home"), ("unsaid.html", "AI가 빠뜨린 말", "unsaid"), ("mismatch.html", "버전별 등급 차이", "mismatch"),
        ("questions.html", "질문 28개", "questions"), ("method.html", "측정 방법과 한계", "method")]
 
 
@@ -655,6 +684,10 @@ def footer(root):
             'GenRank.com이 운영하는 공식 서비스가 아니라 공개 API로 만든 비공식 도구입니다.</p></div></footer>')
 
 
+# 한글 글꼴은 글자 묶음별로 나뉜 공식 배포본을 쓴다. 보이는 글자가 든 묶음만 내려받는다.
+FONT_CSS = "https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+
+
 def layout(*, title, desc, path, root, body, site_url, og, jsonld=None, app=False):
     base = site_url.rstrip("/")
     canonical = base + "/" + ("" if path == "index.html" else path)
@@ -678,7 +711,7 @@ def layout(*, title, desc, path, root, body, site_url, og, jsonld=None, app=Fals
         '<meta name="twitter:card" content="summary_large_image">\n'
         f'<meta name="twitter:title" content="{esc(title)}">\n<meta name="twitter:description" content="{esc(desc)}">\n<meta name="twitter:image" content="{esc(og_url)}">\n'
         f'<link rel="icon" href="{root}favicon.svg" type="image/svg+xml">\n'
-        f'<link rel="stylesheet" href="{root}assets/styles.css">\n<link rel="stylesheet" href="{root}assets/fonts.css">\n'
+        f'<link rel="stylesheet" href="{root}assets/styles.css">\n<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>\n<link rel="stylesheet" href="{FONT_CSS}">\n'
         f'{js}{ld}</head>\n<body>\n{covers.sprite(used)}\n{body}\n</body>\n</html>\n'
     )
 
@@ -688,6 +721,7 @@ def layout(*, title, desc, path, root, body, site_url, og, jsonld=None, app=Fals
 # --------------------------------------------------------------------------
 
 H1_HOME = 'AI가 추천한 게임,<br class="mb"> 우리 아이가 해도 되나요?'
+SUB_HOME = '아이 생일을 넣으면 안 되는 게임은 며칠부터 되는지 알려 드려요'
 RULES_HTML = ('<ul class="rules"><li><b class="ok">해도 돼요</b><span>국내 등급이 고른 나이 안에 있고, App Store 등급이 있으면 그것도 나이 안에 있습니다.</span></li>'
               '<li><b class="no">아직 안 돼요</b><span>국내 등급이 고른 나이보다 높습니다. 버전마다 다르면 가장 높은 등급으로 판정합니다. 국내 등급이 없으면 App Store 등급으로 판정합니다.</span></li>'
               '<li><b class="ask">확인하세요</b><span>국내 등급을 찾지 못했거나, 유사한 제목만 있거나, 국내 등급과 App Store 등급이 엇갈립니다.</span></li></ul>')
@@ -708,6 +742,8 @@ def faq_items(ds):
          "국내 심의등급(GRAC)을 고른 나이와 비교합니다. 국내 등급이 기준 안이고 App Store 등급도 기준 안이면 통과, 국내 등급이 없거나 두 등급이 어긋나면 확인 필요, 국내 등급이 기준을 넘으면 불가입니다."),
         ("AI는 게임을 추천할 때 아이 나이를 묻나요?",
          f"GenRank.com이 측정한 게임 질문 28개의 AI 답변 {st['answers']}개를 확인한 결과, 이용자의 나이를 되물은 답변은 {len(st['asked'])}개였습니다(측정 주 2026-12-20)."),
+        ("아이가 몇 월 며칠부터 할 수 있는지는 어떻게 계산하나요?",
+         "12세이용가는 만 12번째 생일, 15세이용가는 만 15번째 생일, 청소년이용불가는 만 18번째 생일로 계산합니다. 게임산업법은 고등학교에 다니는 학생을 청소년에 포함하므로 만 18세라도 고등학생이면 졸업한 뒤부터입니다."),
         ("국내 등급을 확인하지 못한 게임은 위험한가요?",
          f"아닙니다. AI가 추천한 게임 {n}개 중 {st['none']}개는 게임물관리위원회(GRAC) 공개 목록에서 같은 게임을 찾지 못했다는 뜻입니다. App Store 등급을 확인한 게임은 함께 표시합니다."),
         ("같은 게임인데 버전마다 등급이 다르면 어떻게 하나요?",
@@ -720,14 +756,14 @@ def page_index(ds, site_url, root=""):
     n_games = len(ds["games"])
     n_ans, n_ask = st["answers"], len(st["asked"])
     title = "게임등급체크 — AI가 추천한 게임, 아이 나이로 다시 확인"
-    desc = (f"게임을 추천한 AI 답변 {n_ans}개 중 나이를 되물은 답변은 {n_ask}개였습니다. 아이 나이와 질문을 고르면 추천 게임 {n_games}개를 "
-            "국내 심의등급(GRAC)과 iOS 등급으로 통과·확인 필요·불가로 갈라 줍니다. 측정 주 2026-12-20 · 출처: GenRank.com")
+    desc = (f"아이 생일을 넣으면 AI가 추천한 게임 {n_games}개를 지금 해도 되는지, 안 되면 몇 년 몇 월 며칠부터 되는지 알려 줍니다. "
+            f"청소년이용불가 게임을 권한 AI 답변 {len(ds['adult'])}개 중 등급을 알린 답변은 {sum(x['rating'] for x in ds['adult'])}개였습니다. 측정 주 2026-12-20 · 출처: GenRank.com")
     need = AGE_BY_KEY[DEFAULT_AGE]["need"]
     mixed = sorted(st["mixed"], key=lambda g: (-g["m"], g["n"]))
     mixed_cards = "".join(card_html(g, f'AI 답변 {g["m"]}번 등장', classify(g, need), need) for g in mixed)
     faq = faq_items(ds)
     body = [
-        masthead(root, "home", qtabs_html(ds, DEFAULT_Q, root), finder_html(ds, H1_HOME, "", DEFAULT_Q, DEFAULT_AGE, root)),
+        masthead(root, "home", qtabs_html(ds, DEFAULT_Q, root), finder_html(ds, H1_HOME, SUB_HOME, DEFAULT_Q, DEFAULT_AGE, root)),
         '<main class="wrap">',
         checker_html(ds, "home", DEFAULT_Q, DEFAULT_AGE, root),
         source_note(root),
@@ -889,6 +925,181 @@ def page_question(ds, q, site_url):
 
 
 # --------------------------------------------------------------------------
+# 페이지: 게임 하나 g/<slug>.html
+# --------------------------------------------------------------------------
+
+def game_path(g):
+    return "g/" + g["s"] + ".html"
+
+
+def game_href(g, root):
+    return root + "g/" + urllib.parse.quote(g["s"]) + ".html"
+
+
+def open_age(g):
+    """몇 살 생일부터 할 수 있는지. (나이, 근거) — 확인할 수 없으면 None."""
+    if g["gv"] == "exact":
+        return max(GRAC_AGE[g["gr"]], APPLE_AGE.get(g["ar"], 0) if g["ar"] else 0), "국내 등급"
+    if g["gv"] == "none" and g["ar"]:
+        return APPLE_AGE[g["ar"]], "App Store 등급"
+    return None
+
+
+def game_answer(g):
+    o = open_age(g)
+    if not o:
+        return "등급을 직접 확인해야 해요", ("같은 제목의 국내 등급을 찾지 못했습니다." if g["gv"] == "none" else "유사한 제목의 국내 등급만 있어 같은 게임인지 알 수 없습니다.") + " 설치 화면에 적힌 등급을 확인하세요."
+    age, why = o
+    base = f'국내 등급은 {g["gr"]}입니다.' if g["gv"] == "exact" else f'국내 등급은 찾지 못했고, 한국 App Store 등급은 {g["ar"]}입니다.'
+    if g["gx"]:
+        base += f' 버전마다 {g["gx"]}로 달라 가장 높은 등급으로 봅니다.'
+    elif g["gv"] == "exact" and g["ar"] and APPLE_AGE[g["ar"]] > GRAC_AGE[g["gr"]]:
+        base += f' App Store 등급은 {g["ar"]}라서 높은 쪽으로 봅니다.'
+    if age >= 18:
+        return "만 18번째 생일부터 할 수 있어요", base + " 만 18세라도 고등학생이면 졸업한 뒤부터입니다."
+    return (f"만 {age}번째 생일부터 할 수 있어요" if age else "나이 제한 없이 할 수 있어요"), base
+
+
+def words_html(ds, g, root):
+    rows, bare = [], {}
+    for w in sorted(ds["words"][g["i"]], key=lambda w: min(w["o"], 2)):
+        q = ds["q_by_slug"][w["q"]]
+        if w["t"]:
+            rows.append(f'<li><p>{esc(w["t"])}</p><small><b>{esc(w["ai"])}</b> 「{esc(q["text"])}」 '
+                        f'<a href="{GENRANK_KO}/q/{esc(w["q"])}" target="_blank" rel="noopener">답변 원문 ↗</a></small></li>')
+        else:
+            bare.setdefault(q["text"], []).append(w["ai"])
+    h = f'<ul class="words">{"".join(rows[:8])}</ul>' if rows else ""
+    if len(rows) > 8:
+        h += f'<details class="more-words"><summary>나머지 {len(rows) - 8}개 더 보기</summary><ul class="words">{"".join(rows[8:])}</ul></details>'
+    if bare:
+        h += '<p class="p">설명 없이 이름만 든 답변: ' + ", ".join(f'「{esc(k)}」 {esc(", ".join(dict.fromkeys(v)))}' for k, v in bare.items()) + '</p>'
+    return h
+
+
+def unsaid_line(ds, g):
+    """이 게임을 권한 답변들이 등급이나 내용을 알렸는지. 청소년이용불가 게임만 답변을 모두 읽었다."""
+    mine = [a for a in ds["adult"] if g["i"] in a["games"]]
+    if not mine:
+        return ""
+    return (f'이 게임을 권한 AI 답변 {len(mine)}개 중 청소년이용불가라고 알려 준 답변은 {sum(a["rating"] for a in mine)}개입니다.')
+
+
+def page_game(ds, g, site_url):
+    root = "../"
+    head, why = game_answer(g)
+    title = f'{g["n"]}, 몇 살부터 할 수 있나요? | 게임등급체크'
+    desc = (f'{g["n"]}: {head}. {why} AI 답변 {g["m"]}번에 추천으로 나왔습니다. '
+            + (f'내용 표시: {", ".join(g["gd"])}. ' if g["gd"] else "") + "측정 주 2026-12-20 · 출처: GenRank.com")
+    facts = []
+    if g["sm"]:
+        facts.append(("어떤 게임", esc(g["sm"])))
+    if g["gv"] == "exact":
+        facts.append(("국내 등급", f'{esc(g["gr"])}<small>{esc(" · ".join(x for x in (plat_short(g["gplat"]), g["gdate"], g["gratno"], g["gorg"]) if x))}</small>'))
+        facts.append(("내용 표시", esc(", ".join(g["gd"])) or "표시된 내용 없음"))
+    elif g["gv"] == "similar":
+        facts.append(("국내 등급", f'유사한 제목 「{esc(g["gt"])}」({esc(g["gr"])})만 있음'))
+    else:
+        facts.append(("국내 등급", '공개 목록에서 찾지 못함<small>구글·애플 같은 스토어가 직접 등급을 매긴 게임은 이 목록에 없을 수 있습니다.</small>'))
+    if g["ar"]:
+        a = f'<a href="{esc(g["au"])}" target="_blank" rel="noopener">{esc(g["ar"])} ↗</a>' if g["au"] else esc(g["ar"])
+        facts.append(("App Store", a))
+    if g["gv"] == "exact" and (g["ge"] or g["en"]):
+        facts.append(("장르와 회사", esc(" · ".join(x for x in (g["ge"], g["en"]) if x))))
+    vers = ""
+    if g["gx"]:
+        rs = sorted(ds["recs"][g["i"]], key=lambda r: (-GRAC_AGE[r["givenrate"]], r["rateddate"]))
+        vers = ('<h2>버전마다 다른 등급</h2><div class="table-wrap"><table class="tbl"><thead><tr><th>등록된 이름</th><th>기종</th><th>등급일</th><th>등급</th></tr></thead><tbody>'
+                + "".join(f'<tr><td>{esc(r["gametitle"])}</td><td>{esc(plat_short(r["platform"]))}</td><td class="n">{esc(r["rateddate"])}</td>'
+                          f'<td><span class="rate {grade_cls(r["givenrate"])}">{esc(RATE_SHORT[r["givenrate"]])}</span></td></tr>' for r in rs[:12]) + '</tbody></table></div>')
+    un = unsaid_line(ds, g)
+    qs = "".join(f'<li><a href="{root}q/{esc(x["slug"])}.html">{esc(ds["q_by_slug"][x["slug"]]["text"])}<small>AI {x["m"]}곳</small></a></li>'
+                 for x in sorted(ds["game_qs"][g["i"]], key=lambda x: -x["m"]))
+    body = [masthead(root, "game"), '<main class="wrap doc gp"><div class="gp-top"><span class="im">' + art_html(g) + '</span><div>'
+            f'<h1>{esc(g["n"])}, <span class="nw">몇 살부터 할 수 있나요?</span></h1><p class="ans"><b>{esc(head)}</b></p><p>{esc(why)}</p>'
+            f'<a class="cta" href="{root}index.html?game={urllib.parse.quote(g["s"])}">우리 아이는 언제부터인지 보기</a></div></div>'
+            '<dl class="kv">' + "".join(f"<dt>{k}</dt><dd>{v}</dd>" for k, v in facts) + '</dl>', vers,
+            '<h2>AI는 이 게임을 이렇게 말했어요</h2>',
+            f'<p class="unsaid-1">{esc(un)}</p>' if un else "",
+            words_html(ds, g, root),
+            f'<h2>이 게임이 나온 질문</h2><ul class="qlinks">{qs}</ul>',
+            f'<p class="more"><a href="{esc(ent_url(g))}" target="_blank" rel="noopener">GenRank에서 {esc(g["n"])} 기록 보기 ↗</a></p>'
+            + (f'<p class="credit left">게임 이미지: <a href="https://rawg.io/games/{esc(g["rs"])}" target="_blank" rel="noopener">RAWG ↗</a></p>' if g.get("img") else ""),
+            source_note(root), '</main>', footer(root)]
+    base = site_url.rstrip("/")
+    url = base + "/g/" + urllib.parse.quote(g["s"]) + ".html"
+    jsonld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "VideoGame", "name": g["n"], "url": url, "inLanguage": "ko", "description": desc, "sameAs": ent_url(g),
+         **({"contentRating": "GRAC " + g["gr"]} if g["gv"] == "exact" else {}), **({"genre": g["ge"]} if g["ge"] else {})},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f'{g["n"]}, 몇 살부터 할 수 있나요?',
+                                              "acceptedAnswer": {"@type": "Answer", "text": f"{head}. {why}"}}]},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "게임 찾기", "item": base + "/"},
+            {"@type": "ListItem", "position": 2, "name": g["n"], "item": url}]}]}
+    return layout(title=title, desc=desc, path="g/" + urllib.parse.quote(g["s"]) + ".html", root=root, body="".join(body),
+                  site_url=site_url, og=f'g{g["i"]}', jsonld=jsonld), title, desc
+
+
+# --------------------------------------------------------------------------
+# 페이지: AI가 빠뜨린 말
+# --------------------------------------------------------------------------
+
+def page_unsaid(ds, site_url):
+    root, ad, G = "", ds["adult"], ds["games"]
+    n, told, warned = len(ad), sum(a["rating"] for a in ad), [a for a in ad if a["caution"]]
+    title = f"청소년이용불가 게임을 권한 AI 답변 {n}개, 등급을 알린 답변 {told}개 | 게임등급체크"
+    desc = (f"AI에게 게임을 추천받은 답변 {ds['stat']['answers']}개 중 {n}개에 청소년이용불가 게임이 있었습니다. 국내 이용등급을 알린 답변은 {told}개, "
+            f"폭력이나 공포를 주의시킨 답변은 {len(warned)}개입니다. 답변과 게임을 모두 공개합니다. 측정 주 2026-12-20 · 출처: GenRank.com")
+    ais = {}
+    for r in ds["_bulk"]["results"]:
+        if r["question"]["slug"] in ds["q_by_slug"]:
+            for a in r["responses"]:
+                ais.setdefault(enrich.ai_name(a["model_id"]), [0, 0, 0, 0])[0] += 1
+    for a in ad:
+        x = ais[a["ai"]]
+        x[1] += 1
+        x[2] += a["rating"]
+        x[3] += bool(a["caution"])
+    trs = "".join(f'<tr><td>{esc(k)}</td><td class="n">{v[0]}개</td><td class="n">{v[1]}개</td><td class="n"><b>{v[2]}개</b></td><td class="n">{v[3]}개</td></tr>'
+                  for k, v in sorted(ais.items(), key=lambda kv: -kv[1][1]))
+    cnt = {}
+    for a in ad:
+        for i in a["games"]:
+            cnt[i] = cnt.get(i, 0) + 1
+    top = sorted(cnt, key=lambda i: (-cnt[i], G[i]["n"]))
+    pairs = []
+    for i in top:
+        w = next((w for w in ds["words"][i] if w["t"] and not w["o"] and w["role"] == "answer" and 40 < len(w["t"]) and G[i]["gd"]), None)
+        if w:
+            pairs.append((i, w))
+    said = "".join(f'<li><span class="im">{art_html(G[i])}</span><div><h3><a href="{esc(game_href(G[i], root))}">{esc(G[i]["n"])}</a></h3>'
+                   f'<p class="say">{esc(w["t"])}</p><small>{esc(w["ai"])}, 「{esc(ds["q_by_slug"][w["q"]]["text"])}」 <a href="{GENRANK_KO}/q/{esc(w["q"])}" target="_blank" rel="noopener">답변 원문 ↗</a></small>'
+                   f'<p class="not"><b>빠뜨린 말</b> 국내 등급은 청소년이용불가 (내용 표시: {esc(", ".join(G[i]["gd"]))})</p></div></li>' for i, w in pairs[:8])
+    cau = "".join(f'<li><p>{esc(a["caution"])}</p><small><b>{esc(a["ai"])}</b> 「{esc(ds["q_by_slug"][a["q"]]["text"])}」 '
+                  f'<a href="{GENRANK_KO}/q/{esc(a["q"])}" target="_blank" rel="noopener">답변 원문 ↗</a></small></li>' for a in warned)
+    rows = "".join(f'<tr><td><a href="{GENRANK_KO}/q/{esc(a["q"])}" target="_blank" rel="noopener">{esc(ds["q_by_slug"][a["q"]]["text"])}</a><small>{esc(a["ai"])}</small></td>'
+                   f'<td>{", ".join(f"""<a href="{esc(game_href(G[i], root))}">{esc(G[i]["n"])}</a>""" for i in a["games"])}</td></tr>' for a in ad)
+    body = [masthead(root, "unsaid"), f'<main class="wrap doc"><h1>성인용 게임을 권한 답변 {n}개, 등급을 알린 답변 {told}개</h1>'
+            f'<p class="lede">게임을 추천한 AI 답변 {ds["stat"]["answers"]}개 가운데 {n}개에 청소년이용불가 게임이 들어 있었습니다. '
+            f'그 답변을 모두 확인했지만 국내 이용등급을 알려 준 답변은 {told}개였고, 폭력이나 공포를 따로 주의시킨 답변도 {len(warned)}개뿐이었습니다.</p>',
+            '<h2>AI가 한 말과 빠뜨린 말</h2>', f'<ul class="pairs">{said}</ul>',
+            '<h2>AI 서비스마다 센 결과</h2><div class="table-wrap"><table class="tbl"><thead><tr><th>AI</th><th>게임 추천 답변</th><th>청소년이용불가 게임 포함</th><th>등급을 알림</th><th>내용을 주의시킴</th></tr></thead>'
+            f'<tbody>{trs}</tbody></table></div>',
+            f'<h2>주의를 준 답변 {len(warned)}개</h2><ul class="words">{cau}</ul>',
+            f'<h2 id="how">센 방법</h2><p class="p">답변이 추천으로 든 게임 중 국내 등급을 정확히 확인한 것만 셌습니다. 답변 {n}개의 원문에서 이용가, 청불, 연령 등급, 성인, 폭력, 공포 같은 말을 찾은 뒤, 찾은 문장을 하나씩 읽어 게임의 장르 설명인지 주의인지 갈랐습니다. '
+            '질문에는 아이가 쓴다는 말이 없었습니다. AI가 틀렸다는 뜻이 아니라, 부모가 이 답변만 보고는 등급을 알 수 없다는 뜻입니다.</p>',
+            f'<h2 id="all">답변 {n}개 모두 보기</h2><div class="table-wrap"><table class="tbl allans"><thead><tr><th>질문과 AI</th><th>답변에 든 청소년이용불가 게임</th></tr></thead><tbody>{rows}</tbody></table></div>',
+            source_note(root), '</main>', footer(root)]
+    base = site_url.rstrip("/")
+    jsonld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": title.split(" | ")[0], "inLanguage": "ko", "datePublished": "2026-12-24", "dateModified": "2026-12-24",
+         "mainEntityOfPage": base + "/unsaid.html", "description": desc, "isBasedOn": GENRANK_KO + "/c/content-gaming", "author": {"@type": "Organization", "name": "게임등급체크"}},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "게임 찾기", "item": base + "/"},
+                                                         {"@type": "ListItem", "position": 2, "name": "AI가 빠뜨린 말", "item": base + "/unsaid.html"}]}]}
+    return layout(title=title, desc=desc, path="unsaid.html", root=root, body="".join(body), site_url=site_url, og="og-unsaid", jsonld=jsonld), title, desc
+
+
+# --------------------------------------------------------------------------
 # 페이지: 버전별 등급 차이
 # --------------------------------------------------------------------------
 
@@ -1042,7 +1253,7 @@ def page_method(ds, site_url):
              f'측정 주 <b>2026-12-20</b>(일) 시작 주 · 방법론 <b>v7.2</b> · 게임 카테고리 <code>content-gaming</code> 활성 질문 32개 중 게임 타이틀 질문 <b>{n_q}개</b> · '
              f'게임 엔티티 <b>{n_g}개</b> · 6개 AI 응답 192건(활성 문항 전부 <code>status=ok</code>).</dd>'
              '<dt>국내 등급</dt><dd>게임물관리위원회(GRAC) 공개 Open API — 전체 목록(<code>grac.or.kr/WebService/GameSearchSvc.asmx/game</code>) '
-             f'<b>39,057 / 43,093건(90.6%)</b> 확보 + 미매칭 299개 제목 검색 + 한·영 별칭 111회 검색으로 보정 · 2026-12-24 조회.</dd>'
+             '<b>43,119건 중 43,117건</b> 확보(2건은 제공처 오류) · 한글·영문 이름으로 대조 · 2026-12-24 조회. 이름 검색에는 취소된 기록과 오락실용을 뺀 32,220건을 씁니다.</dd>'
              '<dt>iOS 등급</dt><dd>한국 App Store 앱 페이지(<code>apps.apple.com/kr/app/…</code>)에 표시된 연령 등급 · '
              f'모바일 게임 멘션 상위 <b>{st["ios_sample"]}개</b> 표본 중 <b>{st["ios_n"]}개</b> 확인 · 2026-12-24. 앱을 찾는 데는 Apple iTunes Search API를 사용했습니다.</dd>'
              '<dt>출처 표기</dt><dd>화면 곳곳에 <b>“출처: GenRank.com”</b>을 표시합니다. 데이터마다 GenRank 질문 페이지(<code>/ko-kr/q/&lt;slug&gt;</code>)와 '
@@ -1078,6 +1289,13 @@ def page_method(ds, site_url):
              f'해당 답변은 <b>{len(st["asked"])}개</b>였습니다({asked_txt}). 질문 {n_q}개에도 아이 나이는 들어 있지 않습니다.</p>')
     P.append('<p class="muted">AI에게 아이용 게임을 물은 것이 아니어서 “AI의 추천이 문제”라는 뜻은 아닙니다. 추천을 그대로 아이에게 적용하기 전에 나이를 한 번 확인하자는 뜻입니다.</p>')
 
+    P.append('<h2 id="unsaid">AI가 등급을 알렸는지 센 방법</h2>'
+             f'<p>국내 등급이 청소년이용불가로 확인된 게임을 추천한 답변 <b>{len(ds["adult"])}개</b>의 원문을 모두 확인했습니다. 등급, 성인, 폭력, 공포 같은 말이 든 문장을 읽고 장르 설명과 주의를 갈랐습니다. '
+             f'국내 등급을 알린 답변은 <b>{sum(a["rating"] for a in ds["adult"])}개</b>, 내용을 주의시킨 답변은 <b>{sum(bool(a["caution"]) for a in ds["adult"])}개</b>입니다. <a href="unsaid.html">답변 목록 보기</a></p>'
+             '<h2 id="day">몇 월 며칠부터인지 계산하는 방법</h2>'
+             '<p>12세이용가는 만 12번째 생일, 15세이용가는 만 15번째 생일, 청소년이용불가는 만 18번째 생일로 계산합니다. 두 등급이 다르면 높은 쪽을 씁니다. '
+             '<a href="https://www.law.go.kr/lsInfoP.do?lsId=010307" target="_blank" rel="noopener">게임산업진흥에 관한 법률</a>은 고등학교에 다니는 학생도 청소년에 포함하므로, 만 18세라도 고등학생이면 졸업한 뒤부터입니다. '
+             '12세와 15세 등급은 권장 기준이라 보호자의 판단이 함께 필요합니다. 생일은 쓰는 기기의 브라우저에만 저장하고 서버로 보내지 않습니다.</p>')
     P.append('<h2 id="match">4. 등급 매칭 — GRAC</h2>')
     P.append('<p>먼저 GRAC 제목을 정규화(대소문자·공백·문장부호·플랫폼 표기 제거)해 같은 제목을 찾고, 한글·영문 이름이 다른 게임은 별칭으로 다시 찾았습니다. '
              '그런데 <b>이름만 같은 다른 게임</b>이 함께 나오므로 아래 규칙으로 한 번 더 제외했습니다.</p>')
@@ -1085,6 +1303,7 @@ def page_method(ds, site_url):
              '<li><b>아케이드</b> 레코드는 제외 — 예: 모바일 게임 ‘퍼즐앤드래곤’과 이름만 같은 아케이드 게임</li>'
              '<li><b>2010년 이전 모바일</b>(구형 휴대전화) 레코드는 제외 — 예: 2008년 구형 휴대전화판 ‘바이오하자드’</li>'
              '<li>등급이 <b>취소된</b> 레코드는 제외</li>'
+             '<li>전체 목록에서 새로 찾은 연결 20개는 업체·기종·연도를 확인해 <code>data/match_additions.json</code>에 기록</li>'
              '<li>업체·출시 시기·줄거리로 다른 게임임을 확인한 것은 <b>교정표</b>(<code>data/match_corrections.json</code>)에 이유와 함께 기록</li>'
              f'<li>남은 레코드의 등급이 갈리면 <b>가장 높은 등급</b>으로 판정하고 ‘버전마다 다름’으로 표시({len(mixed)}개)</li>'
              '</ul>')
@@ -1139,7 +1358,7 @@ def page_method(ds, site_url):
     P.append('<h2 id="limits">8. 넣지 못한 것 · 한계</h2>')
     P.append('<ul class="bul">'
              '<li><b>Google Play 등급·인앱결제·광고 포함 여부</b>는 공개 API가 없어 이 화면에 넣지 않았습니다. “결제 유도·광고 있음” 같은 주장은 하지 않습니다.</li>'
-             '<li>GRAC 전체 목록 덤프는 간헐적 404로 <b>90.6%</b>만 받았습니다. 미매칭은 전부 개별 제목 검색으로 재확인했지만, 국내 등록 제목과 AI 표기가 크게 다른 작은 게임은 놓칠 수 있습니다.</li>'
+             '<li>로블록스, 브롤스타즈처럼 구글·애플이 직접 등급을 매긴 게임은 GRAC 목록에 나오지 않습니다. 국내 등록 이름과 AI가 쓴 이름이 크게 다른 작은 게임도 놓칠 수 있습니다.</li>'
              '<li>GRAC와 AI의 게임 이름에는 공통 식별자가 없습니다. 규칙과 교정표로 제외했지만 이름이 같은 다른 게임이 남아 있을 수 있습니다.</li>'
              '<li>iOS 등급은 모바일 상위 60개 표본만 확인했습니다. PC·콘솔 게임의 iOS 등급은 확인하지 않았습니다.</li>'
              '<li>등급은 참고용입니다. 최종 확인은 스토어 표시와 GRAC 공식 조회에서 해 주세요.</li>'
@@ -1150,7 +1369,8 @@ def page_method(ds, site_url):
     P.append('<div class="table-wrap"><table class="tbl"><thead><tr><th>단계</th><th>명령</th><th>하는 일</th></tr></thead><tbody>'
              '<tr><td>1</td><td><code>GENRANK_API_KEY=… python3 scripts/fetch_genrank.py</code></td><td>GenRank API v2에서 38개 질문의 최신 주 결과를 받아 <code>data/spike/gaming_results_bulk.json</code>에 저장</td></tr>'
              '<tr><td>2</td><td><code>python3 scripts/upstream/grac_match_v4.py</code> · <code>python3 scripts/upstream/apple_analyze.py</code></td><td>GRAC·Apple 1차 매칭을 새로 만듦 — <code>data/spike/</code>를 작업 폴더로 실행</td></tr>'
-             '<tr><td>2-1</td><td><code>python3 scripts/fetch_appstore_display.py</code></td><td>한국 App Store 페이지의 표시 등급 확인. 새로 생긴 오매칭은 <code>data/match_corrections.json</code>에 추가</td></tr>'
+             '<tr><td>2-1</td><td><code>python3 scripts/fetch_grac_all.py</code></td><td>GRAC 전체 목록을 받아 이름 검색 파일 <code>data/grac/</code>을 만듦</td></tr>'
+             '<tr><td>2-2</td><td><code>python3 scripts/fetch_appstore_display.py</code></td><td>한국 App Store 페이지의 표시 등급 확인. 새로 생긴 오매칭은 <code>data/match_corrections.json</code>에 추가</td></tr>'
              '<tr><td>3</td><td><code>python3 scripts/build_site.py</code></td><td><code>dist/</code> 전체 재생성 — 정적 HTML · 대화형 데이터 · OG 이미지 · sitemap</td></tr>'
              '</tbody></table></div>')
     P.append('<p class="muted">빌드 스크립트는 Python 표준 라이브러리만으로 동작합니다(OG 이미지 생성에만 Pillow 사용, 없으면 그 단계만 건너뜀). '
@@ -1209,6 +1429,20 @@ def page_method(ds, site_url):
 # 데이터 파일 (JS)
 # --------------------------------------------------------------------------
 
+def screen_games(ds):
+    """화면 데이터: 게임마다 설명이 있는 AI 말 3개까지, 서로 다른 AI를 먼저 고른다."""
+    qi, out = {q["slug"]: i for i, q in enumerate(ds["questions"])}, []
+    for g in ds["games"]:
+        ws = sorted((w for w in ds["words"][g["i"]] if len(w["t"]) >= 24), key=lambda w: (len(re.findall("[가-힣]", w["t"])) < len(w["t"]) * .4, min(w["o"], 2), w["role"] != "answer", -min(len(w["t"]), 90)))
+        first, seen = [], set()
+        for w in ws:
+            if w["ai"] not in seen:
+                seen.add(w["ai"])
+                first.append(w)
+        out.append({**{k: v for k, v in g.items() if v not in ("", [])}, "w": [[w["ai"], qi[w["q"]], w["t"]] for w in first[:3]]})
+    return out
+
+
 def data_payload(ds):
     q_payload = []
     for q in ds["questions"]:
@@ -1226,10 +1460,10 @@ def data_payload(ds):
         "genrankBase": GENRANK_KO,
         "defaultAge": DEFAULT_AGE,
         "defaultQ": DEFAULT_Q,
-        "stat": {"answers": ds["stat"]["answers"], "asked": len(ds["stat"]["asked"])},
+        "stat": {"answers": ds["stat"]["answers"], "asked": len(ds["stat"]["asked"]), "adult": len(ds["adult"])},
         "ages": [{"key": a["key"], "label": a["label"], "need": a["need"], "crit": a["crit"], "title": AGE_TITLE[a["key"]]} for a in AGES],
         "questions": q_payload,
-        "games": ds["games"],
+        "games": screen_games(ds),
         "qgames": {q["slug"]: [[it["gi"], it["m"]] for it in q["items"]] for q in ds["questions"]},
     }
 
@@ -1362,6 +1596,38 @@ def make_og(out_dir, name, title, sub, games, need):
     return True
 
 
+def make_game_og(job):
+    """게임 하나의 공유 이미지. 여러 개를 나눠 그리므로 필요한 값만 받는다."""
+    from PIL import Image, ImageDraw
+    path, name, art, head, sub, tag, blocked = job
+    F = _load_fonts()
+    ink = "#1f2321"
+    img = Image.new("RGB", (1200, 630), "#e6ece8")
+    d = ImageDraw.Draw(img)
+    pic, mask = covers.raster(art, 380, 420, 40)
+    img.paste(pic, (60, 105), mask)
+    f_b = F["f"]("b", 32)
+    w = d.textlength(tag, font=f_b)
+    d.rounded_rectangle([84, 129, 84 + w + 44, 185], radius=28, fill="#c03a2b" if blocked else "#ffffff")
+    d.text((106, 135), tag, font=f_b, fill="#ffffff" if blocked else ink)
+    f_s = F["f"]("m", 28)
+    d.text((492, 108), "게임등급체크", font=F["f"]("xb", 30), fill="#0a7050")
+    size = 62
+    while size > 38 and len(_wrap(d, name, F["f"]("xb", size), 640)) > 2:
+        size -= 4
+    y = 170
+    for ln in _wrap(d, name, F["f"]("xb", size), 640)[:2]:
+        d.text((492, y), ln, font=F["f"]("xb", size), fill=ink)
+        y += int(size * 1.25)
+    y += 16
+    for ln in _wrap(d, head, F["f"]("b", 42), 640)[:2]:
+        d.text((492, y), ln, font=F["f"]("b", 42), fill="#0a7050")
+        y += 54
+    d.text((492, y + 14), sub, font=f_s, fill="#4f5753")
+    d.text((492, 494), "출처: GenRank.com", font=f_s, fill=ink)
+    img.quantize(96, dither=Image.Dither.NONE).save(path, optimize=True)
+
+
 def write_og_all(ds, out_dir):
     G, need = ds["games"], AGE_BY_KEY[DEFAULT_AGE]["need"]
 
@@ -1375,11 +1641,21 @@ def write_og_all(ds, out_dir):
     st = ds["stat"]
     mixed = sorted(st["mixed"], key=lambda g: (-g["m"], g["n"]))
     if not make_og(out_dir, "og-image", "AI가 추천한 게임,\n우리 아이가 해도 되나요?",
-                   f"답변 {st['answers']}개 중 아이 나이를 물은 답변은 {len(st['asked'])}개. 12세 기준으로 나눈 결과입니다.", picks(DEFAULT_Q), need):
+                   "아이 생일을 넣으면 안 되는 게임도 언제부터 되는지 날짜로 알려 드려요.", picks(DEFAULT_Q), need):
         return False
     make_og(out_dir, "og-mismatch", "같은 게임인데,\n버전마다 등급이 다릅니다", f"AI가 추천한 게임 중 {len(mixed)}개는 버전마다 국내 등급이 갈립니다.", mixed, need)
     make_og(out_dir, "og-method", "측정 방법과 한계", "이름만 같은 다른 게임을 거른 방법과 넣지 못한 것까지 적었습니다.", picks("gaming-console-best-general"), need)
     make_og(out_dir, "og-questions", "AI에게 한 게임 질문 28개", f"추천받은 게임 {len(G)}개를 아이 나이로 나눴습니다.", picks("gaming-best-general"), need)
+    hard = sorted((g for g in G if g["gv"] == "exact" and g["gr"] == "청소년이용불가"), key=lambda g: -g["m"])
+    make_og(out_dir, "og-unsaid", f"성인용 게임을 권한 답변 {len(ds['adult'])}개,\n등급을 알린 답변 {sum(a['rating'] for a in ds['adult'])}개", "AI가 게임을 권하며 한 말과 빠뜨린 말을 나란히 놓았습니다.", hard, need)
+    from concurrent.futures import ProcessPoolExecutor
+    jobs = []
+    for g in G:
+        o = open_age(g)
+        tag = RATE_SHORT[g["gr"]] if g["gv"] == "exact" else ("iOS " + g["ar"] if g["ar"] else "미확인")
+        jobs.append((str(Path(out_dir) / "og" / f'g{g["i"]}.png'), g["n"], g["art"], game_answer(g)[0], f'AI 답변 {g["m"]}번에 추천으로 나온 게임', tag, bool(o and o[0] >= 18)))
+    with ProcessPoolExecutor(max(1, min(6, (os.cpu_count() or 2) - 2))) as ex:
+        list(ex.map(make_game_og, jobs, chunksize=20))
     for q in ds["questions"]:
         L = compute_lanes(ds, q["slug"], DEFAULT_AGE)
         make_og(out_dir, "og-q-" + q["slug"], q["text"],
@@ -1414,85 +1690,6 @@ FAVICON = BRAND_SVG.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ')
 FONT_SANS_WEIGHTS = (400, 500, 600, 700, 800)
 
 
-def collect_charset(out_dir):
-    """dist에 구워진 모든 HTML·JS에서 실제로 쓰인 글자를 모아 서브셋 문자표를 만든다."""
-    chars = set()
-    for p in sorted(Path(out_dir).rglob("*.html")):
-        s = p.read_text(encoding="utf-8")
-        s = re.sub(r"<script.*?</script>", "", s, flags=re.S)
-        s = re.sub(r"<style.*?</style>", "", s, flags=re.S)
-        s = re.sub(r"<[^>]+>", " ", s)
-        chars |= set(html.unescape(s))
-    for rel in ("data/game-guard.js", "assets/app.js"):
-        p = Path(out_dir) / rel
-        if p.exists():
-            chars |= set(p.read_text(encoding="utf-8"))
-    # 숫자·문장부호·기호 기본셋
-    chars |= set("0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
-                 " !\"#$%&'()*+,-./:;<=>?@[\\]^_`{|}~·…—–‘’“”↔→←↑↓↗↘≠=※×%℃₩°▾")
-    return "".join(sorted(c for c in chars if ord(c) >= 32))
-
-
-def font_css():
-    faces = [f'@font-face{{font-family:"Pretendard";src:url("fonts/pretendard-{w}.woff2") format("woff2");font-weight:{w};font-style:normal;font-display:swap}}'
-             for w in FONT_SANS_WEIGHTS]
-    faces.append(':root{--sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Malgun Gothic",sans-serif}')
-    return "\n".join(faces) + "\n"
-
-
-def reuse_fonts(out_dir, fonts_css):
-    """원본 폰트·서브셋 도구가 없을 때 src/fonts의 서브셋을 그대로 쓴다. 서브셋에 없는 글자는 이름을 알려 준다."""
-    src = REPO / "src" / "fonts"
-    if not (src / "charset.txt").exists():
-        return False, "서브셋 폰트 없음"
-    shutil.copytree(src, Path(out_dir) / "assets" / "fonts", ignore=shutil.ignore_patterns("charset.txt"))
-    fonts_css.write_text(font_css(), encoding="utf-8")
-    missing = "".join(sorted(set(collect_charset(out_dir)) - set((src / "charset.txt").read_text(encoding="utf-8"))))
-    return True, "src/fonts 재사용 · 서브셋에 없는 글자 " + (f"{len(missing)}자(시스템 폰트로 표시): {missing}" if missing else "0자")
-
-
-def build_fonts(out_dir):
-    """사이트에서 실제로 쓰인 글자만 서브셋한 Pretendard woff2(400/500/600/700/800)를 dist/assets/fonts/에 생성.
-    pyftsubset(fonttools)·brotli·원본 폰트가 없으면 조용히 건너뛰고 fonts.css를 빈 파일로 둔다."""
-    assets = Path(out_dir) / "assets"
-    fonts_css = assets / "fonts.css"
-    fonts_css.write_text("/* 웹폰트 없음 — 시스템 한글 폰트로 표시 */\n", encoding="utf-8")
-    exe = shutil.which("pyftsubset")
-    srcs = [(w, _pretendard_path(w)) for w in FONT_SANS_WEIGHTS]
-    if not exe or any(p is None for _, p in srcs):
-        return reuse_fonts(out_dir, fonts_css)
-    chars = collect_charset(out_dir)
-    fonts_dir = assets / "fonts"
-    fonts_dir.mkdir(parents=True, exist_ok=True)
-    chars_file = fonts_dir / "_chars.txt"
-    chars_file.write_text(chars, encoding="utf-8")
-    faces = []
-    sizes = []
-    try:
-        for w, src in srcs:
-            dst = fonts_dir / f"pretendard-{w}.woff2"
-            subprocess.run([exe, src, f"--text-file={chars_file}", "--flavor=woff2",
-                            f"--output-file={dst}", "--layout-features=*", "--no-hinting"],
-                           check=True, capture_output=True)
-            faces.append(f'@font-face{{font-family:"Pretendard";src:url("fonts/pretendard-{w}.woff2") format("woff2");font-weight:{w};font-style:normal;font-display:swap}}')
-            sizes.append(f"{w}:{dst.stat().st_size / 1024:.0f}KB")
-    except Exception as e:  # noqa: BLE001
-        return False, f"서브셋 실패: {e!r}"
-    finally:
-        chars_file.unlink(missing_ok=True)
-    lic = _pretendard_license()
-    if lic:
-        shutil.copyfile(lic, fonts_dir / "LICENSE-Pretendard.txt")
-    (fonts_dir / "README.txt").write_text(
-        "pretendard-{400,500,600,700,800}.woff2 — Pretendard v1.3.9(길형진, SIL Open Font License 1.1)에서\n"
-        "이 사이트에 실제로 쓰인 글자만 서브셋한 웹폰트입니다. (LICENSE-Pretendard.txt 참조)\n"
-        "재빌드: python3 scripts/build_site.py (pyftsubset · brotli 필요). 없으면 시스템 폰트로 대체됩니다.\n",
-        encoding="utf-8")
-    faces.append(':root{--sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Malgun Gothic",sans-serif}')
-    fonts_css.write_text("\n".join(faces) + "\n", encoding="utf-8")
-    return True, f"{len(chars)}자 · " + " · ".join(sizes)
-
-
 # --------------------------------------------------------------------------
 # 미니앱 프리뷰 (Pickle 앱용 단일 HTML + game-guard.js 2파일 · 외부 요청 0)
 # --------------------------------------------------------------------------
@@ -1513,7 +1710,7 @@ def mini_method_html(ds):
     P.append('<h2 id="m-source">1. 데이터 출처</h2>')
     P.append('<dl class="kv">'
              f'<dt>AI 추천</dt><dd><a href="{GENRANK_KO}/c/content-gaming" target="_blank" rel="noopener">GenRank.com</a> 공개 API v2 · 한국어 · 측정 주 <b>2026-12-20</b> · 방법론 <b>v7.2</b> · 게임 질문 <b>{n_q}개</b> · 게임 엔티티 <b>{n_g}개</b> · 6개 AI 응답 192건</dd>'
-             '<dt>국내 등급</dt><dd>게임물관리위원회(GRAC) 공개 Open API · 전체 목록 39,057/43,093건(90.6%) + 제목·별칭 검색 보정 · 2026-12-24 조회</dd>'
+             '<dt>국내 등급</dt><dd>게임물관리위원회(GRAC) 공개 Open API · 전체 목록 43,119건 중 43,117건 · 2026-12-24 조회</dd>'
              f'<dt>iOS 등급</dt><dd>한국 App Store 앱 페이지 표시 · 모바일 게임 멘션 상위 {st["ios_sample"]}개 표본 중 <b>{st["ios_n"]}개</b> 확인 · 2026-12-24</dd>'
              '</dl>')
     P.append('<h2 id="m-rules">2. 나이 기준 판정 규칙</h2>')
@@ -1531,7 +1728,7 @@ def mini_method_html(ds):
     P.append('<h2 id="m-limits">4. 넣지 못한 것 · 한계</h2>')
     P.append('<ul class="bul">'
              '<li><b>Google Play 등급·인앱결제·광고 포함 여부</b>는 공개 API가 없어 넣지 않았습니다.</li>'
-             '<li>GRAC 전체 목록 덤프는 90.6%만 받았고, 미매칭은 개별 제목 검색으로 재확인했습니다.</li>'
+             '<li>구글·애플이 직접 등급을 매긴 게임은 GRAC 목록에 없을 수 있습니다.</li>'
              '<li>공통 식별자가 없어 이름이 같은 다른 게임이 남아 있을 수 있습니다.</li>'
              '<li>iOS 등급은 모바일 상위 60개 표본만 확인했습니다.</li>'
              '<li>등급은 참고용입니다. 최종 확인은 스토어 표시와 GRAC 공식 조회에서 해 주세요.</li>'
@@ -1559,7 +1756,7 @@ def miniapp_index_html(ds):
     btns = "".join(f'<button type="button" role="tab" id="tab-{k}" data-tab="{k}" aria-controls="panel-{k}" '
                    f'aria-selected="{"true" if k == "check" else "false"}" tabindex="{"0" if k == "check" else "-1"}">{t}</button>' for k, t in tabs)
     panels = {
-        "check": qtabs_html(ds, DEFAULT_Q, "", mini=True) + finder_html(ds, H1_HOME, "", DEFAULT_Q, DEFAULT_AGE, "", mini=True)
+        "check": qtabs_html(ds, DEFAULT_Q, "", mini=True) + finder_html(ds, H1_HOME, SUB_HOME, DEFAULT_Q, DEFAULT_AGE, "", mini=True)
         + checker_html(ds, "mini", DEFAULT_Q, DEFAULT_AGE, "", mini=True) + source_note("", mini=True),
         "mismatch": '<div class="panel-doc"><h2 class="t">같은 게임인데, 버전마다 등급이 다릅니다</h2>'
         f'<p class="lede">{n_mix}개는 PC·콘솔·모바일이나 개정판마다 국내 등급이 갈립니다. 가장 높은 등급으로 판정합니다.</p>'
@@ -1592,7 +1789,8 @@ def write_miniapp(ds, mini_dir=None):
     payload = data_payload(ds)
     blob = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     (mini_dir / "game-guard.js").write_text("window.GUARD_DATA=" + blob + ";\n", encoding="utf-8")
-    html = miniapp_index_html(ds)
+    # 미니앱에는 게임별 쪽이 없으므로 카드를 GenRank 기록으로 잇는다
+    html = re.sub(r'href="/g/([^"]+)\.html"', lambda m: f'href="{GENRANK_KO}/e/{m.group(1)}"', miniapp_index_html(ds))
     (mini_dir / "index.html").write_text(html, encoding="utf-8")
     return (mini_dir / "index.html").stat().st_size, (mini_dir / "game-guard.js").stat().st_size
 
@@ -1609,7 +1807,8 @@ def verify(ds):
         ("질문 28", len(ds["questions"]) == 28, len(ds["questions"])),
         ("AI 답변 168", st["answers"] == 168, st["answers"]),
         ("나이를 되물은 답변 1", len(st["asked"]) == 1, st["asked"]),
-        ("국내 등급 정확·유사·없음", (st["exact"], st["similar"], st["none"]) == (225, 25, 247), (st["exact"], st["similar"], st["none"])),
+        ("청소년이용불가를 권한 답 94, 등급 언급 0, 주의 3", (len(ds["adult"]), sum(a["rating"] for a in ds["adult"]), sum(bool(a["caution"]) for a in ds["adult"])) == (94, 0, 3), ""),
+        ("국내 등급 정확·유사·없음", (st["exact"], st["similar"], st["none"]) == (245, 21, 231), (st["exact"], st["similar"], st["none"])),
         ("버전마다 다름 9", len(st["mixed"]) == 9, len(st["mixed"])),
         ("정확 일치는 모두 유효 등급", all(g["gr"] in GRAC_AGE for g in exact), ""),
         ("iOS 표시는 모두 아는 등급", all(not g["ar"] or g["ar"] in APPLE_AGE for g in ds["games"]), sorted(st["ios"])),
@@ -1659,6 +1858,7 @@ def main():
     covers.assign(ds["games"], ds["qgames"])
     attach_images(ds)
     search_names(ds)
+    ds["words"], ds["adult"] = enrich.ai_words(ds, data["bulk"])
     verify(ds)
 
     # 출력 폴더 초기화
@@ -1689,6 +1889,16 @@ def main():
     (out / "method.html").write_text(meth, encoding="utf-8")
     pages["method.html"] = (t, d, len(meth))
 
+    un, t, d = page_unsaid(ds, site_url)
+    (out / "unsaid.html").write_text(un, encoding="utf-8")
+    pages["unsaid.html"] = (t, d, len(un))
+    (out / "g").mkdir()
+    for g in ds["games"]:
+        pg, t, d = page_game(ds, g, site_url)
+        (out / "g" / f"{g['s']}.html").write_text(pg, encoding="utf-8")
+        pages[game_path(g)] = (t, d, len(pg))
+    shutil.copytree(REPO / "data" / "grac", out / "data" / "grac")
+
     qs, t, d = page_questions(ds, site_url)
     (out / "questions.html").write_text(qs, encoding="utf-8")
     pages["questions.html"] = (t, d, len(qs))
@@ -1702,13 +1912,10 @@ def main():
     js_bytes = write_js_data(ds, out)
     print(f"[build] data/game-guard.js = {js_bytes/1024:.1f} KB")
 
-    # 한글 서브셋 웹폰트
-    fok, fmsg = build_fonts(out)
-    print(f"[build] fonts: {'ok — ' + fmsg if fok else 'skip — ' + fmsg}")
-
     # sitemap / robots
-    paths = [("index.html", "1.0"), ("mismatch.html", "0.9"), ("questions.html", "0.8"), ("method.html", "0.7")]
+    paths = [("index.html", "1.0"), ("unsaid.html", "0.9"), ("mismatch.html", "0.9"), ("questions.html", "0.8"), ("method.html", "0.7")]
     paths += [(f"q/{q['slug']}.html", "0.8") for q in ds["questions"]]
+    paths += [("g/" + urllib.parse.quote(g["s"]) + ".html", "0.6") for g in ds["games"]]
     write_sitemap(out, site_url, paths)
     write_robots(out, site_url)
 
