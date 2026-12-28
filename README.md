@@ -2,7 +2,11 @@
 
 아이가 AI에게 추천받은 게임을 말하면, 부모가 **지금 해도 되는지, 아직 안 된다면 언제부터 할 수 있는지** 확인하는 웹사이트입니다.
 
-**https://game-grade-check.vercel.app** · 출처: GenRank.com · 측정 주 2026-12-20 · 방법론 v7.2
+[서비스 바로가기](https://game-grade-check.vercel.app/) · [YouTube 시연 영상 보기 (1분 11초)](https://youtu.be/H0OoXfGqlpg) · [AI 활용 범위](#ai-활용-범위)
+
+**GenRank.com 개발 트랙 0625** · 출처: GenRank.com · 측정 주 2026-12-20 · 방법론 v7.2
+
+시연 영상에서 [만 12세 기준으로 스타듀 밸리 PC판과 콘솔판 비교](https://youtu.be/H0OoXfGqlpg?t=15), [보호자 답장과 대체 게임 찾기](https://youtu.be/H0OoXfGqlpg?t=30), [AI 응답 168건 분석 결과](https://youtu.be/H0OoXfGqlpg?t=42)를 볼 수 있습니다.
 
 ## 이 데이터로 알게 된 것
 
