@@ -65,7 +65,7 @@ for p, s in text.items():
     ok(len(re.findall(r"<h1[\s>]", s)) == 1, f"{rel}: h1 하나")
     ok("noindex" not in s, f"{rel}: noindex 없음")
     ok("출처: GenRank.com" in s, f"{rel}: 출처 표기")
-    ok("2026-12-20" in s, f"{rel}: 측정 주")
+    ok(DS["week"] in s, f"{rel}: 측정 주")
     ok("genrank.com/ko-kr/" in s, f"{rel}: GenRank 링크")
     ok(one(r'<link rel="canonical" href="([^"]+)"', s), f"{rel}: canonical")
     og = one(r'<meta property="og:image" content="([^"]+)"', s)
